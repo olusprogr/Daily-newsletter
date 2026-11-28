@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones/",
+      "title": "5 noteworthy iOS 27 features you can't get on older iPhones",
+      "summary": "From Siri AI to camera tools, some features are restricted to newer models.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-11-28T19:45:00+00:00",
+      "sent_at": "2026-11-28T20:43:58.684444+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+      "title": "The Reason NVIDIA's First GPU Was So Iconic",
+      "summary": "NVIDIA's first GPU was the start of a major graphics card revolution.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-11-28T18:00:00+00:00",
+      "sent_at": "2026-11-28T20:43:58.684444+00:00"
+    },
+    {
+      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-11-28T17:53:02+00:00",
+      "sent_at": "2026-11-28T20:43:58.684444+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-11-28T17:46:47+00:00",
+      "sent_at": "2026-11-28T20:43:58.684444+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2325993/pc-motherboard-repair-or-replace/",
+      "title": "Should you repair or replace your PC's motherboard?",
+      "summary": "Fixing is likely cheaper, but replacing a board can sometimes come down to an upgrade that may be beneficial to you in the long run.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-11-28T16:15:00+00:00",
+      "sent_at": "2026-11-28T20:43:58.684444+00:00"
+    },
+    {
+      "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "title": "If AI takes every job who will buy things?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-11-28T16:09:11+00:00",
+      "sent_at": "2026-11-28T20:43:58.684444+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+      "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+      "summary": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being under export controls.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-11-28T15:22:32+00:00",
+      "sent_at": "2026-11-28T20:43:58.684444+00:00"
+    },
+    {
+      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "title": "Physics Breakthrough Simulator",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Innovationen",
+      "published": "2026-11-28T14:52:45+00:00",
+      "sent_at": "2026-11-28T20:43:58.684444+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
       "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
       "summary": "An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster.",
@@ -2969,150 +3041,6 @@
       "category": "Hardware",
       "published": "2026-11-14T21:41:22+00:00",
       "sent_at": "2026-11-15T00:43:47.356244+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/14/transportation-secretary-blames-routine-equipment-upgrade-for-grounding-flights-nationwide/",
-      "title": "Transportation secretary blames ‘routine’ equipment upgrade for grounding flights nationwide",
-      "summary": "FAA administrator Bryan Bedford also said there's \"zero evidence of anything AI-related.\"",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-14T17:45:04+00:00",
-      "sent_at": "2026-11-14T20:23:57.994672+00:00"
-    },
-    {
-      "link": "https://electrek.co/2026/11/14/check-your-ego-at-the-door-stellantis-new-electric-dolly-turns-any-car-into-a-tow-rig/",
-      "title": "Check your ego at the door: Stellantis’ new electric dolly turns ANY car into a tow rig",
-      "summary": "We all know the type: grizzled stubble, wraparound PitVipers, a MAGA hat quietly retired after last week’s deep-blue shellacking , and a pristine, polished pickup parked in the driveway that they “need for towing.” With Stellantis’ new patent for an AI-powered electric tow dolly that turns just about ANY vehicle into a capable tow rig, however, those might need a new to find a new excuse to keep that gas-guzzler. more…",
-      "source": "Electrek",
-      "category": "AI",
-      "published": "2026-11-14T17:35:39+00:00",
-      "sent_at": "2026-11-14T20:23:57.994672+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-14T17:30:00+00:00",
-      "sent_at": "2026-11-14T20:23:57.994672+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2315651/why-nvidia-rtx-3060-most-popular-steam-gpu/",
-      "title": "Why is the NVIDIA RTX 3060 still the most popular GPU on Steam?",
-      "summary": "You'd think that gamers would always run the latest and greatest GPUs in their rigs, but NVIDIA's RTX 3060 proves that isn't quite the case.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-14T17:00:00+00:00",
-      "sent_at": "2026-11-14T20:23:57.994672+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
-      "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
-      "summary": "Some governments moved to confirm chip supply commitments, while others are monitoring the impact on local projects or addressing ongoing investigations.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-11-14T16:34:15+00:00",
-      "sent_at": "2026-11-14T20:23:57.994672+00:00"
-    },
-    {
-      "link": "https://electrek.co/2026/11/14/huawei-set-to-challenge-tesla-powerwall-with-new-20-kw-home-battery/",
-      "title": "Huawei set to challenge Tesla Powerwall with new, 20 kW home battery",
-      "summary": "This high-tech Huawei home battery pack hopes to hold back Tesla’s latest Powerwall with silicon carbide technology, AI-powered energy management baked in , and enough modular storage to keep even large homes bright and warm when the rest of the block goes dark. more…",
-      "source": "Electrek",
-      "category": "AI",
-      "published": "2026-11-14T16:25:02+00:00",
-      "sent_at": "2026-11-14T20:23:57.994672+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/this-week-in-toms-hardware-premium-november-14-2026-mac-studio-versus-dgx-spark-amds-mext-cuts-dram-requirements-in-half-and-the-huang-saga-reaches-critical-mass",
-      "title": "This week in Tom's Hardware Premium: November 14, 2026 — Mac Studio versus DGX Spark, AMD's MEXT cuts DRAM requirements in half, and the Huang saga reaches critical mass",
-      "summary": "Catch up with everything we've published this week on our subscription service, Tom's Hardware Premium, including exclusive interviews, local AI deep dives, and much more.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-14T16:00:00+00:00",
-      "sent_at": "2026-11-14T20:23:57.994672+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/u-s-treasury-secretary-questions-whether-nvidia-knowingly-sold-ai-gpus-to-shell-companies-says-company-itself-is-responsible-i-think-it-is-important-that-anyone-at-the-company-there-be-held-accountable-for-that",
-      "title": "U.S. Treasury Secretary questions whether Nvidia knowingly sold AI GPUs to shell companies, says company itself is responsible",
-      "summary": "Scott Bessent wonders whether Nvidia's management knew about selling restricted hardware to shell companies, but does not directly blame Jensen Huang of anything.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-14T15:35:48+00:00",
-      "sent_at": "2026-11-14T20:23:57.994672+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/malaysia-plans-new-law-using-data-center-power-consumption-to-catch-ai-gpu-smugglers-but-real-world-tdp-variance-and-lack-of-physical-audits-could-undermine-it-new-law-also-forces-operators-to-pay-for-unused-electricity-capacity",
-      "title": "Malaysia plans new law using data center power consumption to catch AI GPU smugglers",
-      "summary": "Malaysia plans to track AI GPU imports and data center power consumption to combat chip smuggling. But will it be able to do so?",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-14T15:10:00+00:00",
-      "sent_at": "2026-11-14T15:31:44.025216+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-      "title": "The OpenAI board member who fired Sam Altman says we still can&#8217;t trust AI CEOs",
-      "summary": "Today, I’m talking with Helen Toner, the executive director of the Center for Security and Emerging Technology at Georgetown University. This episode is part two of our series on AI in real life. Helen is a well-known figure in the AI safety and policy community, though she is perhaps best known for having served on [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-11-14T15:00:00+00:00",
-      "sent_at": "2026-11-14T15:31:44.025216+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/desktops/gaming-pcs/amds-fastest-gaming-cpu-and-the-radeon-rx-9070-just-hit-a-massive-usd550-discount-32gb-ddr5-ram-and-1tb-ssd-round-off-usd1-749-99-gaming-rig",
-      "title": "AMD's fastest gaming CPU and the Radeon RX 9070 just hit a massive $550 discount — 32GB DDR5 RAM and 1TB SSD round off $1,749.99 gaming rig",
-      "summary": "Alongside the Ryzen 7 9800X3D and Radeon RX 9070, buyers get a 360mm AIO liquid cooler, 850W PSU, 32GB DDR5-5600 memory, and a 1TB SSD, all inside a premium mid-tower chassis with RGB lighting.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-14T15:00:00+00:00",
-      "sent_at": "2026-11-14T15:31:44.025216+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-allege-deepseek-kimi-and-other-chinese-ai-models-were-trained-on-export-controlled-nvidia-blackwell-chips-statistical-analysis-on-model-weights-reveals-high-correlation-to-nvidia-hardware",
-      "title": "Researchers allege DeepSeek, Kimi, and other Chinese AI models were trained using banned Nvidia Blackwell GPUs",
-      "summary": "Researchers pinpoint that DeepSeek, Kimi, and other Chinese AI models were trained on export-controlled Nvidia Blackwell chips — statistical analysis on model weights reveals high correlation to Nvidia hardware",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-14T14:50:00+00:00",
-      "sent_at": "2026-11-14T15:31:44.025216+00:00"
-    },
-    {
-      "link": "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/",
-      "title": "Serving GLM-5.3 at 607.8 tok/s across two Nvidia DGX stations with vLLM",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-14T14:09:25+00:00",
-      "sent_at": "2026-11-14T15:31:44.025216+00:00"
-    },
-    {
-      "link": "https://www.netmeister.org/blog/claude-delusion.html",
-      "title": "The Claude Delusion",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-14T13:36:17+00:00",
-      "sent_at": "2026-11-14T15:31:44.025216+00:00"
-    },
-    {
-      "link": "https://electrek.co/2026/11/14/tesla-cybercab-autonomy-subscription-agreement-terms/",
-      "title": "Tesla Cybercab’s autonomy agreement is insane: $299/mo or it doesn’t move",
-      "summary": "Tesla has posted the agreement that comes with its $29,990 Cybercab, and it’s even worse than the order page suggested. The two-seater can’t move without a $299 monthly “Autonomy Subscription” that Tesla can reprice with a month’s notice, suspend for a week, or cut off entirely. And Tesla wants consumers to sign it while still refusing to give unsupervised self-driving to the Model Y owners it has been selling “Full Self-Driving” to for nearly a decade. more…",
-      "source": "Electrek",
-      "category": "Autonomes Fahren",
-      "published": "2026-11-14T13:33:00+00:00",
-      "sent_at": "2026-11-14T15:31:44.025216+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2310528/amd-vs-intel-cpu-which-better-buy-2026/",
-      "title": "AMD vs. Intel CPUs: Which is the better buy in 2026?",
-      "summary": "AMD and Intel CPUs have different strengths, so you'll need to consider what you need out of a CPU to make the right choice.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-14T13:15:00+00:00",
-      "sent_at": "2026-11-14T15:31:44.025216+00:00"
     }
   ]
 }
