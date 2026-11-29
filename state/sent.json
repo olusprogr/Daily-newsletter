@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "link": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
+      "title": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Innovationen",
+      "published": "2026-11-28T13:21:21+00:00",
+      "sent_at": "2026-11-29T09:49:14.692918+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
+      "title": "FCC approves Elon Musk’s 1-million-satellite 'Starmind' orbital data center plan",
+      "summary": "The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by 2040, even as the company targets an initial launch date of 2027.",
+      "source": "Tom's Hardware",
+      "category": "Innovationen",
+      "published": "2026-11-28T13:00:00+00:00",
+      "sent_at": "2026-11-29T09:49:14.692918+00:00"
+    },
+    {
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-11-28T11:57:04+00:00",
+      "sent_at": "2026-11-29T09:49:14.692918+00:00"
+    },
+    {
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-11-28T10:37:40+00:00",
+      "sent_at": "2026-11-29T09:49:14.692918+00:00"
+    },
+    {
       "link": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
       "title": "Are Intel Arc GPUs still worth buying in 2026?",
       "summary": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
@@ -2969,78 +3005,6 @@
       "category": "Hardware",
       "published": "2026-11-15T13:30:00+00:00",
       "sent_at": "2026-11-15T15:18:14.491604+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2313644/nvidia-gpu-ps5-closest-match-answer-not-simple/",
-      "title": "Which NVIDIA GPU is closest to the PS5? The answer isn't so simple",
-      "summary": "One of the biggest questions when it comes to purchasing a gaming rig is whether to go console or PC. This NVIDIA GPU gives the closest results to a PS5.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-15T01:00:00+00:00",
-      "sent_at": "2026-11-15T07:31:36.188248+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2313636/limitations-egpu-vs-onboard-graphics-card-laptop-pc/",
-      "title": "What are the limitations of eGPUs vs onboard graphics cards for laptops?",
-      "summary": "Is it worth it to use an eGPU with your laptop? That depends. Let's take a closer look at the most important factors you should consider.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-15T00:30:00+00:00",
-      "sent_at": "2026-11-15T07:31:36.188248+00:00"
-    },
-    {
-      "link": "https://www.spacex.com/launches/starship-flight-15",
-      "title": "SpaceX catches the Starship to end Flight 15",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Innovationen",
-      "published": "2026-11-14T21:22:24+00:00",
-      "sent_at": "2026-11-15T07:31:36.188248+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2316926/watch-spacex-attempt-to-catch-the-starship-upper-stage-for-the-first-time/",
-      "title": "SpaceX successfully catches Starship after launch for the first time",
-      "summary": "While the company has pulled off this trick a few times with Super Heavy boosters, it was a first for the Ship.",
-      "source": "Engadget",
-      "category": "Innovationen",
-      "published": "2026-11-14T20:54:14+00:00",
-      "sent_at": "2026-11-15T07:31:36.188248+00:00"
-    },
-    {
-      "link": "https://www.technologyreview.com/2026/11/13/1148498/silicon-valley-claims-to-know-the-future-so-why-did-it-get-the-midterms-so-wrong/",
-      "title": "Silicon Valley claims to know the future. So why'd it get the midterms so wrong?",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-11-14T19:17:45+00:00",
-      "sent_at": "2026-11-15T07:31:36.188248+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/rogue-claude-ai-tasked-with-renumbering-pages-accidentally-deletes-law-professors-entire-syllabus-one-year-of-lecture-notes-youre-right-to-be-angry-i-deleted-your-files-through-my-own-carelessness-humbled-agent-admits",
-      "title": "Claude asked to renumber pages deletes professor's syllabus, year of notes",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-14T17:51:13+00:00",
-      "sent_at": "2026-11-15T07:31:36.188248+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom/",
-      "title": "Beware the New AI-Fueled Ransomware Boom",
-      "summary": "Fully automated ransomware hasn’t arrived—yet. But seemingly unsophisticated attackers are using AI tools to wreak havoc.",
-      "source": "Wired",
-      "category": "AI",
-      "published": "2026-11-14T13:00:00+00:00",
-      "sent_at": "2026-11-15T07:31:36.188248+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawyer-upgrades-eight-v100-private-ai-server-to-run-80-percent-of-deepseek-v4-1-flash-at-4-bit-nvfp4-precision-adds-1tb-of-ram-an-nvidia-rtx-3090-and-fixes-crashes-caused-by-a-bad-psu",
-      "title": "Lawyer’s eight-V100 AI server moves DeepSeek from 2-bit to near-NVFP4 precision",
-      "summary": "A lawyer’s eight-GPU Nvidia V100 server now runs DeepSeek V4.1 Flash’s most-used experts at NVFP4 precision instead of 2-bit.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-14T12:50:00+00:00",
-      "sent_at": "2026-11-15T07:31:36.188248+00:00"
     }
   ]
 }
