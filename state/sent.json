@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
+      "title": "Are Intel Arc GPUs still worth buying in 2026?",
+      "summary": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-11-29T00:30:00+00:00",
+      "sent_at": "2026-11-29T01:51:27.152303+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "source": "TechCrunch",
+      "category": "Innovationen",
+      "published": "2026-11-28T22:28:01+00:00",
+      "sent_at": "2026-11-29T01:51:27.152303+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-11-28T20:45:00+00:00",
+      "sent_at": "2026-11-29T01:51:27.152303+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
+      "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
+      "summary": "The Protector, a wearable ESP32-S3-powered pin packed with an LED matrix, is designed to be a 'watermark for humans' who regularly appear in video recordings.",
+      "source": "Tom's Hardware",
+      "category": "Innovationen",
+      "published": "2026-11-28T14:30:00+00:00",
+      "sent_at": "2026-11-29T01:51:27.152303+00:00"
+    },
+    {
+      "link": "https://github.com/RiccardoSottini/AffrescoUI",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-11-28T14:09:39+00:00",
+      "sent_at": "2026-11-29T01:51:27.152303+00:00"
+    },
+    {
+      "link": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-11-28T14:06:19+00:00",
+      "sent_at": "2026-11-29T01:51:27.152303+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-11-28T14:00:00+00:00",
+      "sent_at": "2026-11-29T01:51:27.152303+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
+      "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
+      "summary": "Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough — link only 10% busy even when using multiple cards",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-11-28T14:00:00+00:00",
+      "sent_at": "2026-11-29T01:51:27.152303+00:00"
+    },
+    {
       "link": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones/",
       "title": "5 noteworthy iOS 27 features you can't get on older iPhones",
       "summary": "From Siri AI to camera tools, some features are restricted to newer models.",
@@ -2969,78 +3041,6 @@
       "category": "AI",
       "published": "2026-11-14T12:50:00+00:00",
       "sent_at": "2026-11-15T07:31:36.188248+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
-      "title": "With Starship catch, SpaceX still shows it can dazzle the world",
-      "summary": "It felt like stepping into the future.",
-      "source": "Ars Technica",
-      "category": "Innovationen",
-      "published": "2026-11-15T00:40:59+00:00",
-      "sent_at": "2026-11-15T00:43:47.356244+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/",
-      "title": "Where was Nvidia’s security team?",
-      "summary": "Nvidia’s security chief quietly left in August, and now that CEO Jensen Huang has stepped down over his relationships, including one with an executive at a company suspected of funneling chips to China, a former intelligence officer says it’s the kind of leak that runs everyday conversations, which most corporate security teams are poorly equipped to catch.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-11-15T00:08:07+00:00",
-      "sent_at": "2026-11-15T00:43:47.356244+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2313063/cable-mistake-desktop-pc-gaming-performance/",
-      "title": "One cable mistake could be killing your desktop PC's gaming performance",
-      "summary": "Plugging your monitor into the motherboard instead of your dedicated GPU can ruin gaming performance. Here's how to check your ports and get your frames back.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-14T23:30:00+00:00",
-      "sent_at": "2026-11-15T00:43:47.356244+00:00"
-    },
-    {
-      "link": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
-      "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-11-14T22:26:30+00:00",
-      "sent_at": "2026-11-15T00:43:47.356244+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2312834/how-to-get-better-results-google-gemini/",
-      "title": "How to get better results from Google Gemini",
-      "summary": "These tips and tricks will help you prompt Gemini better.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-14T22:15:00+00:00",
-      "sent_at": "2026-11-15T00:43:47.356244+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2312688/when-dedicated-graphics-card-worth-it/",
-      "title": "Here's when a dedicated graphics card is worth it",
-      "summary": "Modern iGPUs are surprisingly capable, but they aren't without limitations.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-14T21:45:00+00:00",
-      "sent_at": "2026-11-15T00:43:47.356244+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/science/1033930/spacex-chopstick-starship-catch",
-      "title": "Watch SpaceX successfully execute the first ‘chopstick’ catch of Starship",
-      "summary": "After aborting a planned catch of Starship Flight 15's booster, SpaceX successfully captured Starship with its \"Mechazilla\" launch and catch tower for the first time. The company has performed 'chopstick' catches of its boosters before, but this is the first time the maneuver has successfully been executed on the Starship vehicle itself. SpaceX CEO Elon [&#8230;]",
-      "source": "The Verge",
-      "category": "Innovationen",
-      "published": "2026-11-14T21:44:44+00:00",
-      "sent_at": "2026-11-15T00:43:47.356244+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-      "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-      "summary": "The petition had attracted more than 115,000 signatures as of Saturday afternoon.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-11-14T21:41:22+00:00",
-      "sent_at": "2026-11-15T00:43:47.356244+00:00"
     }
   ]
 }
