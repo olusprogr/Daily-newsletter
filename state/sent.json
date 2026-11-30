@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/pc-components/get-a-corsair-desktop-pc-loaded-with-an-rtx-5090-a-ryzen-9-9800x3d-and-64-gb-of-ram-and-a-massive-4tb-ssd-for-usd2-100-off-fully-loaded-machine-around-the-graphics-card-is-exceedingly-discounted",
+      "title": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM and a massive 4TB SSD for $2,100 off",
+      "summary": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM for $8,999.99 — fully loaded machine around the graphics card is exceedingly discounted",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-11-30T01:00:00+00:00",
+      "sent_at": "2026-11-30T01:04:27.155480+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "source": "TechCrunch",
+      "category": "Innovationen",
+      "published": "2026-11-30T00:00:00+00:00",
+      "sent_at": "2026-11-30T01:04:27.155480+00:00"
+    },
+    {
+      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-11-29T23:39:37+00:00",
+      "sent_at": "2026-11-30T01:04:27.155480+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
+      "title": "Best Cyber Monday gaming GPU deals 2026",
+      "summary": "Save money on GeForce, Radeon, and Arc graphics cards. We're constantly updating this list with the best Cyber Monday GPU deals across all sales at all retailers.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-11-29T22:51:12+00:00",
+      "sent_at": "2026-11-30T01:04:27.155480+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "source": "TechCrunch",
+      "category": "Innovationen",
+      "published": "2026-11-29T21:54:57+00:00",
+      "sent_at": "2026-11-30T01:04:27.155480+00:00"
+    },
+    {
+      "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-11-29T21:46:02+00:00",
+      "sent_at": "2026-11-30T01:04:27.155480+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
+      "source": "The Verge",
+      "category": "Hardware",
+      "published": "2026-11-29T21:43:48+00:00",
+      "sent_at": "2026-11-30T01:04:27.155480+00:00"
+    },
+    {
+      "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-11-29T19:54:02+00:00",
+      "sent_at": "2026-11-30T01:04:27.155480+00:00"
+    },
+    {
       "link": "https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase/",
       "title": "When is it worth investing in a graphics card repair vs. buying a new one?",
       "summary": "A problematic graphics card doesn't necessarily mean you have to rush out and buy a replacement, as some issues are reasonably easy and cheap to fix.",
@@ -2861,150 +2933,6 @@
       "category": "Hardware",
       "published": "2026-11-15T19:31:11+00:00",
       "sent_at": "2026-11-16T07:38:00.813965+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2313943/pros-cons-using-cloud-storage-over-local/",
-      "title": "The pros and cons of using cloud storage over local storage",
-      "summary": "Before AI ran rampant through the technology market, cloud storage was the new, big thing, as it seems like every major company has its own cloud service.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-16T00:30:00+00:00",
-      "sent_at": "2026-11-16T00:43:49.905421+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
-      "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
-      "summary": "Bharat Semi says it has secured design wins for its AI-enabled sensor technology with companies including General Atomics.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-15T23:30:00+00:00",
-      "sent_at": "2026-11-16T00:43:49.905421+00:00"
-    },
-    {
-      "link": "https://www.reuters.com/world/china/jensen-huang-discusses-comeback-nvidia-ceo-with-allies-ft-reports-2026-11-15/",
-      "title": "Jensen Huang might return to Nvidia as CEO",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-11-15T23:24:53+00:00",
-      "sent_at": "2026-11-16T00:43:49.905421+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/space/2026/11/vulcan-rocket-fails-during-launch-dealing-major-blow-to-spacex-competitors/",
-      "title": "Vulcan rocket fails during launch, dealing major blow to SpaceX competitors",
-      "summary": "This was the first total mission failure in United Launch Alliance's 20-year history.",
-      "source": "Ars Technica",
-      "category": "Innovationen",
-      "published": "2026-11-15T23:11:54+00:00",
-      "sent_at": "2026-11-16T00:43:49.905421+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/",
-      "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
-      "summary": "\"Jensen is Nvidia, right? And so much of this economy is riding on Nvidia.\"",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-15T21:56:35+00:00",
-      "sent_at": "2026-11-16T00:43:49.905421+00:00"
-    },
-    {
-      "link": "https://www.reuters.com/business/aerospace-defense/us-rocket-fails-after-launch-payload-amazon-internet-satellites-destroyed-2026-11-15/",
-      "title": "Boeing-Lockheed rocket fails mid-flight, destroys payload of Amazon satellites",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Innovationen",
-      "published": "2026-11-15T21:38:11+00:00",
-      "sent_at": "2026-11-16T00:43:49.905421+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/science/1034006/vulcan-rocket-fails-destroying-40-amazon-leo-satellites",
-      "title": "Vulcan rocket fails, destroying 40 Amazon Leo satellites",
-      "summary": "United Launch Alliance (ULA) suffered what is reportedly its first mission failure in its 20-year history, failing to deliver 40 Amazon Leo satellites to orbit. Leo is Amazon's competitor to SpaceX's Starlink, but it has struggled to get off the ground so far, putting only a small portion of the necessary satellites to challenge Starlink [&#8230;]",
-      "source": "The Verge",
-      "category": "Innovationen",
-      "published": "2026-11-15T21:05:02+00:00",
-      "sent_at": "2026-11-16T00:43:49.905421+00:00"
-    },
-    {
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/ula-vulcan-centaur-return-to-flight-amazon-leo-internet-satellite-launch",
-      "title": "Vulcan rocket fails during return-to-flight launch, 40 Amazon satellites lost",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Innovationen",
-      "published": "2026-11-15T20:37:28+00:00",
-      "sent_at": "2026-11-16T00:43:49.905421+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed",
-      "title": "Jensen Huang might be plotting a return and more of the latest Nvidia drama",
-      "summary": "The drama around Nvidia co-founder and former CEO Jensen Huang is evolving quickly. The latest edition of our Stepback newsletter should get you up to speed, but there have already been a number of new developments since this morning. That includes rumors that Jensen Huang might be trying to find a path back to CEO, [&#8230;]",
-      "source": "The Verge",
-      "category": "Hardware",
-      "published": "2026-11-15T20:43:49+00:00",
-      "sent_at": "2026-11-15T20:47:49.972686+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-      "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-      "summary": "Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republicans have voiced support for various measures and bills that would tighten rules and have demanded that Huang and other Nvidia leaders testify before Congress. Senate Minority [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-11-15T19:15:43+00:00",
-      "sent_at": "2026-11-15T20:47:49.972686+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2313818/how-to-generate-edit-gifs-with-chatgpt/",
-      "title": "You can now generate and edit GIFs with ChatGPT - here's how",
-      "summary": "If you feel like Homer Simpson backing into the hedges has been overdone, OpenAI offers a new option for creating the right GIF for the moment.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-15T19:00:00+00:00",
-      "sent_at": "2026-11-15T20:47:49.972686+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/robotics-engineer-leaves-nvidia-over-lack-of-transparency-around-jensen-huangs-exit-details-decision-joins-chorus-of-disgruntled-staff-as-petition-to-reinstate-former-ceo-passes-150-000-signatures",
-      "title": "Nvidia engineer leaves company over lack of transparency around Jensen Huang’s exit, details decision",
-      "summary": "Dai's post shows how much Nvidia employees looked up to the former CEO.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-15T17:56:15+00:00",
-      "sent_at": "2026-11-15T20:47:49.972686+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2313758/phone-airplane-mode-save-unexpected-charges-cruise-ships/",
-      "title": "Your phone's 'Airplane Mode' can save you from unexpected charges on cruise ships",
-      "summary": "Maritime cellular networks can rack up roaming fees on your cruise without a single call or text. Here's how to stay connected and avoid the bill.",
-      "source": "Engadget",
-      "category": "Autonomes Fahren",
-      "published": "2026-11-15T17:30:00+00:00",
-      "sent_at": "2026-11-15T20:47:49.972686+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/15/techcrunch-mobility-the-nvidia-backup-plan-for-chinas-self-driving-industry/",
-      "title": "TechCrunch Mobility: The Nvidia backup plan for China’s self-driving industry",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and now, more than ever, the role AI is playing in it.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-15T17:05:00+00:00",
-      "sent_at": "2026-11-15T20:47:49.972686+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-rtx-5090-stock-returns-to-newegg-with-21-models-but-scarcity-pricing-keeps-the-cheapest-air-cooled-cards-at-least-three-times-msrp",
-      "title": "Nvidia RTX 5090 stock returns to Newegg with 21 models",
-      "summary": "After rumors of Nvidia GeForce RTX 5090 graphics cards being withdrawn from the consumer retail channel it is pleasing to see major U.S. eTailers like Newegg stuffed with cheaper stock today.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-15T17:00:00+00:00",
-      "sent_at": "2026-11-15T20:47:49.972686+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2313717/vibe-coding-changing-how-musicians-customize-gear/",
-      "title": "Vibe coding is changing how musicians customize their gear",
-      "summary": "AI is changing just about every industry even music. This is how musicians are using vibe coding to alter their sound, their gear and how music is made.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-15T16:30:00+00:00",
-      "sent_at": "2026-11-15T20:47:49.972686+00:00"
     }
   ]
 }
