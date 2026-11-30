@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "title": "AI learns from us. How can we learn from AI?",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;",
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "published": "2026-11-30T10:00:00+00:00",
+      "sent_at": "2026-11-30T11:00:17.338936+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026/",
+      "title": "Best Cyber Monday Robot Vacuum Deals from Roborock (2026): Up to 60% Off",
+      "summary": "A few of the best robot vacuums I’ve tested from the brand are at their lowest prices ever.",
+      "source": "Wired",
+      "category": "Innovationen",
+      "published": "2026-11-30T09:07:46+00:00",
+      "sent_at": "2026-11-30T11:00:17.338936+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/this-rtx-5050-alienware-gaming-laptop-is-just-usd899-an-astonishing-price-in-the-current-market-usd800-off-this-1200p-15-inch-gaming-machine-with-16gb-ddr5",
+      "title": "This RTX 5050 Alienware gaming laptop is just $899, an astonishing price in the current market",
+      "summary": "This $899 Alienware gaming laptop is one of the cheapest laptops with current-gen Nvidia RTX GPUs on the market, with an RTX 5050 and 16GB DDR.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-11-30T08:14:55+00:00",
+      "sent_at": "2026-11-30T11:00:17.338936+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+      "source": "Wired",
+      "category": "AI",
+      "published": "2026-11-30T08:00:00+00:00",
+      "sent_at": "2026-11-30T11:00:17.338936+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+      "source": "Wired",
+      "category": "AI",
+      "published": "2026-11-30T07:00:00+00:00",
+      "sent_at": "2026-11-30T11:00:17.338936+00:00"
+    },
+    {
+      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "published": "2026-11-30T00:53:27+00:00",
+      "sent_at": "2026-11-30T11:00:17.338936+00:00"
+    },
+    {
+      "link": "https://vedder.io/misc/end_of_robot_learning.html",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Innovationen",
+      "published": "2026-11-29T21:48:10+00:00",
+      "sent_at": "2026-11-30T11:00:17.338936+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "source": "TechCrunch",
+      "category": "Innovationen",
+      "published": "2026-11-29T19:46:59+00:00",
+      "sent_at": "2026-11-30T11:00:17.338936+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/pc-components/get-a-corsair-desktop-pc-loaded-with-an-rtx-5090-a-ryzen-9-9800x3d-and-64-gb-of-ram-and-a-massive-4tb-ssd-for-usd2-100-off-fully-loaded-machine-around-the-graphics-card-is-exceedingly-discounted",
       "title": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM and a massive 4TB SSD for $2,100 off",
       "summary": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM for $8,999.99 — fully loaded machine around the graphics card is exceedingly discounted",
@@ -2861,78 +2933,6 @@
       "category": "Hardware",
       "published": "2026-11-16T16:30:00+00:00",
       "sent_at": "2026-11-16T17:54:44.410389+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2317303/apple-new-research-app-designed-to-make-ai-health-tools-user-friendly/",
-      "title": "Apple's new research app is designed to make AI health tools more user-friendly",
-      "summary": "Apple has unveiled a new research study with the aim of learning how people use AI health tools.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-16T06:06:05+00:00",
-      "sent_at": "2026-11-16T07:38:00.813965+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2317283/ula-vulcan-rocket-failure-destroys-40-amazon-leo-satellites/",
-      "title": "ULA Vulcan rocket failure destroys 40 Amazon Leo satellites",
-      "summary": "United Launch Alliance is known for its ultra-dependable Atlas V, but its its latest rocket is off to a shaky start.",
-      "source": "Engadget",
-      "category": "Innovationen",
-      "published": "2026-11-16T04:56:53+00:00",
-      "sent_at": "2026-11-16T07:38:00.813965+00:00"
-    },
-    {
-      "link": "https://www.hntrends.com/2026/november.html",
-      "title": "\"Who is Hiring?\" postings stuck near 12-year lows as AI reaches half of all jobs",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-16T01:31:30+00:00",
-      "sent_at": "2026-11-16T07:38:00.813965+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
-      "title": "Apple launches new app to study how people use AI for health",
-      "summary": "Apple's new app for a study will answer everyday medical questions",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-16T01:30:00+00:00",
-      "sent_at": "2026-11-16T07:38:00.813965+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools",
-      "title": "Apple’s new study looks to improve the effectiveness of AI health tools",
-      "summary": "Apple announced a new study today with the goal of better understanding how people interact with conversational AI health tools and how useful their responses actually are. The company is conducting the Apple Health AI Usage Study in collaboration with OpenEvidence, a clinical AI platform used by healthcare professionals that generates answers based on medical [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-11-16T01:26:56+00:00",
-      "sent_at": "2026-11-16T07:38:00.813965+00:00"
-    },
-    {
-      "link": "https://steveblank.com/2026/11/15/whats-next-for-nvidia/",
-      "title": "What's Next for Nvidia?",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-11-15T23:55:55+00:00",
-      "sent_at": "2026-11-16T07:38:00.813965+00:00"
-    },
-    {
-      "link": "https://fortune.com/2026/11/14/alpha-school-ai-students-tuition-learning-goals/",
-      "title": "Parents pay $75k for Alpha's AI school. Half of its students missed math target",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-15T19:39:46+00:00",
-      "sent_at": "2026-11-16T07:38:00.813965+00:00"
-    },
-    {
-      "link": "https://www.ft.com/content/45383d86-33c4-4d99-86e5-5e058d3567c1",
-      "title": "Jensen Huang discusses comeback as Nvidia CEO with allies",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-11-15T19:31:11+00:00",
-      "sent_at": "2026-11-16T07:38:00.813965+00:00"
     }
   ]
 }
