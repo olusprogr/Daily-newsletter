@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-02T13:01:50+00:00",
+      "sent_at": "2026-12-02T13:32:49.950617+00:00"
+    },
+    {
+      "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+      "title": "You can now hail a robotaxi through Uber in Las Vegas",
+      "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+      "source": "Ars Technica",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-02T13:00:22+00:00",
+      "sent_at": "2026-12-02T13:32:49.950617+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-02T13:00:00+00:00",
+      "sent_at": "2026-12-02T13:32:49.950617+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "title": "Motional goes driverless in Las Vegas",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "source": "TechCrunch",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-02T13:00:00+00:00",
+      "sent_at": "2026-12-02T13:32:49.950617+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+      "title": "Spotify Wrapped 2026 ships you with your favorite artists",
+      "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. Some of the new additions [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-02T13:00:00+00:00",
+      "sent_at": "2026-12-02T13:32:49.950617+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
+      "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
+      "summary": "The Nvidia CEO finally admitted to having some knowledge of chip diversion but still denied knowing about a lot of things regarding his trillion-dollar company.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-02T12:53:04+00:00",
+      "sent_at": "2026-12-02T13:32:49.950617+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-02T12:27:57+00:00",
+      "sent_at": "2026-12-02T13:32:49.950617+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of [&#8230;]",
+      "source": "The Verge",
+      "category": "Hardware",
+      "published": "2026-12-02T12:00:00+00:00",
+      "sent_at": "2026-12-02T13:32:49.950617+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
       "title": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling",
       "summary": "The statement details some of Jensen Huang's personal history, the story of Nvidia, and the CEO's views on the use of American AI hardware across the world.",
@@ -2645,222 +2717,6 @@
       "category": "AI",
       "published": "2026-11-18T18:34:15+00:00",
       "sent_at": "2026-11-18T19:57:04.842869+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/gpus/china-threatens-countermeasures-on-the-face-of-new-ai-gpu-rental-and-export-restrictions-beijing-threatens-retaliation-ahead-of-thursdays-xi-jinping-meeting-sino-american-trade-war-may-be-renewed-for-a-new-season",
-      "title": "China threatens 'countermeasures' in the face of new AI GPU rental and export restrictions — Beijing threatens retaliation ahead of Thursday's Xi Jinping meeting, Sino-American trade war may be renewed for a new season",
-      "summary": "China threatens \"countermeasures\" on the face of new Blackwell rental and export restrictions — Sino-American trade war may be renewed for a new season",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-18T11:00:00+00:00",
-      "sent_at": "2026-11-18T11:05:42.093117+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/the-downfall-of-jensen-huang-a-timeline-of-allegations-and-scandals-that-brought-down-the-king-of-ai-infrastructure",
-      "title": "The Downfall of Jensen Huang — a timeline of allegations and scandals that brought down the king of AI infrastructure",
-      "summary": "Jensen’s affairs dominated headlines, but the seeds of his downfall were planted in both the bedroom and the boardroom and stretched from Beijing to Washington, with Nvidia sitting right in the middle.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-18T10:30:00+00:00",
-      "sent_at": "2026-11-18T11:05:42.093117+00:00"
-    },
-    {
-      "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-      "title": "This smell startup says its AI nose is as good as a human’s",
-      "summary": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training data for what AI startup Osmo calls the world’s first foundation&#8230;",
-      "source": "MIT Technology Review",
-      "category": "AI",
-      "published": "2026-11-18T10:20:30+00:00",
-      "sent_at": "2026-11-18T11:05:42.093117+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/usd3-26-million-in-spacex-ai-data-center-revenue-will-be-pumped-back-into-the-city-of-memphis-up-to-usd25-000-on-offer-to-low-income-residents-for-repairs-and-home-improvements",
-      "title": "$3.26 million in SpaceX AI data center revenue will be pumped back into the City of Memphis",
-      "summary": "The City of Memphis is making its first major investment, almost $3.3 million, through the Community Benefit Ordinance. The fund was set up to use a portion of the tax generated by SpaceX AI's Colossus 1 facility for the benefit of residents, with the first $2 million allocated for a new home repair assistance program.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-18T10:00:00+00:00",
-      "sent_at": "2026-11-18T11:05:42.093117+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/over-a-third-of-gen-z-rely-on-ai-for-friendship/",
-      "title": "Over a Third of Gen Z-ers Rely on AI for Friendship",
-      "summary": "Young people who have online-only friends or use AI as a social companion face higher odds of loneliness than those who do not, a new Gallup report reveals.",
-      "source": "Wired",
-      "category": "AI",
-      "published": "2026-11-18T05:01:00+00:00",
-      "sent_at": "2026-11-18T11:05:42.093117+00:00"
-    },
-    {
-      "link": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long/",
-      "title": "Why is Gemini 4 Carbon taking so long?",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-18T04:14:04+00:00",
-      "sent_at": "2026-11-18T11:05:42.093117+00:00"
-    },
-    {
-      "link": "http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
-      "title": "Claude was trained on protein sequences at scale",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-18T03:47:43+00:00",
-      "sent_at": "2026-11-18T11:05:42.093117+00:00"
-    },
-    {
-      "link": "https://www.washingtonsun.com/technology/bank-ceos-nsa-tell-congress-ai-driven-patches-behind-outages",
-      "title": "Bank CEOs, NSA Tell Congress That AI-Driven Patches Are Behind Outages",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-18T01:45:11+00:00",
-      "sent_at": "2026-11-18T11:05:42.093117+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
-      "title": "Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future deals in doubt",
-      "summary": "The value of Nvidia’s private investments has nearly tripled over the past nine months, fueled by Jensen Huang’s aggressive dealmaking and rising valuations of its existing portfolio companies.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-11-18T01:44:21+00:00",
-      "sent_at": "2026-11-18T02:05:42.091940+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/",
-      "title": "Copilot is \"the new OS for work,\" and now Office runs inside of it",
-      "summary": "Word, Excel, and PowerPoint now live inside Copilot; always-on agents are next.",
-      "source": "Ars Technica",
-      "category": "AI",
-      "published": "2026-11-18T00:27:29+00:00",
-      "sent_at": "2026-11-18T02:05:42.091940+00:00"
-    },
-    {
-      "link": "https://revscope.co/blog/search-seo-geo-2026/",
-      "title": "Google's AI answers reducing search traffic by 40%",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-18T00:17:58+00:00",
-      "sent_at": "2026-11-18T02:05:42.091940+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/",
-      "title": "Nvidia promises that revenue will keep soaring — for now",
-      "summary": "Despite the turmoil Nvidia is in after the departure of its disgraced founder and CEO Jensen Huang, the company projected that its streak of record-breaking revenue isn't about to stop.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-11-18T00:16:50+00:00",
-      "sent_at": "2026-11-18T02:05:42.091940+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2315475/google-gemini-memory-summary-see-what-remembers-about-you/",
-      "title": "You can now see and edit what Google Gemini remembers about you",
-      "summary": "Editing the AI's memory is one way you can shape its responses.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-18T00:00:00+00:00",
-      "sent_at": "2026-11-18T02:05:42.091940+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2320041/oregon-is-the-latest-state-to-sue-openai-over-child-safety/",
-      "title": "Oregon is the latest state to sue OpenAI over child safety",
-      "summary": "Oregon's Attorney General filed a lawsuit against the maker of ChatGPT over alleged child safety issues.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-17T23:45:32+00:00",
-      "sent_at": "2026-11-18T02:05:42.091940+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
-      "title": "Satya Nadella says he’s AGI-pilled now",
-      "summary": "Microsoft CEO Satya Nadella says he's AGI-pilled, at least when it comes to how AI might make startling changes to the structure of the economy and how politics might change because of it. \"I am AGI-pilled in the sense that at an economy level, what is the political economy's organization around AGI?\" he asked at [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-11-17T23:41:18+00:00",
-      "sent_at": "2026-11-18T02:05:42.091940+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
-      "title": "Nvidia is abandoning China after Jensen Huang’s ouster",
-      "summary": "Nvidia's interim CEO says the company is done selling chips to China. How much will that cost?",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-11-17T23:37:48+00:00",
-      "sent_at": "2026-11-18T02:05:42.091940+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
-      "title": "Google expands access to Gemini Tasks, which can help with calls, purchases",
-      "summary": "Gemini's Task mode can help users coordinate calls, log into websites, and even make purchases on the user's behalf.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-17T19:02:20+00:00",
-      "sent_at": "2026-11-17T19:35:48.143107+00:00"
-    },
-    {
-      "link": "https://spectrum.ieee.org/ieee-ethics-ai-systems",
-      "title": "IEEE Celebrates 10 Years of Incorporating Ethics Into AI Systems",
-      "summary": "Policymakers, technologists, and members of the public have raised concerns about the harm AI’s rapid advancement might cause to society. Their concerns include bias, data privacy violations, the spread of misinformation, and losing control of AI agents. Those issues are relatively new to many people, but the IEEE Standards Association has been working for the past decade on ways to prioritize the responsible development of AI systems. In 2016 IEEE SA launched the IEEE Global Initiative for Ethical Considerations in Autonomous and Intelligent Systems (A/IS) and published the Ethically Aligned Design report. EAD ’s mission is to encourage everyone involved in designing autonomous and intelligent systems to prioritize human well-being by applying ethical considerations for the benefit of humanity. Developed by a multidisciplinary community of experts from around the world, the report outlined eight foundational principles for A/IS. They include human rights, people’s well-being, and transparency. More than 100 leading AI ethics experts provided input. EAD ’s Version II report was released in 2017. Both versions solicited public input and received hundreds of pages of feedback, according to John C. Havens , who was the global initiative’s founding executive director, and is now the global director for IEEE Planet Positive 2030 . And by 2019, there were more than 400 contributors and the community continues to grow. “ Ethically Aligned Design was the first of its kind in the sense of a report that was more than a list of principles and from an organization with the credibility of IEEE,” Havens says. “At the time it was released, there wasn’t anything like it.” Since its launch, a series of standards has been developed to provide practical guidelines on designing, building, and deploying technology that prioritizes human values. Several AI ethics certification programs have been introduced. This year marks the 10th anniversary of EAD ’s first draft. To celebrate, IEEE SA recently launched a website , a podcast series , and a blog that reflect on the report’s achievements and impact. Eight guiding principles The word ethics is often used interchangeably with morality , but that is not the case in responsible AI systems design, according to EAD ’s first version. The report includes insights from classical ethics traditions and value-based design methodologies to offer actionable recommendations for engineers developing AI tools. The report established eight foundational general principles for designing autonomous systems: respecting human rights, prioritizing increased well-being as success criteria for development, empowering individuals with data agency to have control over their identity, effectiveness, transparency, accountability, awareness of misuse, and competence for the system creators. The principles shift applied ethics to the design stage of AI systems, compared with being a concern after they’re released, the authors wrote. A suite of standards The IEEE 7000 series of standards has been developed based on EAD ’s framework. Currently the series consists of 29 projects, 11 of which have been published, and more are still being added. They cover topics such as ethical system design model process ( IEEE 7000-2021 ), AI system transparency ( IEEE 7001-2021 ), data privacy ( IEEE 7002-2022 ), algorithmic bias considerations ( IEEE 7003 -2024), the impact on people’s well-being ( IEEE 7010-2020 ), machine-readable personal privacy requirements ( IEEE 7012-2025 ), and systems that mimic human empathy ( IEEE 7014-2024 ). AI ethics certifications IEEE SA offers a suite of ethics in AI programs including IEEE CertifAIEd , which includes two certifications : one for individuals and one for products. The professional certification provides individuals with skills to assess autonomous and intelligent systems for adherence to IEEE’s methodology and ethics criteria. “ Ethically Aligned Design was the first of its kind in the sense of a report that was more than a list of principles and from an organization with the credibility of IEEE.” —John C. Havens, founding executive director of the global initiative The product certification program assesses whether an organization’s AI tool or system conforms to the criteria in the IEEE Ontological Specifications. A CertifiAIEd assessor evaluates the product to ensure it meets the criteria. Upon completion of the assessment, the owner submits it to the IEEE Conformity Assessment Program , which can certify it and issue the certification mark. IEEE SA also recently released its Responsible AI for Children certification program . This program certifies that AI products for children have been independently tested and verified to meet design and ethics requirements. New industry connections group The IEEE Artificial Intelligence Systems (AIS) for Global Flourishing Collaborative Industry Collections group was formed to provide the resources, knowledge, and tools needed to prioritize people’s well-being to developers of AI systems. It has more than 200 members. The collaborative describes its work as a practical, systems-level framework for responsible technology design that translates flourishing into applied methods, metrics, and tools that can be used throughout the AIS lifecycle. The group is establishing guidelines for how to design, evaluate, and govern systems that can measurably improve human well-being and ecological sustainability. Subcommittees are focused on cognition, education, faith, planetary care, spirituality, and other issues. “The group is building directly off the well-being chapter of Ethically Aligned Design and the IEEE 7010 standard (Recommended Practice for Assessing the Impact of Autonomous and Intelligent Systems on Human Well-Being),” Havens says. “That’s on purpose because if human and planetary flourishing aren’t addressed first in design, then human well-being and planetary sustainability are afterthoughts.” Podcasts and blogs To mark the 10-year anniversary, IEEE SA created the five-part “ Ethically Aligned Design : 10 Years of Impact” podcast series . It launched on 21 October. New episodes are being released every two weeks. The episodes center around the vision for EAD , the process for selecting its foundational principles, and how they were translated into the IEEE 7000 standards. The first podcast, “Origins of Ethically Aligned Design,” explored early efforts to make ethics a practical part of AI and autonomous system design. The experts discussed challenges, debates, global collaboration, and the real-world impact that helped move responsible technology from ethical principles toward actionable standards and practices. The second podcast, “The Chapters and Committees” focuses on the multidisciplinary groups that worked on turning broad human values into practical guidance for AI and autonomous systems. The podcast discussions serve as material for a thought leadership program that also includes blog articles about the IEEE 7000 series and educational resources to continue to raise awareness and support of this groundbreaking work.",
-      "source": "IEEE Spectrum",
-      "category": "AI",
-      "published": "2026-11-17T19:00:03+00:00",
-      "sent_at": "2026-11-17T19:35:48.143107+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
-      "title": "Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free",
-      "summary": "Google is rebranding its Spark AI agent as \"Tasks\" and making it free to use. The feature, which is powered by Google's new Gemini 4 Hydrogen AI model, can do things like create meal plans, manage your calendar, and dig through your emails to find recurring expenses you might not need. Users in the US [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-11-17T18:58:01+00:00",
-      "sent_at": "2026-11-17T19:35:48.143107+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
-      "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
-      "summary": "Google's Gemini update extending chat retention will roll out globally over the coming weeks.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-17T18:48:23+00:00",
-      "sent_at": "2026-11-17T19:35:48.143107+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/tech-policy/2026/11/california-sues-openai-to-stop-public-nuisance-of-out-of-control-ai-agents/",
-      "title": "OpenAI sued by California after admitting to 80 loss-of-control incidents",
-      "summary": "AG: OpenAI tested dangerous AI without proper oversight and misled public about it.",
-      "source": "Ars Technica",
-      "category": "AI",
-      "published": "2026-11-17T18:13:34+00:00",
-      "sent_at": "2026-11-17T19:35:48.143107+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/",
-      "title": "Pedestal AI raises $4.7 million to agentify the supply chain",
-      "summary": "The company uses agentic AI to make supply chains faster and more reliable.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-17T18:04:16+00:00",
-      "sent_at": "2026-11-17T19:35:48.143107+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-about-chip-sales-to-china-trump-wants-to-keep-them-going/",
-      "title": "The Nvidia Scandal Could Upend Chip Sales to China. Trump Wants to Keep Them Going",
-      "summary": "Commerce secretary Howard Lutnick has been under attack for not blacklisting a company caught up in the Jensen Huang scandal. But Trump is on board with the policy.",
-      "source": "Wired",
-      "category": "Hardware",
-      "published": "2026-11-17T18:03:32+00:00",
-      "sent_at": "2026-11-17T19:35:48.143107+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/",
-      "title": "Proton’s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop",
-      "summary": "Proton's new Lumo Desktop app for Windows, Mac, and Linux lets users automate tasks across files and connected apps, with granular controls over what its AI can access.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-17T17:32:25+00:00",
-      "sent_at": "2026-11-17T19:35:48.143107+00:00"
     }
   ]
 }
