@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "title": "Intellectual Debt After Generative AI",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-04T07:24:44+00:00",
+      "sent_at": "2026-12-04T09:05:58.077212+00:00"
+    },
+    {
+      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-04T04:14:12+00:00",
+      "sent_at": "2026-12-04T09:05:58.077212+00:00"
+    },
+    {
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "title": "I quit big tech to build with AI",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-04T00:55:48+00:00",
+      "sent_at": "2026-12-04T09:05:58.077212+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-04T00:38:56+00:00",
+      "sent_at": "2026-12-04T09:05:58.077212+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-04T00:35:52+00:00",
+      "sent_at": "2026-12-04T09:05:58.077212+00:00"
+    },
+    {
+      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "title": "Personal Finance in Claude",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-04T00:23:05+00:00",
+      "sent_at": "2026-12-04T09:05:58.077212+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said [&#8230;]",
+      "source": "The Verge",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-04T00:06:25+00:00",
+      "sent_at": "2026-12-04T09:05:58.077212+00:00"
+    },
+    {
+      "link": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "published": "2026-12-03T23:44:49+00:00",
+      "sent_at": "2026-12-04T09:05:58.077212+00:00"
+    },
+    {
       "link": "https://www.theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer",
       "title": "EA shows off first trailer for Iron Man, launching in 2027",
       "summary": "EA published a reveal trailer today for Marvel's Iron Man, a new single-player action-adventure title from Dead Space remake developer Motive Studio. The game is set to launch sometime in 2027 on PC, PS5, and Xbox Series X / S. The 3-minute trailer shows that the game will include a lot of Iron Man hallmarks: [&#8230;]",
@@ -2429,150 +2501,6 @@
       "category": "AI",
       "published": "2026-11-19T22:31:41+00:00",
       "sent_at": "2026-11-20T09:38:36.210640+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-      "title": "Apple may be developing its own AI agent that runs your Mac",
-      "summary": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-20T00:56:01+00:00",
-      "sent_at": "2026-11-20T01:01:33.014508+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-      "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-      "summary": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-20T00:43:50+00:00",
-      "sent_at": "2026-11-20T01:01:33.014508+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models/",
-      "title": "Anthropic rival says companies can (mostly) skip the pricey models",
-      "summary": "On the day Anthropic went public, Fireworks AI’s co-founder made the case for open-source models as a cheaper alternative, and addressed the breaches that have cost the company some customers’ trust.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-20T00:26:03+00:00",
-      "sent_at": "2026-11-20T01:01:33.014508+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2322586/job-posting-seemingly-confirms-apple-is-working-on-its-own-ai-agent-for-coding-and-other-tasks/",
-      "title": "Job posting seemingly confirms Apple is working on its own AI agent for coding and other tasks",
-      "summary": "Apple is is hiring a senior engineering manager to build \"capable, reliable and safe\" agentic tools.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-20T00:03:22+00:00",
-      "sent_at": "2026-11-20T01:01:33.014508+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/19/elon-musk-says-spacex-has-a-plan-to-eliminate-cell-phone-dead-zones/",
-      "title": "Elon Musk says SpaceX has a plan to eliminate cell phone dead zones",
-      "summary": "SpaceX CEO Elon Musk said the company has completed the design of a miniature rooftop cell tower that could provide better coverage to mobile phones and eliminate dead zones.",
-      "source": "TechCrunch",
-      "category": "Innovationen",
-      "published": "2026-11-19T23:37:56+00:00",
-      "sent_at": "2026-11-20T01:01:33.014508+00:00"
-    },
-    {
-      "link": "https://git-aarvin.github.io/mei/",
-      "title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-19T23:35:35+00:00",
-      "sent_at": "2026-11-20T01:01:33.014508+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2322541/metas-muse-charm-will-reportedly-cost-300-and-come-with-free-verizon-5g/",
-      "title": "Meta's Muse Charm will reportedly cost $300 and come with free Verizon 5G",
-      "summary": "Meta's standalone AI gadget won't be cheap, but it might come with a free data plan.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-19T22:56:42+00:00",
-      "sent_at": "2026-11-20T01:01:33.014508+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/19/want-to-see-your-live-ai-usage-on-your-macs-icons-this-clever-new-app-lets-you/",
-      "title": "Want to see your live AI usage on your Mac’s icons? This clever new app lets you",
-      "summary": "IconSwapper brings your Mac's app icons to life with real-time data, animations, and playful customizations that make your desktop more fun.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-19T22:33:26+00:00",
-      "sent_at": "2026-11-20T01:01:33.014508+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/science/2026/11/llms-will-provide-accurate-climate-info-except-when-they-wont/",
-      "title": "LLMs will provide accurate climate info, except when they won’t",
-      "summary": "Some models fare better, but all fail in similar ways.",
-      "source": "Ars Technica",
-      "category": "AI",
-      "published": "2026-11-19T18:44:39+00:00",
-      "sent_at": "2026-11-19T18:50:45.696988+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2322144/anthropic-is-now-a-public-company-worth-more-than-1-trillion/",
-      "title": "Anthropic is now a public company worth more than $1 trillion",
-      "summary": "The company was briefly valued at more than $2 trillion.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-19T18:41:26+00:00",
-      "sent_at": "2026-11-19T18:50:45.696988+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
-      "title": "Gemini on Mac can now use your computer",
-      "summary": "Google's Gemini app for macOS now has computer use, meaning it can help you \"get multi-step tasks done across your local files, desktop apps, and the web,\" the company says. Google suggests the feature might be useful for things like speeding up workflows, filling in forms, making presentations, and listing items for sale. Users will [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-11-19T18:21:13+00:00",
-      "sent_at": "2026-11-19T18:50:45.696988+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1037848/motorola-razr-flex-wide-foldable-folding-smartphone-android-leak",
-      "title": "Leaked images reveal Motorola’s wide foldable",
-      "summary": "New leaked images of Motorola's next folding smartphone shared by SammyGuru add more credence to the theory that widescreen could be the default design for foldables moving forward. Following a single leaked shot shared to Reddit yesterday, this new crop of images reveal the Motorola Razr Flex from several angles in two finishes with its [&#8230;]",
-      "source": "The Verge",
-      "category": "Hardware",
-      "published": "2026-11-19T18:19:03+00:00",
-      "sent_at": "2026-11-19T18:50:45.696988+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-      "title": "Google gives Gemini the ability to use your Mac for you",
-      "summary": "Google's latest update to Gemini brings an AI agent to the Mac that can organize files, fill out forms, and tackle multistep workflows.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-19T18:09:11+00:00",
-      "sent_at": "2026-11-19T18:50:45.696988+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2321988/google-signs-deal-with-blue-origin-to-send-satellite-data-centers-into-orbit/",
-      "title": "Google signs deal with Blue Origin to send satellite data centers into orbit",
-      "summary": "This is part of Project Suncatcher, an experiment aimed at running AI systems in space.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-19T17:38:44+00:00",
-      "sent_at": "2026-11-19T18:50:45.696988+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-      "title": "Meta’s AI agent Muse is mixing up conversations and exposing private data, report says",
-      "summary": "In some of these instances, employees said Muse surfaced messages about childcare requests they never made, career advice they never asked for, product orders they never placed, and bank account balances that didn't belong to them.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-19T17:38:40+00:00",
-      "sent_at": "2026-11-19T18:50:45.696988+00:00"
-    },
-    {
-      "link": "https://www.anthropic.com/research/claude-black-hole-physics",
-      "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-19T17:30:44+00:00",
-      "sent_at": "2026-11-19T18:50:45.696988+00:00"
     }
   ]
 }
