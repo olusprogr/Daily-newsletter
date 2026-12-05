@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-05T01:29:08+00:00",
+      "sent_at": "2026-12-05T01:31:31.060988+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-05T00:14:47+00:00",
+      "sent_at": "2026-12-05T01:31:31.060988+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+      "title": "YouTube is cutting off AI music from subscription revenue",
+      "summary": "YouTube isn't banning AI music, but it is taking a step down that path.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-04T23:38:51+00:00",
+      "sent_at": "2026-12-05T01:31:31.060988+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-04T23:32:35+00:00",
+      "sent_at": "2026-12-05T01:31:31.060988+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]",
+      "source": "The Verge",
+      "category": "Hardware",
+      "published": "2026-12-04T22:57:28+00:00",
+      "sent_at": "2026-12-05T01:31:31.060988+00:00"
+    },
+    {
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "source": "Ars Technica",
+      "category": "AI",
+      "published": "2026-12-04T22:52:03+00:00",
+      "sent_at": "2026-12-05T01:31:31.060988+00:00"
+    },
+    {
+      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "published": "2026-12-04T22:12:40+00:00",
+      "sent_at": "2026-12-05T01:31:31.060988+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-04T22:07:35+00:00",
+      "sent_at": "2026-12-05T01:31:31.060988+00:00"
+    },
+    {
       "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
       "title": "Robot dogs and drones win DARPA's disaster triage challenge",
       "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
@@ -2357,78 +2429,6 @@
       "category": "Innovationen",
       "published": "2026-11-20T19:15:00+00:00",
       "sent_at": "2026-11-21T07:57:43.703450+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/",
-      "title": "SpaceX's Starshield troubles in Ukraine could threaten its broader military business",
-      "summary": "\"Explain the changes that were made to the Starshield service in October 2026.\"",
-      "source": "Ars Technica",
-      "category": "Innovationen",
-      "published": "2026-11-20T22:16:51+00:00",
-      "sent_at": "2026-11-21T00:35:37.592689+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "summary": "Google search is making it even easier to access AI tools on the search page.",
-      "source": "Ars Technica",
-      "category": "AI",
-      "published": "2026-11-20T21:58:29+00:00",
-      "sent_at": "2026-11-21T00:35:37.592689+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-      "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-      "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-      "source": "Ars Technica",
-      "category": "AI",
-      "published": "2026-11-20T21:47:10+00:00",
-      "sent_at": "2026-11-21T00:35:37.592689+00:00"
-    },
-    {
-      "link": "https://github.com/google-deepmind/math-horizon",
-      "title": "A few hours ago Google DeepMind created a math horizon repo",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-20T21:42:21+00:00",
-      "sent_at": "2026-11-21T00:35:37.592689+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/south-korea-busts-54-students-cheating-on-national-college-admission-exam-by-deploying-emergency-disaster-alert-during-test-ai-micro-cameras-and-phones-drive-cheating-epidemic-that-forced-government-crackdown",
-      "title": "South Korea busts 54 students cheating on national college admission exam by deploying emergency disaster alert during test",
-      "summary": "The South Korean government used extra measures to prevent cheating in its national college admission exams, due to a confession from a tax accountant exam top scorer admitting to AI-assisted cheating days before the CSAT.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-20T21:00:00+00:00",
-      "sent_at": "2026-11-21T00:35:37.592689+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-      "source": "Ars Technica",
-      "category": "AI",
-      "published": "2026-11-20T20:59:08+00:00",
-      "sent_at": "2026-11-21T00:35:37.592689+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now/",
-      "title": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
-      "summary": "Techies are building technology that can advance all aspects of the world — but can they protect their hearts? That's the vulnerability that honey pots exploit.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-20T20:58:29+00:00",
-      "sent_at": "2026-11-21T00:35:37.592689+00:00"
-    },
-    {
-      "link": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-25-trillion-rout-as-sec-probe-reportedly-investigates-its-accounting-194945274.html",
-      "title": "Nvidia accounting under SEC investigation, sources say",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-11-20T20:22:41+00:00",
-      "sent_at": "2026-11-21T00:35:37.592689+00:00"
     }
   ]
 }
