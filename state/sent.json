@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-05T01:56:13+00:00",
+      "sent_at": "2026-12-05T10:09:32.159691+00:00"
+    },
+    {
+      "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-05T01:08:51+00:00",
+      "sent_at": "2026-12-05T10:09:32.159691+00:00"
+    },
+    {
+      "link": "https://echo.ls/dots-cwc/",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-05T00:32:42+00:00",
+      "sent_at": "2026-12-05T10:09:32.159691+00:00"
+    },
+    {
+      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-04T22:01:24+00:00",
+      "sent_at": "2026-12-05T10:09:32.159691+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+      "title": "Intel’s Nova Lake processors will not require new CPU cooler",
+      "summary": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-04T21:30:00+00:00",
+      "sent_at": "2026-12-05T10:09:32.159691+00:00"
+    },
+    {
+      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "source": "Ars Technica",
+      "category": "Hardware",
+      "published": "2026-12-04T21:12:07+00:00",
+      "sent_at": "2026-12-05T10:09:32.159691+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-04T21:02:42+00:00",
+      "sent_at": "2026-12-05T10:09:32.159691+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
+      "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
+      "summary": "Sogen Handa said that they built the website as a form of social activism.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-04T21:00:00+00:00",
+      "sent_at": "2026-12-05T10:09:32.159691+00:00"
+    },
+    {
       "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
@@ -2357,78 +2429,6 @@
       "category": "Hardware",
       "published": "2026-11-21T13:09:06+00:00",
       "sent_at": "2026-11-21T15:58:19.386193+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/motorola-coupon-code/",
-      "title": "Motorola Coupon Code for November 2026",
-      "summary": "Upgrade your smartphone for less with the latest Motorola promo codes, free shipping offers, and exclusive seasonal discounts.",
-      "source": "Wired",
-      "category": "Hardware",
-      "published": "2026-11-21T06:00:00+00:00",
-      "sent_at": "2026-11-21T07:57:43.703450+00:00"
-    },
-    {
-      "link": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
-      "title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-20T21:18:46+00:00",
-      "sent_at": "2026-11-21T07:57:43.703450+00:00"
-    },
-    {
-      "link": "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627",
-      "title": "US SEC's Nvidia probe is examining potential accounting issues – sources",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-11-20T20:22:41+00:00",
-      "sent_at": "2026-11-21T07:57:43.703450+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2323574/signal-now-blocks-screenshots-by-default-to-stymie-ai-agents/",
-      "title": "Signal now blocks screenshots by default to stymie AI agents",
-      "summary": "It describes the fix as incomplete and calls for a simple way for developers to opt out of AI snooping.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-20T20:18:09+00:00",
-      "sent_at": "2026-11-21T07:57:43.703450+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-      "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-      "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-20T19:53:41+00:00",
-      "sent_at": "2026-11-21T07:57:43.703450+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/jensen-huangs-lying-alarmed-nvidia-board-ahead-of-his-resignation/",
-      "title": "Jensen Huang’s ‘Lying’ Alarmed Nvidia Board Ahead of His Resignation",
-      "summary": "Amid allegations of multiple affairs, including with a direct report and an alleged Chinese intelligence asset, sources tell WIRED the Nvidia board’s main issue was the former CEO’s “lack of candor.”",
-      "source": "Wired",
-      "category": "Hardware",
-      "published": "2026-11-20T19:52:21+00:00",
-      "sent_at": "2026-11-21T07:57:43.703450+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-      "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-      "summary": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-20T19:32:08+00:00",
-      "sent_at": "2026-11-21T07:57:43.703450+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/gadgets/1037933/eufy-omni-c28-robot-vacuum-deal-sale",
-      "title": "Eufy’s Omni C28 is 53 percent off ahead of Black Friday",
-      "summary": "Hosting Thanksgiving can be fun, but cleaning up afterwards? Not so much. Eufy&#8217;s Omni C28 robot vacuum / mop hybrid can help, and thanks to an early Black Friday deal, you can pick it up at a new low price of $379.99 ($420 off its original price) at Amazon, Best Buy, or directly from Eufy [&#8230;]",
-      "source": "The Verge",
-      "category": "Innovationen",
-      "published": "2026-11-20T19:15:00+00:00",
-      "sent_at": "2026-11-21T07:57:43.703450+00:00"
     }
   ]
 }
