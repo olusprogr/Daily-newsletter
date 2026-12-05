@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-05T18:51:03+00:00",
+      "sent_at": "2026-12-05T19:03:31.141365+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/",
+      "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
+      "summary": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist.",
+      "source": "Engadget",
+      "category": "Innovationen",
+      "published": "2026-12-05T18:00:00+00:00",
+      "sent_at": "2026-12-05T19:03:31.141365+00:00"
+    },
+    {
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-05T17:24:50+00:00",
+      "sent_at": "2026-12-05T19:03:31.141365+00:00"
+    },
+    {
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-05T17:22:31+00:00",
+      "sent_at": "2026-12-05T19:03:31.141365+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2330822/coolest-chinese-gadgets-wont-find-in-us/",
+      "title": "10 of the coolest Chinese gadgets you won't find in the US",
+      "summary": "China is producing a lot more tech than cheap toys on Amazon, including these wild innovations that haven't hit the States yet.",
+      "source": "Engadget",
+      "category": "Innovationen",
+      "published": "2026-12-05T17:15:00+00:00",
+      "sent_at": "2026-12-05T19:03:31.141365+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-05T16:45:11+00:00",
+      "sent_at": "2026-12-05T19:03:31.141365+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-05T16:15:00+00:00",
+      "sent_at": "2026-12-05T19:03:31.141365+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-05T15:58:00+00:00",
+      "sent_at": "2026-12-05T19:03:31.141365+00:00"
+    },
+    {
       "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
       "summary": "",
@@ -2357,78 +2429,6 @@
       "category": "AI",
       "published": "2026-11-21T17:45:00+00:00",
       "sent_at": "2026-11-21T21:31:40.909378+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2318393/help-your-fitbit-battery-last-longer/",
-      "title": "Ways you can help your Fitbit's battery last longer",
-      "summary": "Fitbits don't last forever, but there's a couple easy ways you can get more years of step counts and heart-rate monitoring from your favorite wearable",
-      "source": "Engadget",
-      "category": "Innovationen",
-      "published": "2026-11-21T15:45:00+00:00",
-      "sent_at": "2026-11-21T15:58:19.386193+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-reportedly-struggles-to-produce-working-sram-on-its-2nm-node-putting-2027-mass-production-at-risk-company-faces-significant-challenges-using-euv-to-develop-gaa-transistors",
-      "title": "Rapidus reportedly struggles to produce working SRAM on its 2nm node, putting 2027 mass production at risk",
-      "summary": "Japan's semiconductor startup has demonstrated functioning GAA transistors, but integrating them into working memory cells appears to be a considerably greater challenge.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-21T15:30:00+00:00",
-      "sent_at": "2026-11-21T15:58:19.386193+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/35-year-old-snes-runs-chatgpt-accelerated-with-a-super-fx-2-chip-21-mhz-of-risc-muscle-speeds-2-2m-parameter-chatbot-replies",
-      "title": "35-year-old SNES runs ChatGPT, accelerated with a Super FX 2 chip — 21 MHz of RISC muscle speeds 2.2M parameter chatbot replies",
-      "summary": "Nintendo’s classic SNES console now has its own ChatGPT client, and it's accelerated by the Super FX 2 chip.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-21T15:02:17+00:00",
-      "sent_at": "2026-11-21T15:58:19.386193+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-      "title": "Can Anthropic afford to put safety first?",
-      "summary": "Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public on the Nasdaq last Thursday. The numbers are gigantic, but not really that important for this conversation, except to [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-11-21T15:00:00+00:00",
-      "sent_at": "2026-11-21T15:58:19.386193+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2324090/etsy-not-use-seller-content-train-ai/",
-      "title": "Etsy says it will not use sellers' content to train AI after they revolt over policy changes",
-      "summary": "Etsy changed its terms of use, adding a clause on AI training. Now, it has clarified that it will not use sellers' content to train AI that can copy their work.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-21T14:25:25+00:00",
-      "sent_at": "2026-11-21T15:58:19.386193+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2317890/pros-cons-using-dumb-phone-over-smartphone-2026/",
-      "title": "The pros and cons of using a dumb phone over a smartphone in 2026",
-      "summary": "Dumb phones are cheap and distraction-free, but you'll probably miss your smartphone.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-21T13:45:00+00:00",
-      "sent_at": "2026-11-21T15:58:19.386193+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2321236/how-to-use-gemini-notebook-to-turn-your-research-into-an-interactive-site/",
-      "title": "How to use Gemini Notebook to turn your research into an interactive site",
-      "summary": "Gemini Notebook's newest feature can create a website with visual aids and interactive elements (just double-check its work).",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-21T13:30:00+00:00",
-      "sent_at": "2026-11-21T15:58:19.386193+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/laptops/gaming-laptops/msi-crosshair-a16-hx-rtx-5070-ryzen-9-equipped-gaming-laptop-gets-usd400-discount-at-amazon-system-comes-with-a-free-game-in-early-black-friday-offer",
-      "title": "MSI Crosshair A16 HX RTX 5070, Ryzen 9-equipped gaming laptop gets $400 discount at Amazon",
-      "summary": "Save over $400 on this AMD Ryzen 9-equipped gaming laptop from MSI as a part of their early Black Friday deals, which also comes with a free copy of Onimusha: The Way of the Sword.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-21T13:09:06+00:00",
-      "sent_at": "2026-11-21T15:58:19.386193+00:00"
     }
   ]
 }
