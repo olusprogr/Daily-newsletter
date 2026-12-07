@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+      "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+      "summary": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-07T00:00:00+00:00",
+      "sent_at": "2026-12-07T00:55:52.901976+00:00"
+    },
+    {
+      "link": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
+      "title": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
+      "summary": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride AB have set their sights on the snowy slopes withe launch of an L4 autonomous tracked vehicle designed to deliver essential supplies to some of the most remote communities in some of the worst conditions imaginable. more…",
+      "source": "Electrek",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-06T23:02:56+00:00",
+      "sent_at": "2026-12-07T00:55:52.901976+00:00"
+    },
+    {
+      "link": "https://twitter.com/game00dev/status/2129709935953076495",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-06T22:53:09+00:00",
+      "sent_at": "2026-12-07T00:55:52.901976+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
+      "title": "This Pixel Camera feature will make sure you look your best in every photo",
+      "summary": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-06T22:00:00+00:00",
+      "sent_at": "2026-12-07T00:55:52.901976+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-06T21:42:49+00:00",
+      "sent_at": "2026-12-07T00:55:52.901976+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
+      "title": "How Google Maps uses AI to forecast traffic",
+      "summary": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-06T21:15:00+00:00",
+      "sent_at": "2026-12-07T00:55:52.901976+00:00"
+    },
+    {
+      "link": "https://studybolt.ai/",
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-06T20:59:31+00:00",
+      "sent_at": "2026-12-07T00:55:52.901976+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-06T20:29:22+00:00",
+      "sent_at": "2026-12-07T00:55:52.901976+00:00"
+    },
+    {
       "link": "https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/",
       "title": "Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal",
       "summary": "Tesla is using its customer email list to sell a SpaceX product. Owners in the US and Canada are getting a Tesla “Holiday offer” for a $99 Starlink Mini and a free first month of Roam satellite internet, valid through December 31. The timing is awkward. Tesla’s board is in the middle of negotiating a merger with SpaceX, and this blurs the line between the two companies a little more before shareholders get a say. more…",
@@ -2330,78 +2402,6 @@
       "category": "AI",
       "published": "2026-11-22T08:57:34+00:00",
       "sent_at": "2026-11-23T05:41:08.755553+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2319541/safely-clean-pc-gpu-avoid-damage/",
-      "title": "How to safely clean your PC's GPU to avoid damaging it in the process",
-      "summary": "Removing and cleaning a GPU can be intimidating, but it's actually pretty simple.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-22T22:00:00+00:00",
-      "sent_at": "2026-11-22T23:12:29.089167+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-      "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-22T21:14:07+00:00",
-      "sent_at": "2026-11-22T23:12:29.089167+00:00"
-    },
-    {
-      "link": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-22T21:01:16+00:00",
-      "sent_at": "2026-11-22T23:12:29.089167+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2319499/you-dont-need-foldable-phone-use-split-screen-android/",
-      "title": "You don't need a foldable phone to use split screen on Android",
-      "summary": "There are a few ways you can multitask on a traditional smartphone.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-22T20:15:00+00:00",
-      "sent_at": "2026-11-22T23:12:29.089167+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/software/windows/17-year-old-windows-7-gets-unofficial-directx-12-and-vulkan-1-4-support-enthusiasts-bring-nvidia-rtx-50-amd-rx-9000-and-intel-arc-gpus-to-the-aging-os",
-      "title": "17-year-old Windows 7 gets unofficial DirectX 12 and Vulkan 1.4 support",
-      "summary": "A community-developed project brings DirectX 12 and Vulkan 1.4 support to Microsoft's retired operating system, allowing modern Nvidia, AMD, and Intel graphics cards to work with Windows 7.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-22T20:03:52+00:00",
-      "sent_at": "2026-11-22T23:12:29.089167+00:00"
-    },
-    {
-      "link": "https://www.oreilly.com/radar/what-happened-to-silicon-valley/",
-      "title": "What Happened to Silicon Valley?",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-11-22T19:20:15+00:00",
-      "sent_at": "2026-11-22T23:12:29.089167+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-      "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section. They found several audio files with Suno metadata that pointed back to [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-11-22T17:25:20+00:00",
-      "sent_at": "2026-11-22T23:12:29.089167+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-squeezes-an-ai-language-model-onto-a-floppy-for-486dx-and-pentium-pc-stalwarts-tiny-2-1-needs-540kb-of-memory-and-speaks-via-pc-speaker-is-a-question-answering-transformer-with-367k-parameters",
-      "title": "Dev squeezes an AI language model onto a floppy for 486DX and Pentium PC stalwarts",
-      "summary": "An inspired developer has shoehorned a language model onto a floppy disk created especially for 486DX and Pentium PC users running DOS.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-22T11:00:00+00:00",
-      "sent_at": "2026-11-22T23:12:29.089167+00:00"
     }
   ]
 }
