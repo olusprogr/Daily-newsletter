@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-08T21:31:00+00:00",
+      "sent_at": "2026-12-08T21:44:01.955116+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging",
+      "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
+      "summary": "Shuwei “Sam” Shao, the CEO and owner of a Chinese electronics company, is accused of working with Megaspeed to finance AI servers and help ship them to China against U.S. export controls.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-08T21:30:00+00:00",
+      "sent_at": "2026-12-08T21:44:01.955116+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "title": "Apple’s robot HomeView may launch next year",
+      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The [&#8230;]",
+      "source": "The Verge",
+      "category": "Innovationen",
+      "published": "2026-12-08T21:25:51+00:00",
+      "sent_at": "2026-12-08T21:44:01.955116+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
+      "title": "Making sense of Silicon Valley’s fears of broken web encryption",
+      "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-08T21:20:00+00:00",
+      "sent_at": "2026-12-08T21:44:01.955116+00:00"
+    },
+    {
+      "link": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+      "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+      "summary": "Tesla has unveiled its 2026 Holiday Update, and “Full Self-Driving” v15 sits at the top of the list. Older Model 3 and Model Y vehicles with Intel chips also finally get Grok. The package is bigger than last year’s. Beyond the games and Santa Mode, it adds an XL font, touchscreen seat and mirror controls, and a rear display you can switch off entirely. more…",
+      "source": "Electrek",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-08T21:07:06+00:00",
+      "sent_at": "2026-12-08T21:44:01.955116+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
+      "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal",
+      "summary": "Despite catching 56 B300 AI servers, 74 units worth hundreds of millions of dollars were successfully smuggled into China.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-08T21:00:00+00:00",
+      "sent_at": "2026-12-08T21:44:01.955116+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-08T20:32:13+00:00",
+      "sent_at": "2026-12-08T21:44:01.955116+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-08T20:08:46+00:00",
+      "sent_at": "2026-12-08T21:44:01.955116+00:00"
+    },
+    {
       "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
       "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
       "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
@@ -2339,78 +2411,6 @@
       "category": "AI",
       "published": "2026-11-24T20:34:53+00:00",
       "sent_at": "2026-11-24T23:44:47.003348+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/jensen-huang-confessed-to-more-affairs-before-the-board-reinstated-him-as-nvidia-ceo-report-claims-contrite-chief-disclosed-at-least-two-additional-affairs-beyond-megaspeed-exec-and-nvidias-vp-of-health-care",
-      "title": "Jensen Huang confessed to more affairs before the board reinstated him as Nvidia CEO, report claims",
-      "summary": "Jensen Huang admitted to more affairs than the two that Nvidia's board members were already aware of before they agreed to let him return to the company as CEO, President, and board member, amid reports that one of the women involved is a Chinese spy.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-24T14:24:38+00:00",
-      "sent_at": "2026-11-24T14:31:49.601673+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/policy/trump-pressured-nvidia-to-bring-jensen-back-called-into-board-meeting-to-push-reinstatement-reports-claim-president-concerned-over-falling-stock-prices-with-huangs-return-reversing-slide",
-      "title": "Trump pressured Nvidia to bring Jensen back, called into board meeting to push reinstatement, reports claim",
-      "summary": "Nvidia's crashing stock market prices is threatening to take down the entire market with it, which is why President Donald Trump decided to intervene and steady the situation.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-24T13:45:00+00:00",
-      "sent_at": "2026-11-24T14:31:49.601673+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/24/huang-reportedly-admitted-to-more-than-two-affairs-to-nvidias-board/",
-      "title": "Huang reportedly admitted to more than two affairs to Nvidia’s board",
-      "summary": "During a meeting before his reinstatement, Huang admitted to more affairs beyond the two that have been reported in the news, according to The Wall Street Journal.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-11-24T13:29:53+00:00",
-      "sent_at": "2026-11-24T14:31:49.601673+00:00"
-    },
-    {
-      "link": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
-      "title": "Anthropic Breaks Below $83 IPO Price in Premarket Trading",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-24T13:23:47+00:00",
-      "sent_at": "2026-11-24T14:31:49.601673+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/transportation/1040676/uber-nuro-lucid-driverless-robotaxi-testing-bay-area",
-      "title": "Uber, Nuro, and Lucid kick off fully driverless robotaxi testing",
-      "summary": "Uber's high-stakes robotaxi bet is officially ditching its human safety net. Nuro, Lucid, and Uber are starting fully driverless public road testing in the San Francisco Bay Area, with employee-only rides launching shortly after. First announced in July 2025, this three-way alliance represents Uber's aggressive comeback in autonomous ride-hailing, after having abandoned its own troubled [&#8230;]",
-      "source": "The Verge",
-      "category": "Autonomes Fahren",
-      "published": "2026-11-24T13:00:00+00:00",
-      "sent_at": "2026-11-24T14:31:49.601673+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2326365/uber-and-lucid-start-testing-fully-driverless-rides-for-their-robotaxis-in-san-francisco/",
-      "title": "Uber and Lucid start testing fully driverless rides for their robotaxis in San Francisco",
-      "summary": "Uber's Lucid-made robotaxis, powered by Nuro, are almost ready to give rides to the public.",
-      "source": "Engadget",
-      "category": "Autonomes Fahren",
-      "published": "2026-11-24T13:00:00+00:00",
-      "sent_at": "2026-11-24T14:31:49.601673+00:00"
-    },
-    {
-      "link": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-      "title": "LLM agents work for their parent companies, not for you",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-24T12:40:15+00:00",
-      "sent_at": "2026-11-24T14:31:49.601673+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "source": "Ars Technica",
-      "category": "AI",
-      "published": "2026-11-24T12:30:05+00:00",
-      "sent_at": "2026-11-24T14:31:49.601673+00:00"
     }
   ]
 }
