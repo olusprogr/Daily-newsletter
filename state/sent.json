@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
+      "source": "Wired",
+      "category": "AI",
+      "published": "2026-12-08T08:53:06+00:00",
+      "sent_at": "2026-12-08T09:45:09.788831+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+      "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
+      "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
+      "source": "Wired",
+      "category": "Hardware",
+      "published": "2026-12-08T00:15:08+00:00",
+      "sent_at": "2026-12-08T09:45:09.788831+00:00"
+    },
+    {
+      "link": "https://ai-circular-economy.com/",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-08T00:08:07+00:00",
+      "sent_at": "2026-12-08T09:45:09.788831+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences/",
+      "title": "Studio drivers vs. Game Ready drivers for your PC: What's the difference?",
+      "summary": "Game Ready and Studio drivers both come from NVIDIA but they aren't built for the same job. Find out which one really deserves a spot on your PC.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-08T00:00:00+00:00",
+      "sent_at": "2026-12-08T09:45:09.788831+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+      "title": "California bill would place third-party safety auditors in major AI companies",
+      "summary": "The Assure Act would also expand the state's AI regulations to cover more companies and model development.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-07T23:53:28+00:00",
+      "sent_at": "2026-12-08T09:45:09.788831+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was [&#8230;]",
+      "source": "The Verge",
+      "category": "Hardware",
+      "published": "2026-12-07T23:51:17+00:00",
+      "sent_at": "2026-12-08T09:45:09.788831+00:00"
+    },
+    {
+      "link": "https://getfrostbyte.dev/?via=hn",
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-07T23:38:36+00:00",
+      "sent_at": "2026-12-08T09:45:09.788831+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/",
+      "title": "Intel's rumored 52-core CPU could beat AMD at its own game",
+      "summary": "Rumors about Intel's Nova Lake desktop chips are heating up ahead of CES, and the leaked specs have PC gamers wondering what AMD will do next.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-07T19:00:00+00:00",
+      "sent_at": "2026-12-08T09:45:09.788831+00:00"
+    },
+    {
       "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "title": "Instinct and DoorDash team up for agent-led deliveries",
       "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
@@ -2339,78 +2411,6 @@
       "category": "AI",
       "published": "2026-11-24T12:30:05+00:00",
       "sent_at": "2026-11-24T14:31:49.601673+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/inside-nvidia-not-everyone-is-celebrating-jensen-huangs-return/",
-      "title": "Inside Nvidia, Not Everyone Is Celebrating Jensen Huang’s Return",
-      "summary": "Some saw Huang’s resignation as an opportunity for culture change at the chip giant. “If Jensen comes back, I’m not doing any HR trainings ever again,” one employee said.",
-      "source": "Wired",
-      "category": "Hardware",
-      "published": "2026-11-24T01:35:38+00:00",
-      "sent_at": "2026-11-24T03:46:59.305150+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-      "title": "Trump engineered a risky comeback for Jensen Huang",
-      "summary": "After Nvidia's board accepted Jensen Huang's resignation as CEO, following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new reality. Appearing on Stephen A. Smith's radio show shortly after the news came out, Trump said that Huang would \"end up on his feet.\" [&#8230;]",
-      "source": "The Verge",
-      "category": "Hardware",
-      "published": "2026-11-23T22:25:12+00:00",
-      "sent_at": "2026-11-24T03:46:59.305150+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-      "title": "Welcome to elite impunity, Jensen Huang",
-      "summary": "I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice President JD Vance, who made sure it happened. Now, those of us who had some kind of basic education on what a \"free market\" is might [&#8230;]",
-      "source": "The Verge",
-      "category": "Hardware",
-      "published": "2026-11-23T22:09:26+00:00",
-      "sent_at": "2026-11-24T03:46:59.305150+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-23T22:05:50+00:00",
-      "sent_at": "2026-11-24T03:46:59.305150+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-23T22:02:05+00:00",
-      "sent_at": "2026-11-24T03:46:59.305150+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-      "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-      "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-11-23T21:47:41+00:00",
-      "sent_at": "2026-11-24T03:46:59.305150+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/how-to-win-big-betting-on-jensen-huang-listen-to-trump/",
-      "title": "How to Win Big Betting on Jensen Huang? Listen to Trump",
-      "summary": "Prediction market traders profited from the Nvidia CEO’s comeback by following the White House’s lead. “It’s 2026 and Trump is president, scandal schmandal,” says one winner.",
-      "source": "Wired",
-      "category": "Hardware",
-      "published": "2026-11-23T21:31:08+00:00",
-      "sent_at": "2026-11-24T03:46:59.305150+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "X says every Grok output is screened, but state AGs say Grok is still making CSAM.",
-      "source": "Ars Technica",
-      "category": "Innovationen",
-      "published": "2026-11-23T21:30:44+00:00",
-      "sent_at": "2026-11-24T03:46:59.305150+00:00"
     }
   ]
 }
