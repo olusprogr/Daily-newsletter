@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+      "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+      "summary": "The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-10T11:00:00+00:00",
+      "sent_at": "2026-12-10T11:01:51.051755+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement",
+      "title": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech finally debuts in The Finals",
+      "summary": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech launches today in free-to-play shooter The Finals, almost two years after its announcement at CES 2025.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-10T10:41:38+00:00",
+      "sent_at": "2026-12-10T11:01:51.051755+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+      "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn't saying what took so long to get Reflex [&#8230;]",
+      "source": "The Verge",
+      "category": "Hardware",
+      "published": "2026-12-10T10:00:00+00:00",
+      "sent_at": "2026-12-10T11:01:51.051755+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-creates-in-house-intelligence-team-to-try-to-beat-investigative-reporters-to-the-punch-general-counsel-tim-teter-hopes-gins-will-interdict-and-intercept-future-stories",
+      "title": "Nvidia creates in-house intelligence team to try to beat investigative reporters to the punch",
+      "summary": "Testifying before Congress, Nvidia general counsel Tim Teter says its new GINS team will move faster than investigative reporters to \"hopefully interdict and intercept\" future stories.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-10T10:00:00+00:00",
+      "sent_at": "2026-12-10T11:01:51.051755+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+      "source": "Wired",
+      "category": "AI",
+      "published": "2026-12-10T08:00:00+00:00",
+      "sent_at": "2026-12-10T11:01:51.051755+00:00"
+    },
+    {
+      "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-10T04:24:35+00:00",
+      "sent_at": "2026-12-10T11:01:51.051755+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-10T02:00:00+00:00",
+      "sent_at": "2026-12-10T11:01:51.051755+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-10T00:38:14+00:00",
+      "sent_at": "2026-12-10T11:01:51.051755+00:00"
+    },
+    {
       "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
       "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
       "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
@@ -2195,150 +2267,6 @@
       "category": "Hardware",
       "published": "2026-11-26T16:11:07+00:00",
       "sent_at": "2026-11-26T19:58:35.453473+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-huge-usd1-700-discount-on-an-rtx-5080-gaming-pc-from-hp-now-usd2-699-99-massive-deal-on-a-hyperx-omen-rig-with-a-24-core-intel-cpu-and-1tb-ssd",
-      "title": "Score a huge $1,700 discount on an RTX 5080 gaming PC from HP, now $2,699.99",
-      "summary": "A huge discount at HP has knocked $1,700 off a HyperX Omen 35L rig with an RTX 5080 and Intel Core Ultra 7 270K, bringing it down to $2,699.99.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-26T10:15:00+00:00",
-      "sent_at": "2026-11-26T10:25:58.200436+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/octopuses-use-a-multi-step-process-to-squeeze-into-tiny-spaces/",
-      "title": "Octopuses Use a Multi-Step Process to Squeeze Into Tiny Spaces",
-      "summary": "This flexible movement could potentially be applied to the design of soft robots that operate in confined spaces.",
-      "source": "Wired",
-      "category": "Innovationen",
-      "published": "2026-11-26T10:00:00+00:00",
-      "sent_at": "2026-11-26T10:25:58.200436+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids/",
-      "title": "New York state bans AI chatbot toys for kids",
-      "summary": "New York governor Kathy Hochul has signed into law a five-year ban on the sale of AI chatbot toys.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-26T06:02:48+00:00",
-      "sent_at": "2026-11-26T10:25:58.200436+00:00"
-    },
-    {
-      "link": "https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top",
-      "title": "Qualcomm's Oryon 3 Reaches the Top",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-11-26T03:43:24+00:00",
-      "sent_at": "2026-11-26T10:25:58.200436+00:00"
-    },
-    {
-      "link": "https://twitter.com/thsottiaux/status/2125784147889393806",
-      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-26T03:36:58+00:00",
-      "sent_at": "2026-11-26T10:25:58.200436+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-25T20:03:27+00:00",
-      "sent_at": "2026-11-26T10:25:58.200436+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-11-25T19:54:57+00:00",
-      "sent_at": "2026-11-26T10:25:58.200436+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-25T19:44:24+00:00",
-      "sent_at": "2026-11-26T10:25:58.200436+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras",
-      "title": "Now Google’s Familiar Faces AI feature works on Walmart’s $35 smart home camera too",
-      "summary": "A couple of Walmart's budget-friendly smart home cameras will be able to recognize people around your house now using Google's familiar face detection feature. A new Google Home update brings Familiar Faces support to the $35 Onn Outdoor Camera Plug-In and $77 Onn Floodlight Camera Hardwired. However, a Google Home Premium subscription is still required [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-11-26T00:04:34+00:00",
-      "sent_at": "2026-11-26T01:31:57.276667+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-11-25T22:44:32+00:00",
-      "sent_at": "2026-11-26T01:31:57.276667+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-11-25T21:51:26+00:00",
-      "sent_at": "2026-11-26T01:31:57.276667+00:00"
-    },
-    {
-      "link": "https://github.com/lsernau/grh-lean",
-      "title": "Much shorter version of GRH Lean verification from Anthropic",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-25T21:48:10+00:00",
-      "sent_at": "2026-11-26T01:31:57.276667+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-25T21:18:02+00:00",
-      "sent_at": "2026-11-26T01:31:57.276667+00:00"
-    },
-    {
-      "link": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/",
-      "title": "Tesla quietly sets up a company at German machine maker EMAG’s HQ",
-      "summary": "Tesla has registered a new German company whose business address is the headquarters of EMAG, a struggling machine-tool maker that builds production equipment for the gears inside humanoid robots. Neither company confirmed a deal. But the paper trail is hard to ignore, and it lines up neatly with Tesla’s push to mass-produce Optimus. more…",
-      "source": "Electrek",
-      "category": "Innovationen",
-      "published": "2026-11-25T21:00:40+00:00",
-      "sent_at": "2026-11-26T01:31:57.276667+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-      "title": "Google search alternative Kagi launches Gmail rival",
-      "summary": "The pitch is an unusual combination of privacy promises and AI features.",
-      "source": "Ars Technica",
-      "category": "AI",
-      "published": "2026-11-25T20:57:09+00:00",
-      "sent_at": "2026-11-26T01:31:57.276667+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "title": "FCC approves SpaceX plan to put AI data centers in space",
-      "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-25T20:56:44+00:00",
-      "sent_at": "2026-11-26T01:31:57.276667+00:00"
     }
   ]
 }
