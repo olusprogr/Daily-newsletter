@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-11T02:39:54+00:00",
+      "sent_at": "2026-12-11T05:15:12.504894+00:00"
+    },
+    {
+      "link": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
+      "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-11T01:58:35+00:00",
+      "sent_at": "2026-12-11T05:15:12.504894+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-11T00:55:42+00:00",
+      "sent_at": "2026-12-11T05:15:12.504894+00:00"
+    },
+    {
+      "link": "https://github.com/BaaRai/ARTEX",
+      "title": "Artex: AI autonomous penetration testing system",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-11T00:31:36+00:00",
+      "sent_at": "2026-12-11T05:15:12.504894+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "source": "Wired",
+      "category": "AI",
+      "published": "2026-12-11T00:00:13+00:00",
+      "sent_at": "2026-12-11T05:15:12.504894+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+      "source": "Wired",
+      "category": "Hardware",
+      "published": "2026-12-10T23:21:20+00:00",
+      "sent_at": "2026-12-11T05:15:12.504894+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+      "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+      "summary": "The company says it doesn't allow \"general purpose AI assistants\" like Instinct to use its platform.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-10T22:50:58+00:00",
+      "sent_at": "2026-12-11T05:15:12.504894+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-10T21:59:56+00:00",
+      "sent_at": "2026-12-11T05:15:12.504894+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
       "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
       "summary": "The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.",
@@ -2123,150 +2195,6 @@
       "category": "AI",
       "published": "2026-11-27T06:44:34+00:00",
       "sent_at": "2026-11-27T11:44:22.437665+00:00"
-    },
-    {
-      "link": "https://www.nytimes.com/2026/11/25/us/waymo-denver-egg-throwing.html",
-      "title": "A man in Denver has been throwing eggs at Waymo vehicles",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Autonomes Fahren",
-      "published": "2026-11-26T21:16:41+00:00",
-      "sent_at": "2026-11-27T02:43:13.655341+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/dennys-touts-renewed-support-for-nvidia-ceo-jensen-huang-following-reinstatement-says-some-things-you-just-dont-take-off-the-menu",
-      "title": "Denny’s touts renewed support for Nvidia CEO Jensen Huang following reinstatement",
-      "summary": "Denny's, the diner where Jensen Huang came up with the idea for Nvidia, has posted a 200-word statement to X in which it expressed its delight at his return to Nvidia after he initially resigned and admitted to an affair with a suspected Chinese spy.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-26T21:00:00+00:00",
-      "sent_at": "2026-11-27T02:43:13.655341+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-26T20:03:54+00:00",
-      "sent_at": "2026-11-27T02:43:13.655341+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-      "title": "Is Alice Huang a spy or not?",
-      "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-11-26T20:00:00+00:00",
-      "sent_at": "2026-11-27T02:43:13.655341+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-26T16:00:00+00:00",
-      "sent_at": "2026-11-27T02:43:13.655341+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/photonics/inside-the-indium-phosphide-squeeze-and-the-optical-boom-inp-remains-tightly-constrained-as-the-demand-from-ai-puts-the-entire-supply-chain-under-pressure",
-      "title": "Exploring the Indium phosphide supply chain — the material constraint tightening the optical interconnect bottleneck",
-      "summary": "The AI industry's shift to optical interconnects is overwhelming the concentrated InP supply chain behind lasers, transceivers, and co-packaged optics.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-26T16:00:00+00:00",
-      "sent_at": "2026-11-27T02:43:13.655341+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license",
-      "title": "Nvidia stops AI GPU shipments to Southeast Asia amid purported China cloud access ban, report claims",
-      "summary": "Data centers in Singapore, Malaysia, Thailand, and Indonesia are now required to obtain export licenses if they want to get their Nvidia AI GPUs delivered.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-26T16:00:00+00:00",
-      "sent_at": "2026-11-27T02:43:13.655341+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2329150/man-sentenced-to-47-month-prison-sentence-after-using-ai-impersonate-streamer/",
-      "title": "Man sentenced to 47 months in prison after using AI to impersonate streamer N3on",
-      "summary": "David Anthony Sanchez, the man who impersonated N3on, scammed victims out of $260,000 worth of cryptocurrency.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-26T15:50:37+00:00",
-      "sent_at": "2026-11-27T02:43:13.655341+00:00"
-    },
-    {
-      "link": "https://electrek.co/2026/11/26/roborock-rockmow-robot-mowers-yozma-in-10-pro-electric-dirt-bike-more/",
-      "title": "Roborock RockMow robot mowers up to $2,249 off at best prices, Yozma IN 10 Pro e-dirt bike exclusive new $1,519 low, more",
-      "summary": "The Amazon Black Friday Sale is still going for a while longer, and we’ve got a mix of new appearances with longer-running Green Deals, while the massive majority of savings you can jump on being in our Thanksgiving Green Deals hub . First up, we spotted roborock’s latest RockMow Robot Lawn Mowers at up to $2,249 savings for their best prices to date. We also spotted the popular Yozma IN 10 Pro Electric Dirt Bike hitting an exclusively new $1,519 low with increased savings, as well as EGO’s 21-inch Cordless Select Cut and Touch Drive Mower Kit at $580 , the Govee Matter Outdoor Lamp Post at a new $125 low , and more down below. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories . more…",
-      "source": "Electrek",
-      "category": "Innovationen",
-      "published": "2026-11-26T19:00:00+00:00",
-      "sent_at": "2026-11-26T19:58:35.453473+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
-      "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
-      "summary": "In the same week that NVIDIA reinstated Jensen Huang as its CEO, the company has reportedly also blocked shipments to Southeast Asia.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-26T18:09:18+00:00",
-      "sent_at": "2026-11-26T19:58:35.453473+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/two-californian-nvidia-ai-chip-customers-are-really-chinese-owned-companies-used-as-workaround-for-government-export-controls",
-      "title": "Two Californian Nvidia AI chip customers are really Chinese-owned",
-      "summary": "Nvidia sells its advanced AI chips to two Californian companies with links to Chinese parent companies, including one that has already been blacklisted. Nvidia is only allowed to sell to specific companies, with export controls intended to prevent these chips from falling into the wrong hands in China.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-26T18:00:00+00:00",
-      "sent_at": "2026-11-26T19:58:35.453473+00:00"
-    },
-    {
-      "link": "https://diseasescuredbyai.com/",
-      "title": "Tracking Diseases Cured by AI",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-26T17:16:41+00:00",
-      "sent_at": "2026-11-26T19:58:35.453473+00:00"
-    },
-    {
-      "link": "https://devnull.land/amd-specific-llama-cpp",
-      "title": "AMD Specific Patches for Llama.cpp",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-11-26T17:11:29+00:00",
-      "sent_at": "2026-11-26T19:58:35.453473+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/credit-rating-agency-puts-nvidia-on-notice-for-possible-downgrade-s-and-p-global-ratings-says-board-members-may-have-compromised-their-independence",
-      "title": "Credit rating agency puts Nvidia on notice for possible downgrade",
-      "summary": "S&amp;P Global Ratings says that it could lower Nvidia's credit rating because of various risks that it faces, including the smuggling allegations and the fact the lack of succession planning for its CEO.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-26T17:00:00+00:00",
-      "sent_at": "2026-11-26T19:58:35.453473+00:00"
-    },
-    {
-      "link": "https://twitter.com/ElliotC1/status/2125689373337489419",
-      "title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-26T16:55:15+00:00",
-      "sent_at": "2026-11-26T19:58:35.453473+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/dram/electronics-manufacturers-set-up-memory-war-rooms-to-find-lock-in-dram-supplies-amid-worst-shortage-in-history-employees-scour-ebay-contact-hundreds-of-brokers-and-snap-up-even-small-batches-of-just-5-to-12-units",
-      "title": "Electronics manufacturers set up memory 'war rooms' to find, lock in DRAM supplies amid worst shortage in history",
-      "summary": "The memory chip shortage is forcing companies to find supplies using non-traditional avenues, such as online listings and the gray market. Some have even taken out loans just to have enough cash to buy chips as soon as they become available.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-26T16:11:07+00:00",
-      "sent_at": "2026-11-26T19:58:35.453473+00:00"
     }
   ]
 }
