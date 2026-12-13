@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "published": "2026-12-13T01:03:29+00:00",
+      "sent_at": "2026-12-13T05:00:35.451114+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+      "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+      "summary": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-13T00:45:00+00:00",
+      "sent_at": "2026-12-13T05:00:35.451114+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
+      "title": "8 iconic '90s and '00s phones every millennial remembers",
+      "summary": "Before today's standardized smartphone world, cell phones had tons of cool and varied designs.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-13T00:15:00+00:00",
+      "sent_at": "2026-12-13T05:00:35.451114+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
+      "title": "What 'Ti' means on an NVIDIA graphics card",
+      "summary": "That small label on NVIDIA's graphics cards says more than you might think. Here's how to read it so you can pick the right GPU for your budget.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-12T23:00:00+00:00",
+      "sent_at": "2026-12-13T05:00:35.451114+00:00"
+    },
+    {
+      "link": "https://math.mit.edu/~drew/erh/",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-12T22:48:46+00:00",
+      "sent_at": "2026-12-13T05:00:35.451114+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
+      "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
+      "summary": "Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-12T22:15:00+00:00",
+      "sent_at": "2026-12-13T05:00:35.451114+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
+      "title": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how",
+      "summary": "In the early '00s, a looming engineering problem forced a major shift in computing, reshaping processor design and influencing the devices we use today.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-12T21:45:00+00:00",
+      "sent_at": "2026-12-13T05:00:35.451114+00:00"
+    },
+    {
+      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-12T21:35:37+00:00",
+      "sent_at": "2026-12-13T05:00:35.451114+00:00"
+    },
+    {
       "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
       "title": "AI fan films have none of their low-budget predecessors’ human charm",
       "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
@@ -1907,222 +1979,6 @@
       "category": "AI",
       "published": "2026-11-28T10:37:40+00:00",
       "sent_at": "2026-11-29T09:49:14.692918+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
-      "title": "Are Intel Arc GPUs still worth buying in 2026?",
-      "summary": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-29T00:30:00+00:00",
-      "sent_at": "2026-11-29T01:51:27.152303+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "source": "TechCrunch",
-      "category": "Innovationen",
-      "published": "2026-11-28T22:28:01+00:00",
-      "sent_at": "2026-11-29T01:51:27.152303+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-28T20:45:00+00:00",
-      "sent_at": "2026-11-29T01:51:27.152303+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
-      "title": "$120 wearable LED pin acts as a 'watermark for humans' to fight deepfakes",
-      "summary": "The Protector, a wearable ESP32-S3-powered pin packed with an LED matrix, is designed to be a 'watermark for humans' who regularly appear in video recordings.",
-      "source": "Tom's Hardware",
-      "category": "Innovationen",
-      "published": "2026-11-28T14:30:00+00:00",
-      "sent_at": "2026-11-29T01:51:27.152303+00:00"
-    },
-    {
-      "link": "https://github.com/RiccardoSottini/AffrescoUI",
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-28T14:09:39+00:00",
-      "sent_at": "2026-11-29T01:51:27.152303+00:00"
-    },
-    {
-      "link": "https://koppar.ai/blog/lte-modem-bring-up/",
-      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-28T14:06:19+00:00",
-      "sent_at": "2026-11-29T01:51:27.152303+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-28T14:00:00+00:00",
-      "sent_at": "2026-11-29T01:51:27.152303+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
-      "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
-      "summary": "Caveman employs mining rig for local AI, finds a PCIe x1 slot is more than enough — link only 10% busy even when using multiple cards",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-28T14:00:00+00:00",
-      "sent_at": "2026-11-29T01:51:27.152303+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones/",
-      "title": "5 noteworthy iOS 27 features you can't get on older iPhones",
-      "summary": "From Siri AI to camera tools, some features are restricted to newer models.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-11-28T19:45:00+00:00",
-      "sent_at": "2026-11-28T20:43:58.684444+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
-      "title": "The Reason NVIDIA's First GPU Was So Iconic",
-      "summary": "NVIDIA's first GPU was the start of a major graphics card revolution.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-28T18:00:00+00:00",
-      "sent_at": "2026-11-28T20:43:58.684444+00:00"
-    },
-    {
-      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-28T17:53:02+00:00",
-      "sent_at": "2026-11-28T20:43:58.684444+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-11-28T17:46:47+00:00",
-      "sent_at": "2026-11-28T20:43:58.684444+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2325993/pc-motherboard-repair-or-replace/",
-      "title": "Should you repair or replace your PC's motherboard?",
-      "summary": "Fixing is likely cheaper, but replacing a board can sometimes come down to an upgrade that may be beneficial to you in the long run.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-11-28T16:15:00+00:00",
-      "sent_at": "2026-11-28T20:43:58.684444+00:00"
-    },
-    {
-      "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-      "title": "If AI takes every job who will buy things?",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-28T16:09:11+00:00",
-      "sent_at": "2026-11-28T20:43:58.684444+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-      "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
-      "summary": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being under export controls.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-28T15:22:32+00:00",
-      "sent_at": "2026-11-28T20:43:58.684444+00:00"
-    },
-    {
-      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "title": "Physics Breakthrough Simulator",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Innovationen",
-      "published": "2026-11-28T14:52:45+00:00",
-      "sent_at": "2026-11-28T20:43:58.684444+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-      "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
-      "summary": "An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-28T12:00:00+00:00",
-      "sent_at": "2026-11-28T12:41:35.733342+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/black-friday-robot-vacuum-deals-11-28-2026/",
-      "title": "Best Black Friday Robot Vacuum Deals from Roborock (2026): Up to 60% Off",
-      "summary": "A few of the best robot vacuums I’ve tested from the brand are at their lowest prices ever.",
-      "source": "Wired",
-      "category": "Innovationen",
-      "published": "2026-11-28T10:50:44+00:00",
-      "sent_at": "2026-11-28T12:41:35.733342+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off",
-      "title": "Thermaltake’s budget RTX 5060 Ti gaming desktops are as little as $1,299",
-      "summary": "Both prebuilt gaming PCs come with Nvidia's RTX 5060 Ti 8GB graphics, 1TB of storage, RGB cooling, and an Intel AI software bundle, while also including a holiday bundle with two PC games.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-28T10:45:00+00:00",
-      "sent_at": "2026-11-28T12:41:35.733342+00:00"
-    },
-    {
-      "link": "https://github.com/skeeto/prospero",
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-27T20:23:14+00:00",
-      "sent_at": "2026-11-28T12:41:35.733342+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/desktops/gaming-pcs/ibuypowers-black-friday-offers-net-you-usd650-off-powerful-rtx-5080-prebuilt-pc-stackable-offer-code-can-net-you-a-bargain-bundle-with-a-free-monitor-and-peripherals",
-      "title": "iBuyPower’s Black Friday offers net you $650 off powerful RTX 5080 prebuilt PC",
-      "summary": "Prebuilt PC extraordinaires iBuyPower is having a huge Black Friday sale across a whole range of products, including a powerful bundle on an all-AMD Ryzen 9 7800X3D / RX 9070 XT build, which will also net you free bundled extras, including a set of Asus peripherals and a 144Hz FHD MSI gaming monitor, and a total of $650 off an RTX 5080 gaming PC",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-27T17:30:00+00:00",
-      "sent_at": "2026-11-28T12:41:35.733342+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes",
-      "title": "China’s AI hardware push is moving beyond GPUs to the PCBs underneath them — Beijing races to corner the market on copper foil and micro-drill bits as board complexity explodes",
-      "summary": "AI hardware bottlenecks are expanding beyond GPUs to the PCBs underneath them. As AI servers like Rubin Ultra push PCB layers toward 78 layers using denser laminates, drill bits are wearing out 10 times faster than normal, while high-speed signalling stretches the demand for smooth copper foil.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-11-27T17:00:00+00:00",
-      "sent_at": "2026-11-28T12:41:35.733342+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/gpus/this-usd619-powercolor-radeon-rx-9070-gre-is-the-cheapest-around-this-black-friday-grab-a-great-1080p-or-1440p-gaming-upgrade-for-a-great-price",
-      "title": "This $619 PowerColor Radeon RX 9070 GRE is the cheapest around this Black Friday",
-      "summary": "PowerColor's Radeon RX 9070 GRE is just $619 at Amazon this Black Friday — a rare midrange gaming GPU deal in today's tough market.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-27T16:41:32+00:00",
-      "sent_at": "2026-11-28T12:41:35.733342+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/motherboards/best-motherboard-deals-amd-intel",
-      "title": "Best motherboard deals 2026",
-      "summary": "Here are the best Black Friday motherboard deals available right now. We're constantly updating this list with the best deals across all your favorite retailers.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-27T15:42:24+00:00",
-      "sent_at": "2026-11-28T12:41:35.733342+00:00"
     }
   ]
 }
