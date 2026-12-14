@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "title": "Young viewers are losing interest in AI-made content",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-14T01:37:28+00:00",
+      "sent_at": "2026-12-14T09:19:33.031445+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/",
+      "title": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
+      "summary": "Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-14T00:30:00+00:00",
+      "sent_at": "2026-12-14T09:19:33.031445+00:00"
+    },
+    {
+      "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+      "title": "Kaiser nurses set to strike over AI",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-13T22:58:35+00:00",
+      "sent_at": "2026-12-14T09:19:33.031445+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2338825/how-get-better-results-claude/",
+      "title": "How to get better results from Claude",
+      "summary": "With these tips, you'll be a Claude pro before long.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-13T22:15:00+00:00",
+      "sent_at": "2026-12-14T09:19:33.031445+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-13T15:00:00+00:00",
+      "sent_at": "2026-12-14T09:19:33.031445+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+      "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
+      "summary": "City defense game Kyiv 2027 is scheduled for launch at the end of 2027.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-13T14:25:00+00:00",
+      "sent_at": "2026-12-14T09:19:33.031445+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+      "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
+      "summary": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-13T13:30:00+00:00",
+      "sent_at": "2026-12-14T09:19:33.031445+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+      "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
+      "summary": "Five TSMC Lego sets are up for pre-order on the official employee store.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-13T12:35:00+00:00",
+      "sent_at": "2026-12-14T09:19:33.031445+00:00"
+    },
+    {
       "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "title": "Claude users’ biggest request is AI safety",
       "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
@@ -1871,78 +1943,6 @@
       "category": "Innovationen",
       "published": "2026-11-29T19:46:59+00:00",
       "sent_at": "2026-11-30T11:00:17.338936+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/get-a-corsair-desktop-pc-loaded-with-an-rtx-5090-a-ryzen-9-9800x3d-and-64-gb-of-ram-and-a-massive-4tb-ssd-for-usd2-100-off-fully-loaded-machine-around-the-graphics-card-is-exceedingly-discounted",
-      "title": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM and a massive 4TB SSD for $2,100 off",
-      "summary": "Get a Corsair desktop PC loaded with an RTX 5090, a Ryzen 9 9800X3D, and 64 GB of RAM for $8,999.99 — fully loaded machine around the graphics card is exceedingly discounted",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-30T01:00:00+00:00",
-      "sent_at": "2026-11-30T01:04:27.155480+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-      "source": "TechCrunch",
-      "category": "Innovationen",
-      "published": "2026-11-30T00:00:00+00:00",
-      "sent_at": "2026-11-30T01:04:27.155480+00:00"
-    },
-    {
-      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "title": "Claude and I found a dwarf planet candidate",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-29T23:39:37+00:00",
-      "sent_at": "2026-11-30T01:04:27.155480+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/gpus/best-gaming-graphics-card-gpu-deals-nvidia-rtx-amd-intel",
-      "title": "Best Cyber Monday gaming GPU deals 2026",
-      "summary": "Save money on GeForce, Radeon, and Arc graphics cards. We're constantly updating this list with the best Cyber Monday GPU deals across all sales at all retailers.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-11-29T22:51:12+00:00",
-      "sent_at": "2026-11-30T01:04:27.155480+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "source": "TechCrunch",
-      "category": "Innovationen",
-      "published": "2026-11-29T21:54:57+00:00",
-      "sent_at": "2026-11-30T01:04:27.155480+00:00"
-    },
-    {
-      "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-29T21:46:02+00:00",
-      "sent_at": "2026-11-30T01:04:27.155480+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
-      "source": "The Verge",
-      "category": "Hardware",
-      "published": "2026-11-29T21:43:48+00:00",
-      "sent_at": "2026-11-30T01:04:27.155480+00:00"
-    },
-    {
-      "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-11-29T19:54:02+00:00",
-      "sent_at": "2026-11-30T01:04:27.155480+00:00"
     }
   ]
 }
