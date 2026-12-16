@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
+      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+      "summary": "Generated Computers’ open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-16T15:00:00+00:00",
+      "sent_at": "2026-12-16T15:02:43.511381+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+      "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what [&#8230;]",
+      "source": "The Verge",
+      "category": "Hardware",
+      "published": "2026-12-16T14:59:53+00:00",
+      "sent_at": "2026-12-16T15:02:43.511381+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
+      "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+      "summary": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch. Viral videos from researchers and hobbyists have raised concerns about 6.3 Astra's improved vision and audio capabilities, which appear to have unlocked use cases that were previously impossible for a general-purpose AI model.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-16T14:15:56+00:00",
+      "sent_at": "2026-12-16T15:02:43.511381+00:00"
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "published": "2026-12-16T14:10:00+00:00",
+      "sent_at": "2026-12-16T15:02:43.511381+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-16T14:00:00+00:00",
+      "sent_at": "2026-12-16T15:02:43.511381+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+      "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
+      "summary": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind in the US. For several years, delivery robots have been confined to isolated, geofenced neighborhood zones and [&#8230;]",
+      "source": "The Verge",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-16T14:00:00+00:00",
+      "sent_at": "2026-12-16T15:02:43.511381+00:00"
+    },
+    {
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+      "source": "MIT Technology Review",
+      "category": "AI",
+      "published": "2026-12-16T13:30:00+00:00",
+      "sent_at": "2026-12-16T15:02:43.511381+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-16T13:13:06+00:00",
+      "sent_at": "2026-12-16T15:02:43.511381+00:00"
+    },
+    {
       "link": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
       "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
       "summary": "Google Gemini's 'Computer Use' feature on Mac doesn't require a paid subscription anymore.",
@@ -1799,78 +1871,6 @@
       "category": "AI",
       "published": "2026-12-03T15:00:00+00:00",
       "sent_at": "2026-12-03T16:17:14.694925+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-02T13:01:50+00:00",
-      "sent_at": "2026-12-02T13:32:49.950617+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
-      "title": "You can now hail a robotaxi through Uber in Las Vegas",
-      "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
-      "source": "Ars Technica",
-      "category": "Autonomes Fahren",
-      "published": "2026-12-02T13:00:22+00:00",
-      "sent_at": "2026-12-02T13:32:49.950617+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-02T13:00:00+00:00",
-      "sent_at": "2026-12-02T13:32:49.950617+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "title": "Motional goes driverless in Las Vegas",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-      "source": "TechCrunch",
-      "category": "Autonomes Fahren",
-      "published": "2026-12-02T13:00:00+00:00",
-      "sent_at": "2026-12-02T13:32:49.950617+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
-      "title": "Spotify Wrapped 2026 ships you with your favorite artists",
-      "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumption recaps. Some of the new additions [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-02T13:00:00+00:00",
-      "sent_at": "2026-12-02T13:32:49.950617+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
-      "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
-      "summary": "The Nvidia CEO finally admitted to having some knowledge of chip diversion but still denied knowing about a lot of things regarding his trillion-dollar company.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-02T12:53:04+00:00",
-      "sent_at": "2026-12-02T13:32:49.950617+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-02T12:27:57+00:00",
-      "sent_at": "2026-12-02T13:32:49.950617+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-      "title": "Will Congress hunt Jensen Huang for sport?",
-      "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of [&#8230;]",
-      "source": "The Verge",
-      "category": "Hardware",
-      "published": "2026-12-02T12:00:00+00:00",
-      "sent_at": "2026-12-02T13:32:49.950617+00:00"
     }
   ]
 }
