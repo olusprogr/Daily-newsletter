@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-17T20:52:29+00:00",
+      "sent_at": "2026-12-17T20:56:11.094900+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+      "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+      "summary": "He also partially put the blame of export control failures to other members of the Trump administration.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-17T20:30:00+00:00",
+      "sent_at": "2026-12-17T20:56:11.094900+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-17T19:55:41+00:00",
+      "sent_at": "2026-12-17T20:56:11.094900+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
+      "source": "Wired",
+      "category": "Hardware",
+      "published": "2026-12-17T19:36:49+00:00",
+      "sent_at": "2026-12-17T20:56:11.094900+00:00"
+    },
+    {
+      "link": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+      "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+      "summary": "Tesla says its driverless “Robotaxi” fleet has injured zero people. Count its crashes the way Waymo counts its own, and Tesla has two injury crashes. That puts the two companies at practically the same rate: 0.64 injury crashes per million miles for Tesla and 0.63 for Waymo. But Waymo has 339 million driverless miles behind its number. Tesla has 3.1 million. more…",
+      "source": "Electrek",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-17T19:27:56+00:00",
+      "sent_at": "2026-12-17T20:56:11.094900+00:00"
+    },
+    {
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "source": "Ars Technica",
+      "category": "AI",
+      "published": "2026-12-17T19:18:22+00:00",
+      "sent_at": "2026-12-17T20:56:11.094900+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+      "summary": "Chat with Claude in more languages or quickly dictate text in this update.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-17T19:05:41+00:00",
+      "sent_at": "2026-12-17T20:56:11.094900+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-17T18:53:08+00:00",
+      "sent_at": "2026-12-17T20:56:11.094900+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
       "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup",
       "summary": "Lenovo could unveil the Legion 7n at its January 6 Tech World event, potentially giving RTX Spark its first dedicated Legion gaming laptop.",
@@ -2087,78 +2159,6 @@
       "category": "Hardware",
       "published": "2026-12-03T23:44:49+00:00",
       "sent_at": "2026-12-04T09:05:58.077212+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer",
-      "title": "EA shows off first trailer for Iron Man, launching in 2027",
-      "summary": "EA published a reveal trailer today for Marvel's Iron Man, a new single-player action-adventure title from Dead Space remake developer Motive Studio. The game is set to launch sometime in 2027 on PC, PS5, and Xbox Series X / S. The 3-minute trailer shows that the game will include a lot of Iron Man hallmarks: [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-03T16:11:16+00:00",
-      "sent_at": "2026-12-03T16:17:14.694925+00:00"
-    },
-    {
-      "link": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
-      "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
-      "summary": "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won’t make it to production. According to The Information, which cited two people familiar with the matter yesterday, the board hit memory bandwidth problems and Elon Musk decided to cancel it. The news lands 10 days after Musk cut AI4.5’s RAM from 32GB to 24GB and said Tesla’s next chip, AI5, is going to Optimus. Tesla’s cars are now left without a next-generation computer on the roadmap. more…",
-      "source": "Electrek",
-      "category": "Hardware",
-      "published": "2026-12-03T16:10:26+00:00",
-      "sent_at": "2026-12-03T16:17:14.694925+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-12-03T15:48:02+00:00",
-      "sent_at": "2026-12-03T16:17:14.694925+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-      "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-03T15:44:54+00:00",
-      "sent_at": "2026-12-03T16:17:14.694925+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-03T15:17:42+00:00",
-      "sent_at": "2026-12-03T16:17:14.694925+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-03T15:16:24+00:00",
-      "sent_at": "2026-12-03T16:17:14.694925+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/save-usd90-on-this-3-item-gaming-combo-with-ryzen-7-5800x3d-32gb-ram-and-asus-tuf-gaming-motherboard-from-newegg-only-usd578-buys-your-way-into-a-capable-am4-based-rig",
-      "title": "Save $90 on this 3-item gaming combo with Ryzen 7 5800X3D, 32GB RAM, and Asus TUF Gaming motherboard from Newegg",
-      "summary": "This AM4-based combo is still plenty potent and a lot easier on the wallet. Save $90 on this potent AM4-based combo with a Ryzen 7 5800X3D, 32GB of Geil RAM, and an Asus motherboard for only $578.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-03T15:16:15+00:00",
-      "sent_at": "2026-12-03T16:17:14.694925+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "title": "The head of Zocdoc is preparing for a world without websites",
-      "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-03T15:00:00+00:00",
-      "sent_at": "2026-12-03T16:17:14.694925+00:00"
     }
   ]
 }
