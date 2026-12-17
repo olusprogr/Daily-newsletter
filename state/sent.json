@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
+      "title": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup",
+      "summary": "Lenovo could unveil the Legion 7n at its January 6 Tech World event, potentially giving RTX Spark its first dedicated Legion gaming laptop.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-17T15:59:48+00:00",
+      "sent_at": "2026-12-17T16:15:57.400598+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/",
+      "title": "LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason",
+      "summary": "Because gamers really need AI tips on demand.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-17T15:52:20+00:00",
+      "sent_at": "2026-12-17T16:15:57.400598+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+      "title": "The Halide camera app is now faster at capturing photos",
+      "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percent faster, while yesterday's update [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-17T15:50:56+00:00",
+      "sent_at": "2026-12-17T16:15:57.400598+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
+      "title": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC",
+      "summary": "The free utility adds CUDA-based frame interpolation alongside NVIDIA's Video Effects SDK for both local and browser playback.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-17T15:45:00+00:00",
+      "sent_at": "2026-12-17T16:15:57.400598+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-17T15:21:16+00:00",
+      "sent_at": "2026-12-17T16:15:57.400598+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+      "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
+      "summary": "The theft has been going on for months and even involved employees working directly on the production line.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-17T15:15:00+00:00",
+      "sent_at": "2026-12-17T16:15:57.400598+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+      "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-17T15:00:00+00:00",
+      "sent_at": "2026-12-17T16:15:57.400598+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-17T15:00:00+00:00",
+      "sent_at": "2026-12-17T16:15:57.400598+00:00"
+    },
+    {
       "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
       "title": "How Higgsfield built a fast-growing business around AI video",
       "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
