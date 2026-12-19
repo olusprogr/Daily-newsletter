@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
+      "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
+      "summary": "Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app.",
+      "source": "Engadget",
+      "category": "Innovationen",
+      "published": "2026-12-19T21:00:00+00:00",
+      "sent_at": "2026-12-19T21:52:31.217042+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-19T20:43:28+00:00",
+      "sent_at": "2026-12-19T21:52:31.217042+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-19T20:05:57+00:00",
+      "sent_at": "2026-12-19T21:52:31.217042+00:00"
+    },
+    {
+      "link": "https://twitter.com/ylecun/status/2134295429923676256",
+      "title": "It's Time to Declaude",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-19T18:51:14+00:00",
+      "sent_at": "2026-12-19T21:52:31.217042+00:00"
+    },
+    {
+      "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "title": "Brilliant computer chip Diné weaving",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "published": "2026-12-19T17:58:06+00:00",
+      "sent_at": "2026-12-19T21:52:31.217042+00:00"
+    },
+    {
+      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-19T17:41:33+00:00",
+      "sent_at": "2026-12-19T21:52:31.217042+00:00"
+    },
+    {
+      "link": "https://twitter.com/AryehDubois/status/2134304218479788331",
+      "title": "Why Anthropic is in panic now",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-19T16:39:31+00:00",
+      "sent_at": "2026-12-19T21:52:31.217042+00:00"
+    },
+    {
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-19T14:06:24+00:00",
+      "sent_at": "2026-12-19T21:52:31.217042+00:00"
+    },
+    {
       "link": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
       "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
       "summary": "Physical AI experts Oxa made a bit of history this week, by becoming the first company in the world to have a Physical AI certified to perform a safety function under the EU’s new TÜV SÜD Machinery Regulation. more…",
@@ -2375,78 +2447,6 @@
       "category": "AI",
       "published": "2026-12-05T17:04:27+00:00",
       "sent_at": "2026-12-06T01:27:45.817616+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-05T18:51:03+00:00",
-      "sent_at": "2026-12-05T19:03:31.141365+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/",
-      "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
-      "summary": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist.",
-      "source": "Engadget",
-      "category": "Innovationen",
-      "published": "2026-12-05T18:00:00+00:00",
-      "sent_at": "2026-12-05T19:03:31.141365+00:00"
-    },
-    {
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-05T17:24:50+00:00",
-      "sent_at": "2026-12-05T19:03:31.141365+00:00"
-    },
-    {
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-05T17:22:31+00:00",
-      "sent_at": "2026-12-05T19:03:31.141365+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2330822/coolest-chinese-gadgets-wont-find-in-us/",
-      "title": "10 of the coolest Chinese gadgets you won't find in the US",
-      "summary": "China is producing a lot more tech than cheap toys on Amazon, including these wild innovations that haven't hit the States yet.",
-      "source": "Engadget",
-      "category": "Innovationen",
-      "published": "2026-12-05T17:15:00+00:00",
-      "sent_at": "2026-12-05T19:03:31.141365+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "title": "Jensen Huang does not recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-12-05T16:45:11+00:00",
-      "sent_at": "2026-12-05T19:03:31.141365+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-05T16:15:00+00:00",
-      "sent_at": "2026-12-05T19:03:31.141365+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-05T15:58:00+00:00",
-      "sent_at": "2026-12-05T19:03:31.141365+00:00"
     }
   ]
 }
