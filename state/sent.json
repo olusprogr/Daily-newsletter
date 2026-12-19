@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "title": "Cybersecurity leaders are not alright",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-19T02:45:00+00:00",
+      "sent_at": "2026-12-19T07:26:13.123908+00:00"
+    },
+    {
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-19T01:45:19+00:00",
+      "sent_at": "2026-12-19T07:26:13.123908+00:00"
+    },
+    {
+      "link": "https://arxiv.org/abs/2612.28930",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "published": "2026-12-18T22:32:29+00:00",
+      "sent_at": "2026-12-19T07:26:13.123908+00:00"
+    },
+    {
+      "link": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
+      "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
+      "summary": "We’ve got Velotric e-bikes and EGO Power+ tools leading our Friday Green Deals this week, starting with the all-time lowest price on Velotric’s Summit 2 Mixed-Terrain Smart e-bike at $1,999 , as well as the Discover 3 Comfort Commuter Smart e-bike at $1,949 . Behind those are EGO’s 2026 21-inch Cordless Single-Stage Peak Power Snow Blower kit at a new $650 low , while the brand’s 8-inch Cordless Auger Kit is keeping to its $449 2026 low . There’s also a 2026 Mammotion robot lawn mower deal, some Anker projector deals that pair nicely with power stations, and more waiting for you below. That includes the deals from all of this week at the bottom of the page, like yesterday’s exclusive Yozma IN 11 Pro e-dirt bike launch savings , the latest EcoFlow flash sale that ends tonight, and others. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories . more…",
+      "source": "Electrek",
+      "category": "Innovationen",
+      "published": "2026-12-18T19:00:00+00:00",
+      "sent_at": "2026-12-19T07:26:13.123908+00:00"
+    },
+    {
+      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-18T18:16:57+00:00",
+      "sent_at": "2026-12-19T07:26:13.123908+00:00"
+    },
+    {
+      "link": "https://github.com/anthropics/rattle",
+      "title": "Anthropic's Rattle Language",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-18T16:15:01+00:00",
+      "sent_at": "2026-12-19T07:26:13.123908+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+      "title": "ChatGPT's voice mode can see now too",
+      "summary": "The feature won't automatically turn on your camera.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-18T16:03:45+00:00",
+      "sent_at": "2026-12-19T07:26:13.123908+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-18T16:00:00+00:00",
+      "sent_at": "2026-12-19T07:26:13.123908+00:00"
+    },
+    {
       "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
