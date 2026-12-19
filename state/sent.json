@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.engadget.com/2345032/steam-deck-graphics-card-most-similar/",
+      "title": "The graphics card most similar to the Steam Deck might surprise you",
+      "summary": "Handhelds and desktops seem worlds apart, yet an old budget part from a past build can tell you what to expect when you load up a game on the Steam Deck.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-19T13:15:00+00:00",
+      "sent_at": "2026-12-19T13:50:06.117370+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-19T13:00:00+00:00",
+      "sent_at": "2026-12-19T13:50:06.117370+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+      "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
+      "summary": "The largest self-storage operator in the U.S. partnered with Microsoft to convert 347 of its sites into tiny data centers.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-19T12:20:00+00:00",
+      "sent_at": "2026-12-19T13:50:06.117370+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
+      "title": "Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs",
+      "summary": "The new open-source tool, called UnhobbleX, unlocks multi-threaded CPU support for classic PhysX PC games. It gives gamers on AMD and Intel systems the opportunity to play titles like Batman: Arkham Asylum in their original glory, and it can boost the frame rates of PhysX titles even on Nvidia gaming PCs.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-19T11:55:00+00:00",
+      "sent_at": "2026-12-19T13:50:06.117370+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+      "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
+      "summary": "A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-19T11:05:00+00:00",
+      "sent_at": "2026-12-19T13:50:06.117370+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "source": "Wired",
+      "category": "AI",
+      "published": "2026-12-19T11:00:00+00:00",
+      "sent_at": "2026-12-19T13:50:06.117370+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "source": "Wired",
+      "category": "AI",
+      "published": "2026-12-18T16:00:00+00:00",
+      "sent_at": "2026-12-19T13:50:06.117370+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
+      "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
+      "summary": "Closed-loop chip cooling could reduce on-site data center water consumption to near-zero, but it doesn't address off-site water usage, which constitutes the bulk of critics' concerns. Power plants and the public grid can't be ignored when discussing how a data center impacts the environment and community.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-18T16:00:00+00:00",
+      "sent_at": "2026-12-19T13:50:06.117370+00:00"
+    },
+    {
       "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
       "title": "Cybersecurity leaders are not alright",
       "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
@@ -2303,78 +2375,6 @@
       "category": "AI",
       "published": "2026-12-05T15:58:00+00:00",
       "sent_at": "2026-12-05T19:03:31.141365+00:00"
-    },
-    {
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-05T01:56:13+00:00",
-      "sent_at": "2026-12-05T10:09:32.159691+00:00"
-    },
-    {
-      "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-05T01:08:51+00:00",
-      "sent_at": "2026-12-05T10:09:32.159691+00:00"
-    },
-    {
-      "link": "https://echo.ls/dots-cwc/",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-05T00:32:42+00:00",
-      "sent_at": "2026-12-05T10:09:32.159691+00:00"
-    },
-    {
-      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-04T22:01:24+00:00",
-      "sent_at": "2026-12-05T10:09:32.159691+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-      "title": "Intel’s Nova Lake processors will not require new CPU cooler",
-      "summary": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-04T21:30:00+00:00",
-      "sent_at": "2026-12-05T10:09:32.159691+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-      "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
-      "source": "Ars Technica",
-      "category": "Hardware",
-      "published": "2026-12-04T21:12:07+00:00",
-      "sent_at": "2026-12-05T10:09:32.159691+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-04T21:02:42+00:00",
-      "sent_at": "2026-12-05T10:09:32.159691+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
-      "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
-      "summary": "Sogen Handa said that they built the website as a form of social activism.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-12-04T21:00:00+00:00",
-      "sent_at": "2026-12-05T10:09:32.159691+00:00"
     }
   ]
 }
