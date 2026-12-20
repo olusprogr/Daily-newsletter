@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "source": "Wired",
+      "category": "AI",
+      "published": "2026-12-20T10:30:00+00:00",
+      "sent_at": "2026-12-20T11:36:57.092935+00:00"
+    },
+    {
+      "link": "https://github.com/gianklug/esp-dect",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "published": "2026-12-20T02:43:03+00:00",
+      "sent_at": "2026-12-20T11:36:57.092935+00:00"
+    },
+    {
       "link": "https://www.daniellitt.com/research-preview/",
       "title": "Claudnt: A chatbot that refuses every request",
       "summary": "",
@@ -2402,78 +2420,6 @@
       "category": "Hardware",
       "published": "2026-12-06T14:20:41+00:00",
       "sent_at": "2026-12-06T18:30:37.935440+00:00"
-    },
-    {
-      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "title": "Intel confirms unfixable Hyper-Threading flaw in several CPUs",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-12-06T07:53:47+00:00",
-      "sent_at": "2026-12-06T09:51:53.045795+00:00"
-    },
-    {
-      "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-06T02:30:00+00:00",
-      "sent_at": "2026-12-06T09:51:53.045795+00:00"
-    },
-    {
-      "link": "https://ghollbeck.github.io/claude-coke-blog/",
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-06T00:06:27+00:00",
-      "sent_at": "2026-12-06T09:51:53.045795+00:00"
-    },
-    {
-      "link": "https://oleksgorpynich.com/blog/claude-drone",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-05T23:13:03+00:00",
-      "sent_at": "2026-12-06T09:51:53.045795+00:00"
-    },
-    {
-      "link": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
-      "title": "Nepotism at Anthropic",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-05T15:16:06+00:00",
-      "sent_at": "2026-12-06T09:51:53.045795+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
-      "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
-      "summary": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-05T15:11:20+00:00",
-      "sent_at": "2026-12-06T09:51:53.045795+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-05T15:00:00+00:00",
-      "sent_at": "2026-12-06T09:51:53.045795+00:00"
-    },
-    {
-      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-05T14:23:49+00:00",
-      "sent_at": "2026-12-06T09:51:53.045795+00:00"
     }
   ]
 }
