@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "link": "https://www.daniellitt.com/research-preview/",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-20T02:16:33+00:00",
+      "sent_at": "2026-12-20T05:53:15.282804+00:00"
+    },
+    {
+      "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-20T01:22:26+00:00",
+      "sent_at": "2026-12-20T05:53:15.282804+00:00"
+    },
+    {
+      "link": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-19T12:36:06+00:00",
+      "sent_at": "2026-12-20T05:53:15.282804+00:00"
+    },
+    {
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "title": "Don't Pay Claude API Rates",
       "summary": "",
@@ -2447,78 +2474,6 @@
       "category": "AI",
       "published": "2026-12-05T14:23:49+00:00",
       "sent_at": "2026-12-06T09:51:53.045795+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
-      "title": "The pros and cons of overclocking your PC's GPU",
-      "summary": "One-click tools make GPU overclocking easy, letting more users enjoy the benefits of overclocking. But they haven't eliminated all of the downsides.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-05T23:00:00+00:00",
-      "sent_at": "2026-12-06T01:27:45.817616+00:00"
-    },
-    {
-      "link": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
-      "title": "Xpeng puts a bullish price on its consumer humanoid robots",
-      "summary": "XPeng chairman and CEO He Xiaopeng is bullish about the prospects of his new humanoid robots, predicting the company’s profits from robot sales would surpaass those of its automotive business in the next 5 years. more…",
-      "source": "Electrek",
-      "category": "Innovationen",
-      "published": "2026-12-05T22:16:15+00:00",
-      "sent_at": "2026-12-06T01:27:45.817616+00:00"
-    },
-    {
-      "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-05T21:20:56+00:00",
-      "sent_at": "2026-12-06T01:27:45.817616+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
-      "title": "Why the Raspberry Pi 5 now costs three times its launch price",
-      "summary": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-05T20:45:00+00:00",
-      "sent_at": "2026-12-06T01:27:45.817616+00:00"
-    },
-    {
-      "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "title": "Anthropic is not living up to its ideals",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-05T20:43:01+00:00",
-      "sent_at": "2026-12-06T01:27:45.817616+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-05T20:22:40+00:00",
-      "sent_at": "2026-12-06T01:27:45.817616+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-05T19:49:32+00:00",
-      "sent_at": "2026-12-06T01:27:45.817616+00:00"
-    },
-    {
-      "link": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
-      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-05T17:04:27+00:00",
-      "sent_at": "2026-12-06T01:27:45.817616+00:00"
     }
   ]
 }
