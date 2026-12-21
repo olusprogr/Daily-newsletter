@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+      "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+      "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-20T22:00:00+00:00",
+      "sent_at": "2026-12-21T00:10:21.566876+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-20T21:48:42+00:00",
+      "sent_at": "2026-12-21T00:10:21.566876+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-20T21:05:06+00:00",
+      "sent_at": "2026-12-21T00:10:21.566876+00:00"
+    },
+    {
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-20T19:52:05+00:00",
+      "sent_at": "2026-12-21T00:10:21.566876+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai",
+      "title": "Students use a robotic arm controlling a mouse to play an aim trainer",
+      "summary": "UT Dallas students make a robotic arm play an aim-training game, even beating some of its creators.",
+      "source": "Tom's Hardware",
+      "category": "Innovationen",
+      "published": "2026-12-20T12:30:00+00:00",
+      "sent_at": "2026-12-21T00:10:21.566876+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus",
+      "title": "Flipper Zero used as a live GPU monitor to monitor stats",
+      "summary": "Flipper Zero, the popular pocket-sized hardware hacking and electronics multitool, has been demonstrated working as a handy GPU monitoring gadget.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-20T12:25:00+00:00",
+      "sent_at": "2026-12-21T00:10:21.566876+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/",
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+      "source": "Wired",
+      "category": "AI",
+      "published": "2026-12-20T12:00:00+00:00",
+      "sent_at": "2026-12-21T00:10:21.566876+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-20T11:59:15+00:00",
+      "sent_at": "2026-12-21T00:10:21.566876+00:00"
+    },
+    {
       "link": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
       "title": "3 cool AI features you can try on your Apple Watch",
       "summary": "Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.",
