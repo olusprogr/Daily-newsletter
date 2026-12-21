@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-21T23:05:26+00:00",
+      "sent_at": "2026-12-21T23:26:42.613344+00:00"
+    },
+    {
+      "link": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/",
+      "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+      "summary": "Tesla (TSLA) is facing a new wrongful-death lawsuit over a fatal “Autopilot” crash. The widow of Dr. Syed Imam, an Illinois physician, says his 2025 Model 3 didn’t stop for a semi truck crossing a rural highway and hit its trailer. It’s the same type of crash that killed Tesla drivers in 2016 and 2019. Federal investigators warned about it after the first one. more…",
+      "source": "Electrek",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-21T23:02:44+00:00",
+      "sent_at": "2026-12-21T23:26:42.613344+00:00"
+    },
+    {
+      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "source": "Ars Technica",
+      "category": "AI",
+      "published": "2026-12-21T22:11:56+00:00",
+      "sent_at": "2026-12-21T23:26:42.613344+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-21T21:55:48+00:00",
+      "sent_at": "2026-12-21T23:26:42.613344+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "source": "Wired",
+      "category": "AI",
+      "published": "2026-12-21T21:52:38+00:00",
+      "sent_at": "2026-12-21T23:26:42.613344+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-21T21:42:20+00:00",
+      "sent_at": "2026-12-21T23:26:42.613344+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-21T21:35:40+00:00",
+      "sent_at": "2026-12-21T23:26:42.613344+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+      "title": "Epic Games bans the use of its game code and content for AI training",
+      "summary": "But the company's still using AI to make its own stuff.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-21T21:33:20+00:00",
+      "sent_at": "2026-12-21T23:26:42.613344+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
       "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
       "summary": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
