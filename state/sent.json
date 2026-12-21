@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-21T03:09:08+00:00",
+      "sent_at": "2026-12-21T06:50:37.211965+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-21T02:03:04+00:00",
+      "sent_at": "2026-12-21T06:50:37.211965+00:00"
+    },
+    {
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-21T01:58:31+00:00",
+      "sent_at": "2026-12-21T06:50:37.211965+00:00"
+    },
+    {
+      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-21T01:45:19+00:00",
+      "sent_at": "2026-12-21T06:50:37.211965+00:00"
+    },
+    {
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-21T01:30:52+00:00",
+      "sent_at": "2026-12-21T06:50:37.211965+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
+      "title": "5 important Microsoft 365 security settings you should set up",
+      "summary": "Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-21T01:30:00+00:00",
+      "sent_at": "2026-12-21T06:50:37.211965+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-21T01:00:00+00:00",
+      "sent_at": "2026-12-21T06:50:37.211965+00:00"
+    },
+    {
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-21T00:50:08+00:00",
+      "sent_at": "2026-12-21T06:50:37.211965+00:00"
+    },
+    {
       "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
       "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
       "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
@@ -2492,78 +2564,6 @@
       "category": "Hardware",
       "published": "2026-12-06T12:44:33+00:00",
       "sent_at": "2026-12-07T09:27:06.893744+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
-      "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
-      "summary": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-07T00:00:00+00:00",
-      "sent_at": "2026-12-07T00:55:52.901976+00:00"
-    },
-    {
-      "link": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/",
-      "title": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
-      "summary": "Not content to show up its rivals with its full self driving semi trucks, the Swedish autonomy experts at Einride AB have set their sights on the snowy slopes withe launch of an L4 autonomous tracked vehicle designed to deliver essential supplies to some of the most remote communities in some of the worst conditions imaginable. more…",
-      "source": "Electrek",
-      "category": "Autonomes Fahren",
-      "published": "2026-12-06T23:02:56+00:00",
-      "sent_at": "2026-12-07T00:55:52.901976+00:00"
-    },
-    {
-      "link": "https://twitter.com/game00dev/status/2129709935953076495",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-06T22:53:09+00:00",
-      "sent_at": "2026-12-07T00:55:52.901976+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
-      "title": "This Pixel Camera feature will make sure you look your best in every photo",
-      "summary": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-06T22:00:00+00:00",
-      "sent_at": "2026-12-07T00:55:52.901976+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-06T21:42:49+00:00",
-      "sent_at": "2026-12-07T00:55:52.901976+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
-      "title": "How Google Maps uses AI to forecast traffic",
-      "summary": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts. Here's how it all comes together.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-06T21:15:00+00:00",
-      "sent_at": "2026-12-07T00:55:52.901976+00:00"
-    },
-    {
-      "link": "https://studybolt.ai/",
-      "title": "StudyBolt – Every AI study tool combined into one platform",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-06T20:59:31+00:00",
-      "sent_at": "2026-12-07T00:55:52.901976+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-12-06T20:29:22+00:00",
-      "sent_at": "2026-12-07T00:55:52.901976+00:00"
     }
   ]
 }
