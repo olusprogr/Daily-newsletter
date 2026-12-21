@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+      "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
+      "summary": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-21T16:30:00+00:00",
+      "sent_at": "2026-12-21T16:36:22.472756+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2345864/cpu-clock-speed-how-much-matters-real-world-performance/",
+      "title": "What is CPU clock speed, and how much does it matter for real-world performance?",
+      "summary": "Your CPU's clock speed is an important indicator of performance, but it's not the only one. How fast your PC runs depends on several other factors, too.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-21T16:15:00+00:00",
+      "sent_at": "2026-12-21T16:36:22.472756+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
+      "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions",
+      "summary": "China's government condemns U.S. National Defense Authorization Act (NDAA) for fiscal 2027 that impose license requirements for remote access to AI accelerators, introduce measures that prevent smuggling of advanced AI hardware to China, and prohibit selling of sophisticated lithography tools to China-based entities.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-21T16:00:16+00:00",
+      "sent_at": "2026-12-21T16:36:22.472756+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+      "title": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes",
+      "summary": "Indie Developer decides to throw in the towel after a vibe coding enthusiast ripped off and shared a clone of the game they had spent five years developing and refining.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-21T15:17:49+00:00",
+      "sent_at": "2026-12-21T16:36:22.472756+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+      "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
+      "summary": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-21T15:10:00+00:00",
+      "sent_at": "2026-12-21T16:36:22.472756+00:00"
+    },
+    {
+      "link": "https://spectrum.ieee.org/chinese-memory-industry",
+      "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+      "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry’s decades-long journey. Prior to 2016, Chinese companies weren’t at all relevant in the global memory market. By the second quarter of 2026, however, CXMT had grown to take 10 percent of global DRAM revenue, according to Counterpoint Research . And it’s not just DRAM. Wuhan-based Yangtze Memory Technologies Co. (YMTC) now ships 14 percent of the world’s default storage semiconductor— NAND flash memory—as measured in bits. “Both CXMT and YMTC have been building their technology and manufacturing capabilities for more than a decade,” says Jeongdong Choe , senior technical fellow at the Canadian semiconductor analysis firm TechInsights. “The recent AI memory boom simply made the results of those long-term investments much more visible.” In 2027, China’s memory industry will use AI-driven demand as an opportunity to become global competitors. In addition to expanding its production of DRAM products for smartphones and PCs, CXMT could ramp up its currently limited production of high-bandwidth memory (HBM) , the highly profitable memory used by most AI chips in data centers. Meanwhile, by the end of 2027, YMTC reportedly plans to become the world’s largest supplier of NAND, which is used by a wide variety of consumer electronics as well as in data centers. The growth of China’s memory industry was no accident Memory is a brutal, boom-and-bust business that, over the decades, has shrunk from well over a dozen competitors to just a handful. Intel quit DRAM in 1985 . Germany’s Qimonda went bankrupt in 2009 . And nearly the entire Japanese DRAM industry, once a leader , was outcompeted. By 2013, when Idaho-based Micron Technology completed its purchase of Japanese memory maker Elpida , the DRAM market had consolidated to a trio of leaders: SK Hynix and Samsung in South Korea, and Micron in the United States. The NAND industry has been only slightly more forgiving: Japan’s Kioxia and U.S.-based Sandisk remain players, but the same trio of Micron, Samsung, and SK Hynix controls over 60 percent of NAND by revenue . China’s memory industry is, at least in part, built from the wreckage of prior busts. After Qimonda was liquidated , its DRAM patents were licensed and sold in part to CXMT . Choe credits CXMT’s rise to “early technology and talent acquisition, including capabilities originating from the Qimonda ecosystem.” But patents are only one part of the story. CXMT and YMTC also needed money to build expensive fabrication facilities. The municipal government of Hefei, in Anhui province, funded much of CXMT’s early expansion and helped to absorb early losses. YMTC, meanwhile, received the equivalent of billions of dollars from China’s government-owned Integrated Circuit Industry Investment Fund and the provincial government of Hubei. These investments allowed CXMT and YMTC to ride out the industry’s boom-bust cycles and avoid consolidation with foreign firms, says Jim Handy , memory analyst at Objective Analysis. “They could make an unprofitable product and use that to ramp their production, which is what they did.” China’s Memory Makers Progress Without Leading-Edge Tools Memory standards set by industry consortium JEDEC (formerly the Joint Electron Device Engineering Council) define how a memory chip talks to a processor, but not how it’s built, says Handy. Chips produced with older technology might be larger and less efficient, but they still function as long as they meet the specification. That fact has lessened some of the pressure for memory makers to adopt the industry’s most advanced chipmaking tool: extreme ultraviolet (EUV) lithography. Netherlands-based ASML , the only supplier, says that 66 percent of its EUV machines are sold to companies that make logic chips , with the rest going to memory companies. China’s memory makers can’t legally obtain EUV machines at all. The export controls led by the United States and joined by the Netherlands and Japan were created to slow China’s progress in advanced chips, and they bar export of EUV machines to China. Jacob Feldgoise , senior data research analyst at Georgetown University’s Center for Security and Emerging Technology, says no EUV machine is known to have reached China. “EUV is really the most effective choke point that the U.S. and its allies have exploited with export controls,” he adds. Instead, China’s memory makers rely on older deep ultraviolet (DUV) lithography machines, most of which can still be imported by China. Choe of TechInsights expects CXMT to continue to increase DRAM bit density without EUV for the next few years, after which it may pursue 3D chip stacking to continue progress. CXMT has also announced plans to pursue a DRAM design called 4F² , which could shrink memory cells by roughly a third. High-bandwidth memory, the main memory used with data-center GPUs, is an important exception to the idea that DUV can do it all in DRAM. HBM is usually placed inside the same package with an AI processor, which means there’s less room for memory. “If you use a larger process [to make the memory], then that package is going to get too big, and that may end up being a problem,” says Handy. In theory, CXMT’s lack of EUV tooling puts it at a disadvantage in HBM, and the company is reportedly encountering issues producing the generation it is focused on, HBM3E . 2027 will test whether the EUV wall holds. As reported by China Times , Morgan Stanley projects that CXMT’s HBM output could rise from 20,000 wafers per month in 2026 to as many as 70,000 wafers per month in 2028. (Analysts estimate that even the smallest of the big three, Micron, had reached 100,000 wafers of HBM per month by the end of 2026.) CXMT has not disclosed its HBM targets and did not respond to a request for comment. YMTC’s production of NAND, on the other hand, faces no EUV-related technical hurdles as it seeks to expand production in 2027. Handy says that NAND “doesn’t need very advanced lithography equipment,” and he doesn’t expect that to change in the near future. Increasing bit density in NAND has much more to do with adding 3D layers of transistors and less to do with how closely packed those transistors are. Geopolitics Could Keep Chinese Memory Out of the U.S., but Not the World There could be a lot to like about the expansion of Chinese memory if it drives down today’s sky-high prices. CXMT achieved roughly 350,000 DRAM wafer starts per month in 2026, close to Micron’s 375,000, according to Citrini Research estimates . A separate analysis from Counterpoint Research estimates that this could increase to 420,000 in 2027. YMTC’s three new Wuhan fabs are each projected to deliver 100,000 wafers per month. Together, that could be enough to challenge SK Hynix’s NAND output . However, geopolitics could make this new memory supply unavailable in the United States. It’s still technically legal to sell Chinese memory in most consumer electronics products in the United States. But the political reality is less forgiving. Apple recently sought preapproval from the U.S. government to use CXMT memory in its products , but the suggestion drew swift criticism from politicians . PC makers such as Acer, Asus, and HP have reportedly purchased CXMT memory , but they don’t sell PCs containing it in the United States. Even if Chinese memory doesn’t arrive in the United States, it will still make its way to the rest of the world. “I don’t think it would be tenable to convince every country in the world that buys memory that they shouldn’t buy Chinese memory,” says Georgetown’s Feldgoise. Choe points out that China’s domestic demand is substantial. “The initial strategic value of CXMT’s HBM3E will likely be to relieve one of the most important memory-supply constraints facing China’s domestic AI ecosystem,” he says.",
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "published": "2026-12-21T15:00:02+00:00",
+      "sent_at": "2026-12-21T16:36:22.472756+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-21T15:00:00+00:00",
+      "sent_at": "2026-12-21T16:36:22.472756+00:00"
+    },
+    {
+      "link": "https://simmsreeve.com/blog/lucky/",
+      "title": "Anthropic Wants to End Humanity's Good Fortunes",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-21T14:47:45+00:00",
+      "sent_at": "2026-12-21T16:36:22.472756+00:00"
+    },
+    {
       "link": "https://twitter.com/macintogdev/status/2134722652149358923",
       "title": "Anthropic designed Rattle to prevent ML research",
       "summary": "",
@@ -2492,78 +2564,6 @@
       "category": "AI",
       "published": "2026-12-07T19:00:01+00:00",
       "sent_at": "2026-12-07T23:33:37.682482+00:00"
-    },
-    {
-      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-06T20:29:13+00:00",
-      "sent_at": "2026-12-07T09:27:06.893744+00:00"
-    },
-    {
-      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-12-06T20:21:36+00:00",
-      "sent_at": "2026-12-07T09:27:06.893744+00:00"
-    },
-    {
-      "link": "https://vectoral.com/blog/llm-honeypot-network",
-      "title": "Learnings from running an LLM honeypot network",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-06T20:02:17+00:00",
-      "sent_at": "2026-12-07T09:27:06.893744+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "title": "Apple could build an App Store for AI agents",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-06T19:11:59+00:00",
-      "sent_at": "2026-12-07T09:27:06.893744+00:00"
-    },
-    {
-      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
-      "title": "Robotic dog designed to scare off bears",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Innovationen",
-      "published": "2026-12-06T18:38:33+00:00",
-      "sent_at": "2026-12-07T09:27:06.893744+00:00"
-    },
-    {
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-06T17:08:35+00:00",
-      "sent_at": "2026-12-07T09:27:06.893744+00:00"
-    },
-    {
-      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "title": "LLM UI smells and how to avoid them",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-06T13:36:11+00:00",
-      "sent_at": "2026-12-07T09:27:06.893744+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
-      "title": "Enthusiast showcases their lavish 100+ graphics card collection",
-      "summary": "Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn’t shy away from showcasing all 100+ of them.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-06T12:44:33+00:00",
-      "sent_at": "2026-12-07T09:27:06.893744+00:00"
     }
   ]
 }
