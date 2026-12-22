@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-22T19:43:10+00:00",
+      "sent_at": "2026-12-22T20:11:38.496202+00:00"
+    },
+    {
+      "link": "https://news.ycombinator.com/item?id=51010756",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-22T18:13:58+00:00",
+      "sent_at": "2026-12-22T20:11:38.496202+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "source": "Wired",
+      "category": "AI",
+      "published": "2026-12-22T18:00:43+00:00",
+      "sent_at": "2026-12-22T20:11:38.496202+00:00"
+    },
+    {
+      "link": "https://news.ycombinator.com/item?id=51010557",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-22T18:00:00+00:00",
+      "sent_at": "2026-12-22T20:11:38.496202+00:00"
+    },
+    {
+      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-22T17:56:45+00:00",
+      "sent_at": "2026-12-22T20:11:38.496202+00:00"
+    },
+    {
+      "link": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+      "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+      "summary": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.",
+      "source": "Wired",
+      "category": "Hardware",
+      "published": "2026-12-22T17:27:10+00:00",
+      "sent_at": "2026-12-22T20:11:38.496202+00:00"
+    },
+    {
+      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-22T17:21:32+00:00",
+      "sent_at": "2026-12-22T20:11:38.496202+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+      "source": "TechCrunch",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-22T17:21:13+00:00",
+      "sent_at": "2026-12-22T20:11:38.496202+00:00"
+    },
+    {
       "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
       "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
