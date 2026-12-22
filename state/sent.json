@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-22T13:27:18+00:00",
+      "sent_at": "2026-12-22T13:27:58.239824+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+      "title": "ASML and EU condemn new US bans on chipmaking equipment for China — warn servicing curbs could worsen chip shortages and put IP at risk",
+      "summary": "ASML and EU criticize U.S. MATCH Act, warn that it could accelerate development of Chinese immersion DUV lithography and harm economic security.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-22T13:20:00+00:00",
+      "sent_at": "2026-12-22T13:27:58.239824+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/",
+      "title": "Chinese companies showed us that smartphones don't have to fold to be interesting",
+      "summary": "Who cares about a phone that folds when one has a robot arm?",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-22T13:00:00+00:00",
+      "sent_at": "2026-12-22T13:27:58.239824+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
+      "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
+      "summary": "The deal looks at the feasibility of deploying SMRs to add up to 960 megawatts of capacity to Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-22T12:55:42+00:00",
+      "sent_at": "2026-12-22T13:27:58.239824+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
+      "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks",
+      "summary": "Anthropic says one of its internal AI agent teams asked another agent for permission 61,435 times in a single day.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-22T12:50:00+00:00",
+      "sent_at": "2026-12-22T13:27:58.239824+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny",
+      "title": "New open-source tool revives searching the shuttered Anna's Archive — Swarmholler packs 11.86 million records into 1.71 GiB, draws AI-coding scrutiny",
+      "summary": "Swarmholler is an open-source tool that allows users to search the now-dead Anna's Archive for any files that might still be on the web.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-22T12:10:00+00:00",
+      "sent_at": "2026-12-22T13:27:58.239824+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "title": "The smart home in 2026 was all talk",
+      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-22T12:00:00+00:00",
+      "sent_at": "2026-12-22T13:27:58.239824+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd300-saving-on-this-all-white-rtx-5060-gaming-pc-with-32gb-ddr5-now-usd1-699-liquid-cooled-abs-rig-ships-with-an-exclusive-20-core-intel-cpu-and-a-1tb-ssd",
+      "title": "Score a $300 saving on this all-white RTX 5060 gaming PC with 32GB DDR5, now $1,699",
+      "summary": "You can save $300 on this RTX 5060 gaming PC from Newegg's ABS brand, with an exclusive Intel CPU, 32GB DDR5 and a 1TB SSD for $1,699.99.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-22T11:45:00+00:00",
+      "sent_at": "2026-12-22T13:27:58.239824+00:00"
+    },
+    {
       "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
       "title": "Sitting Congress members have ties to Anthropic",
       "summary": "",
@@ -2564,78 +2636,6 @@
       "category": "Hardware",
       "published": "2026-12-08T20:08:46+00:00",
       "sent_at": "2026-12-08T21:44:01.955116+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
-      "source": "Wired",
-      "category": "AI",
-      "published": "2026-12-08T08:53:06+00:00",
-      "sent_at": "2026-12-08T09:45:09.788831+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
-      "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
-      "summary": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
-      "source": "Wired",
-      "category": "Hardware",
-      "published": "2026-12-08T00:15:08+00:00",
-      "sent_at": "2026-12-08T09:45:09.788831+00:00"
-    },
-    {
-      "link": "https://ai-circular-economy.com/",
-      "title": "AI circular financing, mapped: is there an AI bubble?",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-08T00:08:07+00:00",
-      "sent_at": "2026-12-08T09:45:09.788831+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences/",
-      "title": "Studio drivers vs. Game Ready drivers for your PC: What's the difference?",
-      "summary": "Game Ready and Studio drivers both come from NVIDIA but they aren't built for the same job. Find out which one really deserves a spot on your PC.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-08T00:00:00+00:00",
-      "sent_at": "2026-12-08T09:45:09.788831+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
-      "title": "California bill would place third-party safety auditors in major AI companies",
-      "summary": "The Assure Act would also expand the state's AI regulations to cover more companies and model development.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-07T23:53:28+00:00",
-      "sent_at": "2026-12-08T09:45:09.788831+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was [&#8230;]",
-      "source": "The Verge",
-      "category": "Hardware",
-      "published": "2026-12-07T23:51:17+00:00",
-      "sent_at": "2026-12-08T09:45:09.788831+00:00"
-    },
-    {
-      "link": "https://getfrostbyte.dev/?via=hn",
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-07T23:38:36+00:00",
-      "sent_at": "2026-12-08T09:45:09.788831+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/",
-      "title": "Intel's rumored 52-core CPU could beat AMD at its own game",
-      "summary": "Rumors about Intel's Nova Lake desktop chips are heating up ahead of CES, and the leaked specs have PC gamers wondering what AMD will do next.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-07T19:00:00+00:00",
-      "sent_at": "2026-12-08T09:45:09.788831+00:00"
     }
   ]
 }
