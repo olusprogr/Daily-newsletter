@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "source": "Ars Technica",
+      "category": "Innovationen",
+      "published": "2026-12-23T21:00:50+00:00",
+      "sent_at": "2026-12-23T21:03:13.504138+00:00"
+    },
+    {
+      "link": "https://gpumart.com/listings",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-23T19:34:22+00:00",
+      "sent_at": "2026-12-23T21:03:13.504138+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "source": "TechCrunch",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-23T19:27:01+00:00",
+      "sent_at": "2026-12-23T21:03:13.504138+00:00"
+    },
+    {
+      "link": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-23T19:02:35+00:00",
+      "sent_at": "2026-12-23T21:03:13.504138+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-23T18:51:10+00:00",
+      "sent_at": "2026-12-23T21:03:13.504138+00:00"
+    },
+    {
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "source": "Ars Technica",
+      "category": "AI",
+      "published": "2026-12-23T18:30:32+00:00",
+      "sent_at": "2026-12-23T21:03:13.504138+00:00"
+    },
+    {
+      "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "title": "No human or AI has collected our security bounty yet",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-23T18:20:05+00:00",
+      "sent_at": "2026-12-23T21:03:13.504138+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-23T18:12:10+00:00",
+      "sent_at": "2026-12-23T21:03:13.504138+00:00"
+    },
+    {
       "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
       "title": "Claude is refusing to do a ton of math now",
       "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
