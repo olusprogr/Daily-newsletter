@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+      "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+      "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
+      "source": "Engadget",
+      "category": "Innovationen",
+      "published": "2026-12-24T07:53:55+00:00",
+      "sent_at": "2026-12-24T09:49:21.914688+00:00"
+    },
+    {
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-24T05:23:39+00:00",
+      "sent_at": "2026-12-24T09:49:21.914688+00:00"
+    },
+    {
+      "link": "https://news.ycombinator.com/item?id=51028412",
+      "title": "Tell HN: You can't use Claude to improve your SaaS security",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-23T20:23:53+00:00",
+      "sent_at": "2026-12-24T09:49:21.914688+00:00"
+    },
+    {
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-23T17:46:50+00:00",
+      "sent_at": "2026-12-24T09:49:21.914688+00:00"
+    },
+    {
+      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "source": "Ars Technica",
+      "category": "Hardware",
+      "published": "2026-12-23T17:22:03+00:00",
+      "sent_at": "2026-12-24T09:49:21.914688+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+      "summary": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-23T17:00:00+00:00",
+      "sent_at": "2026-12-24T09:49:21.914688+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-23T16:43:29+00:00",
+      "sent_at": "2026-12-24T09:49:21.914688+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
+      "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
+      "summary": "An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-23T16:40:00+00:00",
+      "sent_at": "2026-12-24T09:49:21.914688+00:00"
+    },
+    {
       "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
       "summary": "",
