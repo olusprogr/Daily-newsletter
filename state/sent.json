@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for SLC drives to Windows Insiders",
+      "summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11. In early tests, the driver shows significant improvements in SSD performance and lower CPU usage.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-24T16:43:48+00:00",
+      "sent_at": "2026-12-24T17:00:08.740754+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-24T16:38:02+00:00",
+      "sent_at": "2026-12-24T17:00:08.740754+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+      "title": "Singapore plans charges against Megaspeed",
+      "summary": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-24T16:13:19+00:00",
+      "sent_at": "2026-12-24T17:00:08.740754+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-24T16:01:28+00:00",
+      "sent_at": "2026-12-24T17:00:08.740754+00:00"
+    },
+    {
+      "link": "https://news.ycombinator.com/item?id=51039208",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-24T15:58:39+00:00",
+      "sent_at": "2026-12-24T17:00:08.740754+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
+      "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
+      "summary": "Investors are betting that printed paper could protect companies against cyberattack-driven data loss.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-24T15:50:00+00:00",
+      "sent_at": "2026-12-24T17:00:08.740754+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-24T15:00:00+00:00",
+      "sent_at": "2026-12-24T17:00:08.740754+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/motherboards/asrock-z890m-riptide-motherboard-review",
+      "title": "ASRock Z890M Riptide motherboard review: Budget Micro ATX board offers a lot for the money",
+      "summary": "ASRock’s Z890M Riptide WiFi has nearly everything you’d expect from a Z890 motherboard, but in a smaller package. It’s a solid base for a new Arrow Lake-based PC and costs less than the competition.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-24T15:00:00+00:00",
+      "sent_at": "2026-12-24T17:00:08.740754+00:00"
+    },
+    {
       "link": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
       "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
       "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
@@ -2852,78 +2924,6 @@
       "category": "AI",
       "published": "2026-12-10T21:59:56+00:00",
       "sent_at": "2026-12-11T05:15:12.504894+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
-      "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
-      "summary": "The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-10T11:00:00+00:00",
-      "sent_at": "2026-12-10T11:01:51.051755+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement",
-      "title": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech finally debuts in The Finals",
-      "summary": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech launches today in free-to-play shooter The Finals, almost two years after its announcement at CES 2025.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-10T10:41:38+00:00",
-      "sent_at": "2026-12-10T11:01:51.051755+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-      "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn't saying what took so long to get Reflex [&#8230;]",
-      "source": "The Verge",
-      "category": "Hardware",
-      "published": "2026-12-10T10:00:00+00:00",
-      "sent_at": "2026-12-10T11:01:51.051755+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-creates-in-house-intelligence-team-to-try-to-beat-investigative-reporters-to-the-punch-general-counsel-tim-teter-hopes-gins-will-interdict-and-intercept-future-stories",
-      "title": "Nvidia creates in-house intelligence team to try to beat investigative reporters to the punch",
-      "summary": "Testifying before Congress, Nvidia general counsel Tim Teter says its new GINS team will move faster than investigative reporters to \"hopefully interdict and intercept\" future stories.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-10T10:00:00+00:00",
-      "sent_at": "2026-12-10T11:01:51.051755+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-      "source": "Wired",
-      "category": "AI",
-      "published": "2026-12-10T08:00:00+00:00",
-      "sent_at": "2026-12-10T11:01:51.051755+00:00"
-    },
-    {
-      "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-10T04:24:35+00:00",
-      "sent_at": "2026-12-10T11:01:51.051755+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-10T02:00:00+00:00",
-      "sent_at": "2026-12-10T11:01:51.051755+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-12-10T00:38:14+00:00",
-      "sent_at": "2026-12-10T11:01:51.051755+00:00"
     }
   ]
 }
