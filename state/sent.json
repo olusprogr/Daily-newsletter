@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "published": "2026-12-24T00:49:37+00:00",
+      "sent_at": "2026-12-24T02:12:55.560704+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-23T22:19:38+00:00",
+      "sent_at": "2026-12-24T02:12:55.560704+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]",
+      "source": "The Verge",
+      "category": "Innovationen",
+      "published": "2026-12-23T21:40:44+00:00",
+      "sent_at": "2026-12-24T02:12:55.560704+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously [&#8230;]",
+      "source": "The Verge",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-23T21:09:22+00:00",
+      "sent_at": "2026-12-24T02:12:55.560704+00:00"
+    },
+    {
+      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-23T20:58:30+00:00",
+      "sent_at": "2026-12-24T02:12:55.560704+00:00"
+    },
+    {
+      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "published": "2026-12-23T20:02:11+00:00",
+      "sent_at": "2026-12-24T02:12:55.560704+00:00"
+    },
+    {
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-23T19:56:25+00:00",
+      "sent_at": "2026-12-24T02:12:55.560704+00:00"
+    },
+    {
+      "link": "https://news.ycombinator.com/item?id=51027707",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-23T19:26:21+00:00",
+      "sent_at": "2026-12-24T02:12:55.560704+00:00"
+    },
+    {
       "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
       "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
       "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
@@ -2780,78 +2852,6 @@
       "category": "Hardware",
       "published": "2026-12-10T00:38:14+00:00",
       "sent_at": "2026-12-10T11:01:51.051755+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-12-09T21:48:56+00:00",
-      "sent_at": "2026-12-09T22:00:38.426566+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting",
-      "title": "Nvidia admits company didn’t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized",
-      "summary": "Nvidia also delayed the filing of its December quarterly financial report because of 'material weaknesses in its internal control over financial reporting.'",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-09T21:30:00+00:00",
-      "sent_at": "2026-12-09T22:00:38.426566+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-09T21:17:22+00:00",
-      "sent_at": "2026-12-09T22:00:38.426566+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-      "source": "Ars Technica",
-      "category": "Hardware",
-      "published": "2026-12-09T21:15:28+00:00",
-      "sent_at": "2026-12-09T22:00:38.426566+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-      "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
-      "summary": "The CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-09T21:08:46+00:00",
-      "sent_at": "2026-12-09T22:00:38.426566+00:00"
-    },
-    {
-      "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-12-09T21:04:49+00:00",
-      "sent_at": "2026-12-09T22:00:38.426566+00:00"
-    },
-    {
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "title": "How much water and electricity does AI use?",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-09T21:02:22+00:00",
-      "sent_at": "2026-12-09T22:00:38.426566+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
-      "title": "Just how shady is Trump’s Nvidia stock?",
-      "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a [&#8230;]",
-      "source": "The Verge",
-      "category": "Hardware",
-      "published": "2026-12-09T21:00:00+00:00",
-      "sent_at": "2026-12-09T22:00:38.426566+00:00"
     }
   ]
 }
