@@ -1,6 +1,51 @@
 {
   "items": [
     {
+      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-25T19:58:31+00:00",
+      "sent_at": "2026-12-25T22:27:48.249587+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
+      "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
+      "summary": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-25T12:00:00+00:00",
+      "sent_at": "2026-12-25T22:27:48.249587+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
+      "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-25T11:44:57+00:00",
+      "sent_at": "2026-12-25T22:27:48.249587+00:00"
+    },
+    {
+      "link": "https://yle.fi/a/74-20264001",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Autonomes Fahren",
+      "published": "2026-12-25T11:44:04+00:00",
+      "sent_at": "2026-12-25T22:27:48.249587+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+      "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
+      "summary": "Windows Notepad and Paint now demand a Microsoft 365 subscription in addition to being a signed-in user",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-25T11:30:00+00:00",
+      "sent_at": "2026-12-25T22:27:48.249587+00:00"
+    },
+    {
       "link": "https://news.ycombinator.com/item?id=51050528",
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "summary": "",
