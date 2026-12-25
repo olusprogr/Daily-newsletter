@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://news.ycombinator.com/item?id=51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-25T15:34:21+00:00",
+      "sent_at": "2026-12-25T17:01:42.011332+00:00"
+    },
+    {
+      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-25T14:59:14+00:00",
+      "sent_at": "2026-12-25T17:01:42.011332+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+      "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
+      "summary": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disappointed and stressed out\"",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-25T13:29:07+00:00",
+      "sent_at": "2026-12-25T17:01:42.011332+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+      "title": "5 ways Apple's accessibility features have updated with iOS 27",
+      "summary": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-25T13:15:00+00:00",
+      "sent_at": "2026-12-25T17:01:42.011332+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
+      "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
+      "summary": "Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-25T13:00:00+00:00",
+      "sent_at": "2026-12-25T17:01:42.011332+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
+      "summary": "President Trump said that the bill would hurt the U.S. economy.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-25T12:37:27+00:00",
+      "sent_at": "2026-12-25T17:01:42.011332+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+      "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+      "summary": "A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-25T12:30:00+00:00",
+      "sent_at": "2026-12-25T17:01:42.011332+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+      "source": "The Verge",
+      "category": "Hardware",
+      "published": "2026-12-25T12:00:00+00:00",
+      "sent_at": "2026-12-25T17:01:42.011332+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
       "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
       "summary": "Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD’s decade+ old Bulldozer family CPUs.",
