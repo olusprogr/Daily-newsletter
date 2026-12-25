@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
+      "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
+      "summary": "Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD’s decade+ old Bulldozer family CPUs.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-24T13:50:00+00:00",
+      "sent_at": "2026-12-25T09:52:26.965001+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+      "source": "TechCrunch",
+      "category": "Innovationen",
+      "published": "2026-12-24T13:45:26+00:00",
+      "sent_at": "2026-12-25T09:52:26.965001+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
+      "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator",
+      "summary": "A developer trained a 155,472-parameter \"tsundere\" chatbot from scratch in native 4-bit and ported it to a Casio fx-9750GIII graphing calculator, where it spits out rude and condescending responses at roughly one token per second.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-24T13:20:00+00:00",
+      "sent_at": "2026-12-25T09:52:26.965001+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-24T13:08:03+00:00",
+      "sent_at": "2026-12-25T09:52:26.965001+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+      "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average",
+      "summary": "Epoch AI finds open models that fit on a 48GB MacBook Pro matched frontier AI an average of 11.2 months later.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-24T13:00:00+00:00",
+      "sent_at": "2026-12-25T09:52:26.965001+00:00"
+    },
+    {
+      "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "title": "OpenAI has banned composing music in Codex",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-24T12:47:51+00:00",
+      "sent_at": "2026-12-25T09:52:26.965001+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US",
+      "summary": "Although we haven't seen evidence of this happening, it's still not impossible for a Chinese AI company to use multiple techniques to use AI compute in American data centers.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-24T12:30:00+00:00",
+      "sent_at": "2026-12-25T09:52:26.965001+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "title": "The night sky is not your server farm",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
+      "source": "The Verge",
+      "category": "Innovationen",
+      "published": "2026-12-24T12:00:00+00:00",
+      "sent_at": "2026-12-25T09:52:26.965001+00:00"
+    },
+    {
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -2996,78 +3068,6 @@
       "category": "Autonomes Fahren",
       "published": "2026-12-11T18:51:46+00:00",
       "sent_at": "2026-12-11T22:50:44.643468+00:00"
-    },
-    {
-      "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-11T02:39:54+00:00",
-      "sent_at": "2026-12-11T05:15:12.504894+00:00"
-    },
-    {
-      "link": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
-      "title": "An Anthropic AI tried to hide its thinking in a made-up language",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-11T01:58:35+00:00",
-      "sent_at": "2026-12-11T05:15:12.504894+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-12-11T00:55:42+00:00",
-      "sent_at": "2026-12-11T05:15:12.504894+00:00"
-    },
-    {
-      "link": "https://github.com/BaaRai/ARTEX",
-      "title": "Artex: AI autonomous penetration testing system",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-11T00:31:36+00:00",
-      "sent_at": "2026-12-11T05:15:12.504894+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "source": "Wired",
-      "category": "AI",
-      "published": "2026-12-11T00:00:13+00:00",
-      "sent_at": "2026-12-11T05:15:12.504894+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "source": "Wired",
-      "category": "Hardware",
-      "published": "2026-12-10T23:21:20+00:00",
-      "sent_at": "2026-12-11T05:15:12.504894+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
-      "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
-      "summary": "The company says it doesn't allow \"general purpose AI assistants\" like Instinct to use its platform.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-10T22:50:58+00:00",
-      "sent_at": "2026-12-11T05:15:12.504894+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-10T21:59:56+00:00",
-      "sent_at": "2026-12-11T05:15:12.504894+00:00"
     }
   ]
 }
