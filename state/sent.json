@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+      "title": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress",
+      "summary": "Trump believes that export restrictions on advanced processors not only stimulates China to gain semiconductor independence, but could spark World War III.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-27T23:20:28+00:00",
+      "sent_at": "2026-12-27T23:28:50.269527+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-27T22:15:00+00:00",
+      "sent_at": "2026-12-27T23:28:50.269527+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-27T19:32:22+00:00",
+      "sent_at": "2026-12-27T23:28:50.269527+00:00"
+    },
+    {
+      "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "title": "Things AI won't do in 2027",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-27T19:18:59+00:00",
+      "sent_at": "2026-12-27T23:28:50.269527+00:00"
+    },
+    {
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-27T15:01:07+00:00",
+      "sent_at": "2026-12-27T23:28:50.269527+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "category": "Innovationen",
+      "published": "2026-12-27T15:00:00+00:00",
+      "sent_at": "2026-12-27T23:28:50.269527+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+      "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI",
+      "summary": "This is u/wewillmakeitnow's next handheld console project after the PS4 Slim.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-27T15:00:00+00:00",
+      "sent_at": "2026-12-27T23:28:50.269527+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+      "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7",
+      "summary": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-27T14:20:00+00:00",
+      "sent_at": "2026-12-27T23:28:50.269527+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
       "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
       "summary": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.",
@@ -3275,78 +3347,6 @@
       "category": "Hardware",
       "published": "2026-12-13T12:35:00+00:00",
       "sent_at": "2026-12-14T09:19:33.031445+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-13T19:33:17+00:00",
-      "sent_at": "2026-12-13T20:53:09.530955+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
-      "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
-      "summary": "In 2028, F1 teams can finally use GPUs and machine learning to speed up aerodynamics simulations.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-12-13T19:22:59+00:00",
-      "sent_at": "2026-12-13T20:53:09.530955+00:00"
-    },
-    {
-      "link": "https://www.air.security/blog-posts/ai-hulud",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-13T18:47:49+00:00",
-      "sent_at": "2026-12-13T20:53:09.530955+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-12-13T18:46:34+00:00",
-      "sent_at": "2026-12-13T20:53:09.530955+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2338945/gpu-making-noise-when-you-should-worry-why-it-happens/",
-      "title": "Why your GPU is making noise (and when you need to worry)",
-      "summary": "GPUs will make noise when in use, but not all of these noises are desirable. Knowing why these noises occur can help you decide when it's a problem.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-13T18:45:00+00:00",
-      "sent_at": "2026-12-13T20:53:09.530955+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-13T17:05:00+00:00",
-      "sent_at": "2026-12-13T20:53:09.530955+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-13T16:00:00+00:00",
-      "sent_at": "2026-12-13T20:53:09.530955+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
-      "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
-      "summary": "A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone.",
-      "source": "Tom's Hardware",
-      "category": "Autonomes Fahren",
-      "published": "2026-12-13T15:53:09+00:00",
-      "sent_at": "2026-12-13T20:53:09.530955+00:00"
     }
   ]
 }
