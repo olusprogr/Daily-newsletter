@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "link": "https://osaidefense.org/",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-27T04:16:32+00:00",
+      "sent_at": "2026-12-27T06:50:00.539974+00:00"
+    },
+    {
+      "link": "https://news.ycombinator.com/item?id=51069669",
+      "title": "Ask HN: How Would AI Smell?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-27T02:48:26+00:00",
+      "sent_at": "2026-12-27T06:50:00.539974+00:00"
+    },
+    {
+      "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "title": "US bill would require identity checks to download certain AI models",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-26T23:38:35+00:00",
+      "sent_at": "2026-12-27T06:50:00.539974+00:00"
+    },
+    {
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -3176,78 +3203,6 @@
       "category": "Autonomes Fahren",
       "published": "2026-12-13T15:53:09+00:00",
       "sent_at": "2026-12-13T20:53:09.530955+00:00"
-    },
-    {
-      "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-12-13T01:03:29+00:00",
-      "sent_at": "2026-12-13T05:00:35.451114+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
-      "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
-      "summary": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-13T00:45:00+00:00",
-      "sent_at": "2026-12-13T05:00:35.451114+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/",
-      "title": "8 iconic '90s and '00s phones every millennial remembers",
-      "summary": "Before today's standardized smartphone world, cell phones had tons of cool and varied designs.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-13T00:15:00+00:00",
-      "sent_at": "2026-12-13T05:00:35.451114+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
-      "title": "What 'Ti' means on an NVIDIA graphics card",
-      "summary": "That small label on NVIDIA's graphics cards says more than you might think. Here's how to read it so you can pick the right GPU for your budget.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-12T23:00:00+00:00",
-      "sent_at": "2026-12-13T05:00:35.451114+00:00"
-    },
-    {
-      "link": "https://math.mit.edu/~drew/erh/",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-12T22:48:46+00:00",
-      "sent_at": "2026-12-13T05:00:35.451114+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
-      "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
-      "summary": "Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-12T22:15:00+00:00",
-      "sent_at": "2026-12-13T05:00:35.451114+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
-      "title": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how",
-      "summary": "In the early '00s, a looming engineering problem forced a major shift in computing, reshaping processor design and influencing the devices we use today.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-12T21:45:00+00:00",
-      "sent_at": "2026-12-13T05:00:35.451114+00:00"
-    },
-    {
-      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-12T21:35:37+00:00",
-      "sent_at": "2026-12-13T05:00:35.451114+00:00"
     }
   ]
 }
