@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+      "summary": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-27T18:25:00+00:00",
+      "sent_at": "2026-12-27T19:25:02.243734+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2354102/why-doesnt-lg-make-phones-anymore/",
+      "title": "Why doesn't LG make phones anymore?",
+      "summary": "From the G5 to the Wing, LG prioritized innovation over mainstream ideas.",
+      "source": "Engadget",
+      "category": "Innovationen",
+      "published": "2026-12-27T18:15:00+00:00",
+      "sent_at": "2026-12-27T19:25:02.243734+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+      "title": "The important ChatGPT security settings you should be using",
+      "summary": "Turn off ChatGPT's memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-27T18:15:00+00:00",
+      "sent_at": "2026-12-27T19:25:02.243734+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-27T17:00:00+00:00",
+      "sent_at": "2026-12-27T19:25:02.243734+00:00"
+    },
+    {
+      "link": "http://chunkofcoal.com/posts/gpu-json/",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "published": "2026-12-27T16:51:00+00:00",
+      "sent_at": "2026-12-27T19:25:02.243734+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+      "summary": "Would you rather have a nice chatbot or an accurate one?",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-27T16:15:00+00:00",
+      "sent_at": "2026-12-27T19:25:02.243734+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+      "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+      "summary": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been made redundant by AI.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-27T16:05:00+00:00",
+      "sent_at": "2026-12-27T19:25:02.243734+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+      "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+      "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-27T15:20:00+00:00",
+      "sent_at": "2026-12-27T19:25:02.243734+00:00"
+    },
+    {
       "link": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
       "title": "Claude Or ChatGPT? Here's why you should actually use both",
       "summary": "Still loyal to just one chatbot? Claude and ChatGPT each shine in different areas, and knowing where could change how you get your everyday work done.",
