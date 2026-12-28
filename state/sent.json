@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-28T22:30:28+00:00",
+      "sent_at": "2026-12-28T23:38:19.386512+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-28T21:27:00+00:00",
+      "sent_at": "2026-12-28T23:38:19.386512+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-28T21:24:37+00:00",
+      "sent_at": "2026-12-28T23:38:19.386512+00:00"
+    },
+    {
+      "link": "https://edison-land.github.io/fraude/?lang=en",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-28T20:39:57+00:00",
+      "sent_at": "2026-12-28T23:38:19.386512+00:00"
+    },
+    {
+      "link": "https://de-claude.net/",
+      "title": "Time to DeClaude",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-28T20:36:07+00:00",
+      "sent_at": "2026-12-28T23:38:19.386512+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2026-12-28T20:33:01+00:00",
+      "sent_at": "2026-12-28T23:38:19.386512+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains",
+      "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding weeks-long waits for traditional logistics supply chains",
+      "summary": "The high seas aren't the first place you might expect to find a 3D printer, but the US Navy is highlighting how it's deploying the technology to cut down wait times for key parts from weeks to hours.",
+      "source": "Tom's Hardware",
+      "category": "Innovationen",
+      "published": "2026-12-28T20:30:49+00:00",
+      "sent_at": "2026-12-28T23:38:19.386512+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+      "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+      "summary": "An AI-powered traffic light control system caused a traffic jam at a busy intersection in a Montréal suburb during the holiday rush. Saint-Jérôme city officials attribute the failure to unexpected traffic volumes at a key intersection.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-28T20:00:00+00:00",
+      "sent_at": "2026-12-28T23:38:19.386512+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
       "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
       "summary": "Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.",
