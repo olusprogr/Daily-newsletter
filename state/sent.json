@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+      "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+      "summary": "Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-28T13:28:14+00:00",
+      "sent_at": "2026-12-28T13:53:29.590248+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
+      "summary": "SK hynix has started mass production of its 8-high 32GB HBM4E memory for AI chips, ahead of Samsung’s reported March target.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-28T13:10:00+00:00",
+      "sent_at": "2026-12-28T13:53:29.590248+00:00"
+    },
+    {
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "title": "2026 was the year that AI changed security forever",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "source": "Ars Technica",
+      "category": "AI",
+      "published": "2026-12-28T13:00:38+00:00",
+      "sent_at": "2026-12-28T13:53:29.590248+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "title": "I’m ready to hand my inbox over to AI",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-28T13:00:00+00:00",
+      "sent_at": "2026-12-28T13:53:29.590248+00:00"
+    },
+    {
+      "link": "https://somebodygpt.com/",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-28T12:39:41+00:00",
+      "sent_at": "2026-12-28T13:53:29.590248+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases",
+      "title": "Taiwan pulls 47 rooftop satellite antennas over China missile fears",
+      "summary": "Taiwan has removed all 47 GEODNET rooftop antennas over fears they could support China’s BeiDou satellite navigation system.",
+      "source": "Tom's Hardware",
+      "category": "Innovationen",
+      "published": "2026-12-28T12:32:42+00:00",
+      "sent_at": "2026-12-28T13:53:29.590248+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "title": "The year AI broke our faith in the written world",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-28T12:30:00+00:00",
+      "sent_at": "2026-12-28T13:53:29.590248+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly",
+      "title": "Mexico's AI server exports surpass vehicles for the first time as US shipments surge over 30%",
+      "summary": "The capital city of Guadalajara in western Mexico is becoming a hot bed of foreign investment to build design and validation plants for companies like Intel, Micron, and more.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-28T12:30:00+00:00",
+      "sent_at": "2026-12-28T13:53:29.590248+00:00"
+    },
+    {
       "link": "https://news.ycombinator.com/item?id=51080871",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
       "summary": "",
@@ -3347,78 +3419,6 @@
       "category": "Hardware",
       "published": "2026-12-14T23:36:08+00:00",
       "sent_at": "2026-12-15T07:18:08.668510+00:00"
-    },
-    {
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "title": "Young viewers are losing interest in AI-made content",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-14T01:37:28+00:00",
-      "sent_at": "2026-12-14T09:19:33.031445+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/",
-      "title": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
-      "summary": "Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-14T00:30:00+00:00",
-      "sent_at": "2026-12-14T09:19:33.031445+00:00"
-    },
-    {
-      "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
-      "title": "Kaiser nurses set to strike over AI",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-13T22:58:35+00:00",
-      "sent_at": "2026-12-14T09:19:33.031445+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2338825/how-get-better-results-claude/",
-      "title": "How to get better results from Claude",
-      "summary": "With these tips, you'll be a Claude pro before long.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-13T22:15:00+00:00",
-      "sent_at": "2026-12-14T09:19:33.031445+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-13T15:00:00+00:00",
-      "sent_at": "2026-12-14T09:19:33.031445+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
-      "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
-      "summary": "City defense game Kyiv 2027 is scheduled for launch at the end of 2027.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-12-13T14:25:00+00:00",
-      "sent_at": "2026-12-14T09:19:33.031445+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
-      "title": "Co-founder of China's leading chipmaker says the country is now five or six years behind TSMC",
-      "summary": "SMIC co-founder Xie Zhifeng says China has fallen five or six years behind TSMC in chipmaking, up from one year at its best.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-13T13:30:00+00:00",
-      "sent_at": "2026-12-14T09:19:33.031445+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
-      "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
-      "summary": "Five TSMC Lego sets are up for pre-order on the official employee store.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-13T12:35:00+00:00",
-      "sent_at": "2026-12-14T09:19:33.031445+00:00"
     }
   ]
 }
