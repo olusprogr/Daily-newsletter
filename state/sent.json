@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://news.ycombinator.com/item?id=51080871",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-28T02:37:09+00:00",
+      "sent_at": "2026-12-28T04:43:09.468777+00:00"
+    },
+    {
+      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-28T02:32:15+00:00",
+      "sent_at": "2026-12-28T04:43:09.468777+00:00"
+    },
+    {
+      "link": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-28T01:04:18+00:00",
+      "sent_at": "2026-12-28T04:43:09.468777+00:00"
+    },
+    {
+      "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-28T00:07:54+00:00",
+      "sent_at": "2026-12-28T04:43:09.468777+00:00"
+    },
+    {
+      "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-27T23:05:55+00:00",
+      "sent_at": "2026-12-28T04:43:09.468777+00:00"
+    },
+    {
+      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-27T21:24:28+00:00",
+      "sent_at": "2026-12-28T04:43:09.468777+00:00"
+    },
+    {
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-27T13:29:24+00:00",
+      "sent_at": "2026-12-28T04:43:09.468777+00:00"
+    },
+    {
+      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-27T04:46:00+00:00",
+      "sent_at": "2026-12-28T04:43:09.468777+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
       "title": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress",
       "summary": "Trump believes that export restrictions on advanced processors not only stimulates China to gain semiconductor independence, but could spark World War III.",
