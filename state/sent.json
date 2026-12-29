@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+      "title": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+      "summary": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential treatment.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-29T20:49:42+00:00",
+      "sent_at": "2026-12-29T21:43:07.843709+00:00"
+    },
+    {
+      "link": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "title": "Trust in Claude Is Eroding",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-29T20:46:58+00:00",
+      "sent_at": "2026-12-29T21:43:07.843709+00:00"
+    },
+    {
+      "link": "https://news.ycombinator.com/item?id=51109643",
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-29T20:40:52+00:00",
+      "sent_at": "2026-12-29T21:43:07.843709+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "source": "TechCrunch",
+      "category": "Innovationen",
+      "published": "2026-12-29T20:15:00+00:00",
+      "sent_at": "2026-12-29T21:43:07.843709+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+      "summary": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-29T19:59:46+00:00",
+      "sent_at": "2026-12-29T21:43:07.843709+00:00"
+    },
+    {
+      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+      "source": "TechCrunch",
+      "category": "Hardware",
+      "published": "2026-12-29T19:44:30+00:00",
+      "sent_at": "2026-12-29T21:43:07.843709+00:00"
+    },
+    {
+      "link": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+      "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-29T19:02:16+00:00",
+      "sent_at": "2026-12-29T21:43:07.843709+00:00"
+    },
+    {
+      "link": "https://osano.ai/words/anthropic-is-evil",
+      "title": "Why Anthropic is a bad company",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-29T18:35:08+00:00",
+      "sent_at": "2026-12-29T21:43:07.843709+00:00"
+    },
+    {
       "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
       "summary": "",
