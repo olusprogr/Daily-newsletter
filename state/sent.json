@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-30T04:39:27+00:00",
+      "sent_at": "2026-12-30T10:16:22.863302+00:00"
+    },
+    {
+      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-30T02:47:06+00:00",
+      "sent_at": "2026-12-30T10:16:22.863302+00:00"
+    },
+    {
+      "link": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+      "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-29T22:54:00+00:00",
+      "sent_at": "2026-12-30T10:16:22.863302+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+      "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+      "summary": "Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-29T18:23:59+00:00",
+      "sent_at": "2026-12-30T10:16:22.863302+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2355260/what-is-considered-mid-range-cpu/",
+      "title": "What is considered a mid-range CPU?",
+      "summary": "If you're in the market for a new CPU and want something more mid-range than high-end, you can identify a good option by checking these specs.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2026-12-29T17:15:00+00:00",
+      "sent_at": "2026-12-30T10:16:22.863302+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "summary": "The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-29T16:40:41+00:00",
+      "sent_at": "2026-12-30T10:16:22.863302+00:00"
+    },
+    {
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-29T16:35:56+00:00",
+      "sent_at": "2026-12-30T10:16:22.863302+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+      "title": "Google says a hacker stole code from two of its Gemini AI models",
+      "summary": "It's unclear exactly what the attacker obtained.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-29T16:10:24+00:00",
+      "sent_at": "2026-12-30T10:16:22.863302+00:00"
+    },
+    {
       "link": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
       "title": "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
       "summary": "Over 300 driverless, battery-electric haul trucks are currently hard at work in China’s Yimin open-pit mine, where automated battery swaps take less than six minutes and the machines are built to keep working ’round the clock, in temperatures as low as -40° C. The future is now, kids. more…",
@@ -3635,78 +3707,6 @@
       "category": "AI",
       "published": "2026-12-16T13:13:06+00:00",
       "sent_at": "2026-12-16T15:02:43.511381+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
-      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
-      "summary": "Google Gemini's 'Computer Use' feature on Mac doesn't require a paid subscription anymore.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-16T03:15:56+00:00",
-      "sent_at": "2026-12-16T03:27:04.161029+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-16T01:00:00+00:00",
-      "sent_at": "2026-12-16T03:27:04.161029+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-15T23:48:41+00:00",
-      "sent_at": "2026-12-16T03:27:04.161029+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-15T23:35:00+00:00",
-      "sent_at": "2026-12-16T03:27:04.161029+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
-      "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
-      "summary": "It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-15T22:36:34+00:00",
-      "sent_at": "2026-12-16T03:27:04.161029+00:00"
-    },
-    {
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "title": "Gemini Decision 2",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-15T22:07:20+00:00",
-      "sent_at": "2026-12-16T03:27:04.161029+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "title": "Gemini’s computer use is now free on Mac",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-15T21:45:14+00:00",
-      "sent_at": "2026-12-16T03:27:04.161029+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-12-15T21:34:10+00:00",
-      "sent_at": "2026-12-16T03:27:04.161029+00:00"
     }
   ]
 }
