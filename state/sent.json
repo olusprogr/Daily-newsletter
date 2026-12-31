@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "title": "Nobody asked for this AI future",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-30T20:14:05+00:00",
+      "sent_at": "2026-12-31T00:18:43.254447+00:00"
+    },
+    {
+      "link": "https://imgur.com/a/3YQon9a",
+      "title": "Claude 5.6 now bans genealogical research?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-30T19:13:52+00:00",
+      "sent_at": "2026-12-31T00:18:43.254447+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "summary": "Anthropic has yet to publicly comment on the allegations.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2026-12-30T18:56:55+00:00",
+      "sent_at": "2026-12-31T00:18:43.254447+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+      "title": "Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test",
+      "summary": "Moore Threads' brand-new S180 GPU trades blows with the RTX 5080 on paper, but an early performance result from the ray-traced 3DMark Speed Way benchmark puts its RT performance closer to that of the entry-level RTX 5060.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-30T18:15:00+00:00",
+      "sent_at": "2026-12-31T00:18:43.254447+00:00"
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-30T18:09:34+00:00",
+      "sent_at": "2026-12-31T00:18:43.254447+00:00"
+    },
+    {
+      "link": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-30T17:19:20+00:00",
+      "sent_at": "2026-12-31T00:18:43.254447+00:00"
+    },
+    {
+      "link": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of doughnut-shaped reactors that confine plasma with powerful magnets to mimic the nuclear-fusion reactions within the sun. The Leap-Second Era Ends In 1972, the leap second was introduced to contend with the subtle difference between timekeeping based on Earth’s rotation and that based on atomic clocks. Extra seconds have been added to our clocks on an ad hoc basis; however, each addition risks crashing electronic systems. Software has been ( mostly ) able to manage the 27 leap seconds so far. But since around 2020, Earth’s rotation has been speeding up, introducing the possibility of a negative leap second. Now the International Bureau of Weights and Measures has voted to let the seconds add up to a full leap hour before making an adjustment, which likely won’t happen for hundreds of years. The change will officially take effect in May 2027. Saudi Arabia’s Homegrown EV Hits the Road Ceer Motors , an EV startup in Saudi Arabia, plans to deliver its first vehicles in early 2027. Developed as a joint venture between the Saudis’ Public Investment Fund (PIF) and the electronics contract manufacturer Foxconn, Ceer is launching two models of its Exobot (a sedan and an SUV), both designed to withstand the Middle East’s extreme heat. The high-power luxury vehicles contain three electric motors and will be built in King Abdullah Economic City. Both Exobot models are priced at 399,000 Saudi riyal (about US $106,000), comparable to EVs from California-based Lucid Motors —a not-yet-profitable company of which the PIF holds a majority stake . A Fourth Advanced Chipmaker Emerges For nearly all of the last decade, only three chip manufacturers—Intel, Samsung, and Taiwan Semiconductor Manufacturing Corp.—have continued to push ahead on Moore’s Law and pursue cutting-edge process nodes. In 2027, a fourth will join them. Rapidus , a consortium of companies backed by the Japanese government, is set to begin full-scale manufacturing of processors at the 2-nanometer node , the most advanced process technology now in commercial production. Though much smaller than the top three companies, Rapidus plans to become profitable using a more artisanal “single-wafer” process , in which each wafer is handled individually. This allows for more precise control and flexibility than the typical batch processing, which makes it especially useful for advanced chips with fine details, such as high-resolution CMOS image sensors. Fan-on-a-Chip Cools Smartphones and Data Centers AI applications generate a lot of heat. Whether it’s data centers running large models or the consumer devices that access those models, the thermally demanding systems need a way to keep chips cool. In 2027, some systems will be cooled by solid-state tech developed by xMEMS Labs , based in Santa Clara, Calif. Its “fan-on-a-chip” technology relies on piezoelectric materials, which xMEMS already uses in its all-silicon microspeakers. When an electrical charge is applied to the material, it changes shape, opening and closing tiny vents to move hot air. The chip is just 1.13 millimeters thick, so it’s ideal for devices like AI glasses and smartphones that require compact cooling. The first commercial products with the chip are expected to reach the market in early 2027. India’s First Crewed Mission to Orbit Only three nations have independently launched crewed missions into space: the Soviet Union, the United States, and China. This year, the list may expand to four when the Indian Space Research Organisation launches Gaganyaan-4 into low Earth orbit. The crewed mission is officially slated for 2027, but ISRO will first need to successfully complete three uncrewed missions. Instead of human astronauts, the uncrewed missions will launch with a half-humanoid robot named Vyommitra aboard. The legless robot is meant to test life-support mechanisms and control panels without risking human life. South America Gets Better Connected Fiber-optic cables strung across the ocean floor serve as critical infrastructure for global internet traffic. In 2027, several projects will expand the network of these cables in South America. The Humboldt Cable system will connect Chile, French Polynesia, and Australia. This 14,800-kilometer cable network will be the first between South America and the Asia–Pacific region. The Malbec subsea cable —which now connects Rio de Janeiro and São Paulo to Buenos Aires—will also be extended to the southernmost state of Brazil. And the Manta subsea cable will become the first international cable to cross the Gulf of Mexico, connecting the United States to Colombia. Autonomous Surgery Robots Compete Autonomous surgical robots struggle in unpredictable environments. The U.S. Department of Defense would like to change that. In March, a Defense Advanced Research Projects Agency (DARPA) competition will evaluate surgical robots designed to assist—and eventually autonomously perform—surgery in trauma environments. The robotic systems will carry out their tasks in a simulated operating room, competing for a total of US $3.5 million in prizes. As the technology advances, DARPA hopes these systems will help alleviate shortages of human surgeons and save lives both on and off the battlefield. Belgium Builds an Artificial Energy Island Belgium now fills about 10 percent of its electricity demand with offshore wind, but a new project aims to add 3.5 gigawatts, more than doubling the country’s wind-power capacity. To that end, the country is constructing the world’s first artificial energy island, called Princess Elisabeth Island , to serve as an electricity hub for wind farms in the North Sea. The 6-hectare (15-acre) island will centralize energy produced in the zone, then send it 45 kilometers to the mainland. It will also allow for energy trading with Denmark and the United Kingdom via interconnectors. With the foundation now in place, Belgium will begin to build the cable connections between the island and the coast in 2027. Aptera Finally Delivers Solar Cars California-based Aptera Motors introduced the concept for its three-wheeled solar-electric vehicle back in 2007. Twenty years later, it’s finally set to deliver the first cars to customers. Aptera says the solar cells embedded in the vehicle’s roof deliver roughly 700 watts, allowing for 40 miles (64 kilometers) of driving from solar power alone, plus a 400-mile (644-km) range with a full battery charge. The initial batch of production vehicles will be just 40 units—a fraction of the nearly 50,000 reservations the company had received as of May 2026 . To help it ramp up to high-volume production, Aptera has partnered with the automotive-development company Launch Design , based in Shanghai. Fishing for Uranium Earth’s oceans hold a massive 4.5 billion tonnes of uranium—at a concentration of only about 3.3 parts per billion. Researchers have been trying to tap into this supply of nuclear energy fuel for years , but have yet to surface a cost-effective method. In 2027, a startup in Austin, Texas, called SuperCritical Materials will complete a full-scale demonstration of a new technology that concentrates the uranium by a factor of more than 1 million, to 4,000 parts per million. The technique uses a specialized fiber to which uranium sticks like flies on fly paper, then strips and processes the material. If successful, SuperCritical says it expects to harvest uranium at a price competitive with that of land-based mining.",
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "published": "2026-12-30T15:00:03+00:00",
+      "sent_at": "2026-12-31T00:18:43.254447+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-30T14:00:00+00:00",
+      "sent_at": "2026-12-31T00:18:43.254447+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
       "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned B200 chips — increasingly common scheme gives front companies financing and political backing to buy substantial quantity of AI chips",
       "summary": "The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.",
@@ -3635,78 +3707,6 @@
       "category": "Hardware",
       "published": "2026-12-16T20:40:00+00:00",
       "sent_at": "2026-12-17T02:59:42.357904+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
-      "source": "TechCrunch",
-      "category": "Autonomes Fahren",
-      "published": "2026-12-16T22:30:49+00:00",
-      "sent_at": "2026-12-16T22:53:03.790092+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
-      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
-      "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
-      "source": "TechCrunch",
-      "category": "Hardware",
-      "published": "2026-12-16T21:51:20+00:00",
-      "sent_at": "2026-12-16T22:53:03.790092+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
-      "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
-      "summary": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-16T21:43:25+00:00",
-      "sent_at": "2026-12-16T22:53:03.790092+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
-      "title": "The risks of giving ChatGPT access to your computer",
-      "summary": "Thinking about letting ChatGPT run your computer? OpenAI's Skydive is fast and impressive but it comes with security and privacy concerns worth knowing first.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-16T21:00:00+00:00",
-      "sent_at": "2026-12-16T22:53:03.790092+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-16T20:48:54+00:00",
-      "sent_at": "2026-12-16T22:53:03.790092+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
-      "summary": "You'll have to choose between Meta's two AI assistants on the company's smartglasses.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-16T20:46:19+00:00",
-      "sent_at": "2026-12-16T22:53:03.790092+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "source": "Wired",
-      "category": "AI",
-      "published": "2026-12-16T20:45:00+00:00",
-      "sent_at": "2026-12-16T22:53:03.790092+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-16T20:40:08+00:00",
-      "sent_at": "2026-12-16T22:53:03.790092+00:00"
     }
   ]
 }
