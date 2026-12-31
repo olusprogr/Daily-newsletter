@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-31T15:01:25+00:00",
+      "sent_at": "2026-12-31T15:57:52.340765+00:00"
+    },
+    {
+      "link": "https://spectrum.ieee.org/weird-times-in-tech",
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever. At last night’s show, generational rifts were a rich source of humor. Alpha, Z, millennials, X. As a late baby boomer, I’m pretty sure I was the oldest person in the room. I laughed at the jokes, because they were funny, even if I don’t really buy into antipathy based on sweeping generalizations about age. (OK, I’m a boomer, and memes are not my love language. But that’s all I will concede.) This could be because I am surrounded at home and at work by younger people who, frankly, blow me away with their competence and capacity for joy. Sorry if this makes me a traitor to my generation, but what I feel, deep down, is lots of love for the young and less-old people around me. So hopeful, so unwrinkled, their whole lives before them. I feel love, and also the flip side: guilt. The guilt stems from how complicit I and those in my profession may be in the current state of the world. Here we are, at the cusp of 2027, and every day, the news is awash with some mix of astonishing and depressing. Wait, what? Are you serious? I can’t even. I used to joke that we’re living in a simulation, and lately I’m less sure that we don’t. What kind of world will the younger generations inherit? If there’s a through line to all the stories gathered here, it’s that engineers continue to figure out what works and to make things work better. Tech, and the manifestations of tech, are central to this sense of unease, in ways they haven’t been before. The readers of IEEE Spectrum know well that science, engineering, and math are integral to the workings of society. But they seldom draw the public gaze as they do now. Who would have thought that the CEO of a major semiconductor company would become a household name, let alone the butt of jokes on late-night TV? That a confounding 3-hour documentary about the former CEO of a different Silicon Valley company would be one of the most discussed films of the year? These days, I’m fielding tense questions from friends and family about the topics Spectrum routinely covers. My kids and their classmates puzzle over Anthropic’s doom wheel of AI-vulnerable industries and wonder if forestry is a viable career for them. A good friend worries that climate change is now irreversible. My hairdresser asks if she’ll soon be replaced by a robot. The news from the tech world is not all bad, of course. It’s never all bad, and much is still fundamentally good. In this issue, our annual look at the year ahead in technology, we contemplate what comes next. If there’s a through line to all the stories gathered here, it’s that engineers continue to figure out what works and to make things work better. Whether it’s tiny satellites to predict solar storms and protect power lines, or cochlear implants that let their users hear 24/7, or energy-sipping computing , these developments reflect the best impulses of technologists. We at Spectrum are pleased to present them to you, along with the pledge that we will always aim to ensure that hype and spin don’t overshadow the truth. Speaking just for myself, that’s one way I plan to minimize my own guilt and maximize the joy.",
+      "source": "IEEE Spectrum",
+      "category": "AI",
+      "published": "2026-12-31T14:00:03+00:00",
+      "sent_at": "2026-12-31T15:57:52.340765+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, timestamps, and chat URLs with zero exemptions for enterprise customers",
+      "summary": "A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked anthropic.com subdomain. Anthropic's frontend quietly blocked the title-sharing in a recent update, but the cloaked tracker has contributed to scrutiny over Anthropic's hidden telemetry and approach to user privacy.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-31T13:57:20+00:00",
+      "sent_at": "2026-12-31T15:57:52.340765+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers",
+      "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance",
+      "summary": "Nouveau Linux graphics driver bumps performance to 60% of Nvidia's 620.73 binaries — year-on-year 10% speed bump is welcome news for open-source gamers.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-31T13:20:00+00:00",
+      "sent_at": "2026-12-31T15:57:52.340765+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "title": "2026: a year in art on The Verge",
+      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2026-12-31T13:00:00+00:00",
+      "sent_at": "2026-12-31T15:57:52.340765+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+      "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+      "summary": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-31T13:00:00+00:00",
+      "sent_at": "2026-12-31T15:57:52.340765+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+      "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
+      "summary": "How far would smugglers go now that the U.S. Congress passed a much tighter export control law?",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-31T12:44:28+00:00",
+      "sent_at": "2026-12-31T15:57:52.340765+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+      "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon",
+      "summary": "A software engineer used AI tools to patch a Baseus USB-C hub’s firmware so it works as a Nintendo Switch 2 dock with 4K HDR.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2026-12-31T12:20:00+00:00",
+      "sent_at": "2026-12-31T15:57:52.340765+00:00"
+    },
+    {
       "link": "https://www.hallattorneys.com/dockets/anthropic",
       "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
       "summary": "",
@@ -3635,78 +3707,6 @@
       "category": "AI",
       "published": "2026-12-17T15:00:00+00:00",
       "sent_at": "2026-12-17T16:15:57.400598+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-17T04:53:24+00:00",
-      "sent_at": "2026-12-17T09:35:01.302102+00:00"
-    },
-    {
-      "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-17T04:20:49+00:00",
-      "sent_at": "2026-12-17T09:35:01.302102+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-16T20:38:07+00:00",
-      "sent_at": "2026-12-17T09:35:01.302102+00:00"
-    },
-    {
-      "link": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-      "title": "You have to be disagreeable to use AI well",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-16T20:28:57+00:00",
-      "sent_at": "2026-12-17T09:35:01.302102+00:00"
-    },
-    {
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-16T20:07:25+00:00",
-      "sent_at": "2026-12-17T09:35:01.302102+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
-      "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
-      "summary": "Canada's largest city passed a one-year moratorium on data centers larger than 54,000 square feet.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-12-16T20:00:00+00:00",
-      "sent_at": "2026-12-17T09:35:01.302102+00:00"
-    },
-    {
-      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-16T19:15:05+00:00",
-      "sent_at": "2026-12-17T09:35:01.302102+00:00"
-    },
-    {
-      "link": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
-      "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
-      "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas. That is the aim of the IEEE Future Tech Explorers Challenge , which debuted this year. It sought hands-on, accessible, interactive learning resources designed for children ages 5 to 17. The challenge, which ran from 16 January to 1 June, garnered more than 470 submissions from participants in 39 countries. Entries included games, videos, virtual and augmented reality experiences, simulations, and multimedia learning modules. They covered fields such as artificial intelligence, cybersecurity, electronics, and quantum computing, bringing a multidisciplinary approach to student engagement. The competition was part of the IEEE Impact Challenge pilot program that launched this year. The umbrella initiative creates contests to seek out purpose-driven engineering projects and solve societal problems while highlighting the creativity of the organization’s 500,000 members. “The Future Tech Explorers Challenge demonstrates the power of the IEEE global network coming together to address some of the most important challenges in technology today, including helping young people learn, create, and engage with it,” Mary Ellen Randall , 2026 IEEE president and CEO, said in a news release announcing the winners. “These projects offer new ways to engage students ages 5 to 17 and show us how curiosity, play, and hands-on exploration can spark deep technical understanding,” Randall said. “By recognizing these approaches, IEEE can better support educators and empower the next generation of innovators.” The winning projects in the three student age groups were recognized for clarity and learning design, creativity and engagement, technical soundness, real-world impact, and accessibility. IEEE distributed more than US $100,000 in prize money. The awards were presented virtually on 2 December. An educational video on tech history The Book of Tricks: STEM Stories project finished first in the 10- to 14-year-olds category and also won the grand prize. It was developed by IEEE Members Yasser Eltantawy Tawfik and Marwa Soudi , as well as colleagues from the Ideasgym edutainment company, based in Cairo. Tawfik is CEO of the startup, which he helped to found. The educational video series blends AI-assisted animation with live-action demonstrations that explore the science, history , and engineering behind major inventions. Each episode includes hands-on DIY experiments and workshops. The creators also wrote lesson plans and guides for instructors. To illustrate hydropneumatics—a system powered by liquid and gas—the winning project showcased a continuous water fountain designed by scientists in Baghdad. The project aims to build critical thinking, technological literacy, and practical problem-solving skills through story-driven engagement, Tawfik says. “Winning is a meaningful recognition of our belief that the history of science is one of the most powerful tools for inspiring its future,” Tawfik says. “Having been an IEEE volunteer since 2001 when I was an engineering student, this prestigious recognition from IEEE makes the achievement even more special and personal to me. “Through the book, we want young people to discover extraordinary inventions, explore the creativity and engineering behind them, and realize that curiosity and innovation have no geographical or historical boundaries. Our ambition is to turn scientific heritage into an exciting gateway for the next generation of inventors.” A storybook on robotics and AI concepts The How Smart Is a Robot? project placed first in the 5- to 9-year-olds category. IEEE Senior Member Tanvi Mittal and her young son, Abhi, designed an illustrated storybook and screen-free activities that introduced children to foundational AI and robotics concepts. She is a test lead consultant for several organizations in Cincinnati. By using an illustrated narrative with interactive, low-tech activities such as sorting objects and designing robots , children act as AI trainers to explore pattern recognition, machine decision-making, and how AI differs from human thinking. The project aims to build early, conceptual AI literacy without requiring coding experience or specialized hardware. “The Future Tech Explorers Challenge demonstrates the power of the IEEE global network coming together to address some of the most important challenges in technology today, including helping young people learn, create, and engage with technology.” —Mary Ellen Randall, 2026 IEEE president and CEO “The biggest gain was learning to explain AI to children rather than engineers,” Mittal said in a video submission about the project. “That meant cutting [out] jargon and testing every idea with a real 5- to 9-year-old audience. “My son, Abhi, helped me in this process a lot. His feedback pivoted the different chapters of the book. Working on it together also became a shared learning experience for us. I also gained the skills to develop a physical and online game.” Wind farm technical training Trapped in the Wind Turbine: A Digital Escape Room for Renewable Energy Education took first place in the 15- to 17-year-olds category. The room was designed by IEEE Member Unai Villena and others from the GISEL research group within the University of the Basque Country ’s Bilbao engineering school , in Spain. Designed to teach students about power grid management , power balancing , and offshore wind technology, the project challenges student teams to act as wind farm technicians. They navigate time-sensitive engineering puzzles and interactive simulations in an effort to balance electricity supply with demand. “We are deeply honored by this recognition and grateful to IEEE for recognizing our work,” Villena says. “Working with preuniversity students is especially rewarding. Seeing their curiosity and enthusiasm as they explore engineering challenges reminds us of the importance of connecting universities with younger generations. “This recognition encourages us to continue bringing engineering closer to society and contributing to solutions for today’s global challenges.” Inspiration for future engineers “What stood out across these entries was how well they met learners where they are, whether through a book, a puzzle game, or a digital escape room,” Mousiki Kar said in the news release . She is the lead of the IEEE Future Tech Explorers ad hoc committee. “These teams took subjects as complex as machine learning, offshore wind power, and quantum computing and made them approachable,” she said. “We hope their work reaches classrooms and families well beyond this competition.” An IEEE senior member, she is a professor of electronics and communication engineering at the Heritage Institute of Technology , in Kolkata. “Some prizes recognize achievement. This one recognizes the potential to inspire thousands of future innovators,” she added. The Impact Challenge pilot is expected to continue next year with a new challenge under the leadership of 2027 IEEE President Jill Gostin .",
-      "source": "IEEE Spectrum",
-      "category": "AI",
-      "published": "2026-12-16T19:00:01+00:00",
-      "sent_at": "2026-12-17T09:35:01.302102+00:00"
     }
   ]
 }
