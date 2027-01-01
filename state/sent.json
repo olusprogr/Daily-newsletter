@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "source": "TechCrunch",
+      "category": "AI",
+      "published": "2027-01-01T00:27:13+00:00",
+      "sent_at": "2027-01-01T02:25:11.213143+00:00"
+    },
+    {
+      "link": "https://news.ycombinator.com/item?id=51140488",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-31T23:58:38+00:00",
+      "sent_at": "2027-01-01T02:25:11.213143+00:00"
+    },
+    {
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-31T22:05:10+00:00",
+      "sent_at": "2027-01-01T02:25:11.213143+00:00"
+    },
+    {
+      "link": "https://twitter.com/thdxr/status/2138493207973376212",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-31T21:12:35+00:00",
+      "sent_at": "2027-01-01T02:25:11.213143+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+      "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+      "summary": "Samsung, imec, and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV, with less restrictive design rules that could raise clock speeds of an A10 logic block by 2.5% and simplify interconnect stacks.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-31T17:00:00+00:00",
+      "sent_at": "2027-01-01T02:25:11.213143+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
+      "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+      "summary": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware NT expects. USB keyboard and mouse control, networking, sound, and 'DOOM' all work, though some parts of the operating system do not.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2026-12-31T16:47:27+00:00",
+      "sent_at": "2027-01-01T02:25:11.213143+00:00"
+    },
+    {
+      "link": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-31T16:34:00+00:00",
+      "sent_at": "2027-01-01T02:25:11.213143+00:00"
+    },
+    {
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Claude Sift Beacon Evidence",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2026-12-31T16:22:24+00:00",
+      "sent_at": "2027-01-01T02:25:11.213143+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
       "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
       "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures most web TLS certificates, SSH keys, and even digital car keys, has the broadest impact. Chrome, Firefox, and Edge will stop trusting P-256 certificate authorities by March 15, 2027.",
@@ -3563,78 +3635,6 @@
       "category": "AI",
       "published": "2026-12-18T12:00:00+00:00",
       "sent_at": "2026-12-18T13:37:45.249525+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance [&#8230;]",
-      "source": "The Verge",
-      "category": "Innovationen",
-      "published": "2026-12-17T23:05:35+00:00",
-      "sent_at": "2026-12-18T00:13:45.012580+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "source": "TechCrunch",
-      "category": "Autonomes Fahren",
-      "published": "2026-12-17T22:55:45+00:00",
-      "sent_at": "2026-12-18T00:13:45.012580+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-17T22:16:36+00:00",
-      "sent_at": "2026-12-18T00:13:45.012580+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, [&#8230;]",
-      "source": "The Verge",
-      "category": "Hardware",
-      "published": "2026-12-17T21:56:23+00:00",
-      "sent_at": "2026-12-18T00:13:45.012580+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "source": "Ars Technica",
-      "category": "AI",
-      "published": "2026-12-17T21:45:45+00:00",
-      "sent_at": "2026-12-18T00:13:45.012580+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-      "source": "Wired",
-      "category": "AI",
-      "published": "2026-12-17T21:19:42+00:00",
-      "sent_at": "2026-12-18T00:13:45.012580+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
-      "title": "What we learned from Howard Lutnick's Senate testimony on NVIDIA",
-      "summary": "During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-17T20:49:56+00:00",
-      "sent_at": "2026-12-18T00:13:45.012580+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-      "source": "Wired",
-      "category": "AI",
-      "published": "2026-12-17T18:42:51+00:00",
-      "sent_at": "2026-12-18T00:13:45.012580+00:00"
     }
   ]
 }
