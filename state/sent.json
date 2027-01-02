@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.nerfcheck.com",
+      "title": "Gemini 4 Neon is in a sustained nerf",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2027-01-02T01:39:18+00:00",
+      "sent_at": "2027-01-02T07:29:00.382193+00:00"
+    },
+    {
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2027-01-02T01:14:47+00:00",
+      "sent_at": "2027-01-02T07:29:00.382193+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+      "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims",
+      "summary": "According to Epoch AI's market share estimates, Google's TPUs commanded more than a quarter of AI compute capacity in the middle of 2026, emerging as a key rival to Nvidia's market dominance.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2027-01-01T15:00:00+00:00",
+      "sent_at": "2027-01-02T07:29:00.382193+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+      "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+      "summary": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall driver.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2027-01-01T14:40:00+00:00",
+      "sent_at": "2027-01-02T07:29:00.382193+00:00"
+    },
+    {
+      "link": "https://news.ycombinator.com/item?id=51147014",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2027-01-01T14:12:19+00:00",
+      "sent_at": "2027-01-02T07:29:00.382193+00:00"
+    },
+    {
+      "link": "https://spectrum.ieee.org/rd-spending",
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, the two spent almost the exact same amount on R&amp;D in 2024, if you correct for purchasing power parity (PPP). China spent US $859 billion while the U.S. anted up $848 billion, according to a multiyear analysis that normalized all figures to 2020 U.S. dollars. In actual 2024 dollars, both countries broke the $1 trillion mark that year: China spent $1.03 trillion and the U.S., $1.01 trillion. R&amp;D expenditures matter because they strongly affect a country’s economy , especially its productivity and gross domestic product (GDP). The relationship is complicated, though, and dependent on many variables. They include the nature of the R&amp;D: Is it basic research, applied research, or development? Also, impacts of R&amp;D on an economy don’t follow a set schedule. Benefits of the work can occur years or even decades after it was completed. Or not at all. Because of its importance, R&amp;D spending by governments is routinely tracked by the Paris-based Organisation for Economic Co-operation and Development (OECD), whose data underpins these charts. The organization tracks this data for its 38 member countries and some other nations, including China. As a percentage of GDP, the United States was outspent on R&amp;D in 2024 by five countries: Israel, South Korea, Taiwan, Japan, and Sweden. China was outspent by 11, including the U.S., Belgium, Austria, Finland, and Germany. Italy and France are R&amp;D Laggards Select big R&amp;D spenders are shown in the chart below, right, which also shows how relative spending has changed since 1995. Of particular note are the ascendance of Taiwan and South Korea during that period, as both relied heavily on R&amp;D to fuel their trajectories into the topmost echelon of semiconductor manufacturing nations. Conversely, France was constrained by massive spending on social welfare and could manage only relatively meager R&amp;D spending of just over 2 percent of GDP, at a time when some of its neighbors in the EU increased R&amp;D spending to between 3 and 4 percent of GDP. A notable exception to that trend is Italy, a longtime R&amp;D laggard . The country’s economy has long depended on small and medium-size companies in relatively traditional sectors, such as machinery, agriculture and wine, fashion, luxury goods, and tourism. Since 2023, Türkiye’s R&amp;D expenditures, as a fraction of GDP, have surpassed Italy’s. According to a recent report from the Rand Corp. , U.S. spending on basic and applied research has had a consistent positive effect on productivity growth over the period they considered, which spanned 67 years. Perhaps counterintuitively, the authors also found that spending on development—the largest category of R&amp;D spending in the United States—tended to have an adverse effect on productivity. “Federal development spending is heavily concentrated in defense and space missions, and the productivity returns to this type of work may flow only weakly to the economic productivity measures captured in this analysis,” the authors wrote.",
+      "source": "IEEE Spectrum",
+      "category": "Hardware",
+      "published": "2027-01-01T14:00:02+00:00",
+      "sent_at": "2027-01-02T07:29:00.382193+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+      "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+      "summary": "Apex Compute adds Super Resolution and Ray Reconstruction to its free DLSS alternative for Nvidia, AMD, and Intel GPUs.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2027-01-01T14:00:00+00:00",
+      "sent_at": "2027-01-02T07:29:00.382193+00:00"
+    },
+    {
+      "link": "https://news.ycombinator.com/item?id=51146328",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2027-01-01T13:04:49+00:00",
+      "sent_at": "2027-01-02T07:29:00.382193+00:00"
+    },
+    {
       "link": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
       "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
       "summary": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
@@ -3491,150 +3563,6 @@
       "category": "AI",
       "published": "2026-12-18T16:00:00+00:00",
       "sent_at": "2026-12-19T13:50:06.117370+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "title": "Cybersecurity leaders are not alright",
-      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-19T02:45:00+00:00",
-      "sent_at": "2026-12-19T07:26:13.123908+00:00"
-    },
-    {
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "title": "Expanding our safeguards on AI research",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-19T01:45:19+00:00",
-      "sent_at": "2026-12-19T07:26:13.123908+00:00"
-    },
-    {
-      "link": "https://arxiv.org/abs/2612.28930",
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-12-18T22:32:29+00:00",
-      "sent_at": "2026-12-19T07:26:13.123908+00:00"
-    },
-    {
-      "link": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
-      "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
-      "summary": "We’ve got Velotric e-bikes and EGO Power+ tools leading our Friday Green Deals this week, starting with the all-time lowest price on Velotric’s Summit 2 Mixed-Terrain Smart e-bike at $1,999 , as well as the Discover 3 Comfort Commuter Smart e-bike at $1,949 . Behind those are EGO’s 2026 21-inch Cordless Single-Stage Peak Power Snow Blower kit at a new $650 low , while the brand’s 8-inch Cordless Auger Kit is keeping to its $449 2026 low . There’s also a 2026 Mammotion robot lawn mower deal, some Anker projector deals that pair nicely with power stations, and more waiting for you below. That includes the deals from all of this week at the bottom of the page, like yesterday’s exclusive Yozma IN 11 Pro e-dirt bike launch savings , the latest EcoFlow flash sale that ends tonight, and others. Head below for other New Green Deals we’ve found today and, of course, Electrek ’s best EV buying and leasing deals . Also, check out the new Electrek Tesla Shop for the best deals on Tesla accessories . more…",
-      "source": "Electrek",
-      "category": "Innovationen",
-      "published": "2026-12-18T19:00:00+00:00",
-      "sent_at": "2026-12-19T07:26:13.123908+00:00"
-    },
-    {
-      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-18T18:16:57+00:00",
-      "sent_at": "2026-12-19T07:26:13.123908+00:00"
-    },
-    {
-      "link": "https://github.com/anthropics/rattle",
-      "title": "Anthropic's Rattle Language",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-18T16:15:01+00:00",
-      "sent_at": "2026-12-19T07:26:13.123908+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
-      "title": "ChatGPT's voice mode can see now too",
-      "summary": "The feature won't automatically turn on your camera.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-18T16:03:45+00:00",
-      "sent_at": "2026-12-19T07:26:13.123908+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T16:00:00+00:00",
-      "sent_at": "2026-12-19T07:26:13.123908+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T23:43:27+00:00",
-      "sent_at": "2026-12-19T01:53:03.526724+00:00"
-    },
-    {
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-18T23:17:24+00:00",
-      "sent_at": "2026-12-19T01:53:03.526724+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-18T23:04:08+00:00",
-      "sent_at": "2026-12-19T01:53:03.526724+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
-      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
-      "summary": "There's no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-18T22:49:55+00:00",
-      "sent_at": "2026-12-19T01:53:03.526724+00:00"
-    },
-    {
-      "link": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
-      "title": "The Issue with Nvidia No One Is Talking About",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "Hardware",
-      "published": "2026-12-18T21:36:10+00:00",
-      "sent_at": "2026-12-19T01:53:03.526724+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
-      "title": "SpaceX will attempt a Starship double catch again this weekend",
-      "summary": "The company is hoping to finally snag Starship and its Super Heavy booster in one go.",
-      "source": "Engadget",
-      "category": "Innovationen",
-      "published": "2026-12-18T20:16:46+00:00",
-      "sent_at": "2026-12-19T01:53:03.526724+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-      "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
-      "summary": "Nvidia board members started talking to the Trump administration the day after Jensen Huang resigned as CEO and had no obvious replacement in mind.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-18T20:02:02+00:00",
-      "sent_at": "2026-12-19T01:53:03.526724+00:00"
-    },
-    {
-      "link": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
-      "title": "Powering Progress With Renewable Energy",
-      "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arlington Title Electrical engineering professor and department chair Member grade Life Fellow Alma maters National Taiwan University in Taipei; University of Texas, Arlington “You can have all the fancy stuff, but nothing can be done without power,” says Lee, an IEEE Life Fellow. He is an electrical engineering professor at the University of Texas at Arlington , where he chairs the EE department. For almost 30 years, he has been integrating renewable energy into power grids across the United States while modernizing them. Although he didn’t initially pursue the power and energy field because of renewable energy , it became the focus of his research. “Renewable energy gives me an opportunity to make a positive impact on society and the environment,” he says. “I feel blessed that I made the choice to pursue this career.” Another focus of his is advancing electrical safety in the workplace through developing IEEE standards. For his contributions, Lee received this year’s IEEE Medal for Environmental and Safety Technologies . The medal is sponsored by Toyota . Following in his father’s footsteps Lee says he was inspired to become an electrical engineer by his father, who worked as one at a hydropower plant in Taiwan, where Lee grew up. His father didn’t receive a formal education as a child, Lee says, but as an adult, he earned an EE bachelor’s degree through a telecourse program. “He woke up early every day to watch lessons on our TV,” Lee says. “At that time, there was no Internet.” His father’s dedication and love of learning inspired his son to pursue a similar career path. Lee credits his father for sparking his interest in power and energy, as he often visited the hydropower plant to watch him work. Lee earned a bachelor’s degree in EE in 1978 from the National Taiwan University , in Taipei. Two years later, he earned an EE master’s degree there. After completing his mandatory two-year military service, in 1982 he joined the doctoral program in EE at the University of Texas. His research in Arlington focused on designing electronic circuits for power systems. After earning his Ph.D. in 1985, he accepted the university’s offer of a postdoctoral position to continue his research. Six months later, he was hired as an assistant professor and later was promoted to full professor. Although he never set out to work in academia, he says, it was a great choice because he enjoys passing his expertise on to the next generation. He also has the freedom to conduct his own research—which he says expands his creativity. In 2003 he was appointed as director of the university’s Energy Systems Research Center , whose mission is to evaluate problems faced by the electric power industry and develop interdisciplinary solutions. In 2024 he became chair of the school’s EE department. Integrating renewable energy into the grid Lee began working in the renewable energy sector in 1999 after George W. Bush , then the Texas governor, signed a bill that restructured and deregulated the state’s retail electric utility market. The bill required the state’s Public Utility Commission to separate the three core functions of electricity service: production by power plants; high‑voltage wires and local distribution infrastructure; and supply to customers. Within the bill was the Renewable Portfolio Standard , which required electricity companies to install 2,000 megawatts of renewable energy in 10 years. Wind turbines became the source of choice, Lee says. He predicted the mandate would be challenging for utilities to meet because it’s difficult to anticipate how much power will be generated by wind turbines since weather patterns can change rapidly, he says. This would affect the grid’s reliability and stability. Lee took on the task of modernizing the electric grid to better integrate renewable energy and manage power. “As an engineer, you have to be open-minded. When you try to solve a problem, you have to ask yourself how you can use what you have learned throughout your career and apply it to a new area.” He collected data on turbines at EDP ’s Blue Canyon wind farm in Oklahoma, including how much power its 250 turbines generated (120 megawatts). Using that data, his team reviewed what infrastructure improvements would be needed for the grid to handle the power generated. They included conducting a simulation to test how the system would react to power coming from the wind turbines. Because of the unpredictability of weather, Lee integrated an artificial neural network–based wind capacity forecasting program into the grid. He submitted his recommendations to Texas officials, who made the suggestions requirements for utility companies. Lee put that knowledge to good use as a member of the U.N. Council of Engineers for the Energy Transition . Established in 2021, the advisory board provides technical advice, engineering-based strategies, and actionable ways to achieve global net-zero greenhouse gas emissions by 2050. Renewable energy for data centers Lee’s current research focuses on grid modernization for data centers. As of October, there were more than 5,000 such centers in the United States, according to Statista . Data centers consumed around 4 percent of the country’s total electricity in 2023, and their share is projected to rise to 12 percent by 2028 . Lee is researching ways to integrate renewable energy into the grid to provide the power that data centers need. He is developing an AI tool to analyze the system’s performance. “As an engineer, you have to be open-minded,” he says. “When you try to solve a problem, you have to ask yourself how you can use what you have learned throughout your career and apply it to a new area. “And remember to be patient,” he adds, “because it takes time to establish and then to find the proper solution. There are no shortcuts.” Developing workplace safety standards Lee joined IEEE in 1985 as a doctoral student to access the organization’s research papers and networking opportunities with industry professionals. He became a member of the IEEE Industry Applications Society and served as its 2021–2022 president. He is a volunteer for the IEEE Standards Association and a member of the working group that helped develop the IEEE Color Book series. The series includes the Red Book , also known as IEEE Standard 141-1993 (Recommended Practice for Electric Power Distribution for Industrial Plants). It provides criteria for designing, constructing, and maintaining electrical systems. The 1997 Brown Book focuses on power system analysis and engineering studies. The 1998 Yellow Book is for plant engineers, facility managers, and personnel responsible for the safe and reliable operation, maintenance, and testing of low- and medium-voltage electrical power distribution systems. There are now 13 books in the series. Lee also helped develop standards for workplace safety that aim to prevent deaths and injuries from arc flashes. An arc flash is a violent explosion of electrical equipment that creates a plasma arc, which can reach temperatures up to 19,400°C (35,000°F), according to the U.S. Occupational Safety and Health Administration . Many injuries and deaths of electrical workers are caused by arc flashes, according to a study conducted by the U.S. Bureau of Labor Statistics . IEEE 1584-2018 (Guide for Performing Arc-Flash Hazard Calculations) provides engineers with a methodology to calculate and predict hazards such as intense heat, light, and pressure released. The standard also guides them in determining what kind of personal protective equipment workers need. Lee contributed to the National Fire Protection Association ’s 70E standard , which focuses on safety practices for people who come into contact with electrical systems. In 2008 he was appointed project manager of the IEEE/NFPA Arc Flash Phenomenon Collaborative Research Project , which aimed to expand the two safety standards. He is active in IEEE’s sustainability programs and served as the 2022–2023 chair of the IEEE Technical Activity Board Climate Change Program. Now known as the IEEE SusTech Initiative , the program works to develop and apply technical solutions to global environmental and sustainability challenges. He is the initiative’s cochair. “I always tell the young engineers that when you join IEEE, you don’t just become a member to attend conferences and present your research,” he says. “The organization offers so much more.”",
-      "source": "IEEE Spectrum",
-      "category": "AI",
-      "published": "2026-12-18T19:00:01+00:00",
-      "sent_at": "2026-12-19T01:53:03.526724+00:00"
     }
   ]
 }
