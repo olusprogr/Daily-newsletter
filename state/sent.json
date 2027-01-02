@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "summary": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2027-01-01T22:36:00+00:00",
+      "sent_at": "2027-01-02T00:27:09.665956+00:00"
+    },
+    {
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+      "source": "The Verge",
+      "category": "AI",
+      "published": "2027-01-01T21:08:31+00:00",
+      "sent_at": "2027-01-02T00:27:09.665956+00:00"
+    },
+    {
+      "link": "https://arxiv.org/abs/2612.49265",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2027-01-01T20:54:03+00:00",
+      "sent_at": "2027-01-02T00:27:09.665956+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+      "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+      "summary": "AMD’s Adrenalin 26.12.1 driver reportedly allows 12 shader engines on RDNA 5, enough for a theoretical 192 compute units on next-generation GPUs.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2027-01-01T19:10:18+00:00",
+      "sent_at": "2027-01-02T00:27:09.665956+00:00"
+    },
+    {
+      "link": "https://ooopsie.dev/#program=sum-array",
+      "title": "OoOpsie: watch a CPU run code out of order",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Hardware",
+      "published": "2027-01-01T18:32:25+00:00",
+      "sent_at": "2027-01-02T00:27:09.665956+00:00"
+    },
+    {
+      "link": "https://twitter.com/Senerman/status/2138786177440219534",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "Innovationen",
+      "published": "2027-01-01T17:37:41+00:00",
+      "sent_at": "2027-01-02T00:27:09.665956+00:00"
+    },
+    {
+      "link": "https://timjansen.id/p/feed/post/21",
+      "title": "The frustrations of Show HN in the AI age",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2027-01-01T15:42:20+00:00",
+      "sent_at": "2027-01-02T00:27:09.665956+00:00"
+    },
+    {
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "summary": "",
+      "source": "Hacker News",
+      "category": "AI",
+      "published": "2027-01-01T15:04:49+00:00",
+      "sent_at": "2027-01-02T00:27:09.665956+00:00"
+    },
+    {
       "link": "https://www.tomshardware.com/pc-components/amds-ryzen-7-7800x3d-drops-to-usd329-at-amazon-hitting-the-lowest-price-since-november-get-usd120-off-one-of-the-best-gaming-cpus-on-am5",
       "title": "AMD's Ryzen 7 7800X3D drops to $329 at Amazon, hitting the lowest price since November",
       "summary": "The Ryzen 7 7800X3D is still an incredibly solid CPU, and you can now get it for $120 off.",
@@ -3563,78 +3635,6 @@
       "category": "AI",
       "published": "2026-12-18T19:00:01+00:00",
       "sent_at": "2026-12-19T01:53:03.526724+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T22:19:44+00:00",
-      "sent_at": "2026-12-18T22:37:55.611840+00:00"
-    },
-    {
-      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "source": "Ars Technica",
-      "category": "AI",
-      "published": "2026-12-18T21:59:31+00:00",
-      "sent_at": "2026-12-18T22:37:55.611840+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix",
-      "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
-      "summary": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make better use of their limited resources.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-18T21:30:00+00:00",
-      "sent_at": "2026-12-18T22:37:55.611840+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
-      "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
-      "summary": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-12-18T21:00:00+00:00",
-      "sent_at": "2026-12-18T22:37:55.611840+00:00"
-    },
-    {
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "source": "TechCrunch",
-      "category": "AI",
-      "published": "2026-12-18T20:48:26+00:00",
-      "sent_at": "2026-12-18T22:37:55.611840+00:00"
-    },
-    {
-      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "summary": "",
-      "source": "Hacker News",
-      "category": "AI",
-      "published": "2026-12-18T20:30:37+00:00",
-      "sent_at": "2026-12-18T22:37:55.611840+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
-      "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
-      "summary": "The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition.",
-      "source": "Engadget",
-      "category": "AI",
-      "published": "2026-12-18T20:30:00+00:00",
-      "sent_at": "2026-12-18T22:37:55.611840+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times",
-      "title": "Nintendo patent filing details AI trick for shrinking game files without losing quality",
-      "summary": "Nintendo patent application US 2026/0406103 describes an AI-powered lossless compression method that can be applied to shrink future game downloads.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-12-18T20:30:00+00:00",
-      "sent_at": "2026-12-18T22:37:55.611840+00:00"
     }
   ]
 }
