@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "link": "https://www.tomshardware.com/tech-industry/policy/chinas-draft-ai-law-expands-beijings-oversight-of-critical-frontier-models-planned-legislation-authorizes-system-restriction-interruption-and-suspension-during-ai-related-security-incidents",
+      "title": "China's draft AI law expands Beijing's oversight of 'critical' frontier models — planned legislation authorizes system restriction, interruption, and suspension during AI-related security incidents",
+      "summary": "China's draft AI rules could label many frontier AI models as critical AI and subject them to regulatory oversight from Beijing.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2027-01-02T14:40:00+00:00",
+      "sent_at": "2027-01-02T15:03:40.094650+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2357559/zero-rpm-mode-graphics-card-nothing-to-worry-about/",
+      "title": "The zero-RPM mode on your graphics card is nothing to worry about",
+      "summary": "A graphics card's zero-RPM mode will stop the fans from spinning when the card is idle. That may seem alarming, but it's how they're supposed to work.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2027-01-02T14:00:00+00:00",
+      "sent_at": "2027-01-02T15:03:40.094650+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/3d-printing/classic-gta-trilogy-runs-on-a-3d-printers-built-in-screen-with-no-pc-streaming-involved-vice-city-hits-44-75-fps-on-the-snapmaker-u1s-arm-gpu",
+      "title": "Classic GTA trilogy runs on a 3D printer’s built-in screen with no PC streaming involved",
+      "summary": "Modders ran Grand Theft Auto III, Vice City, and San Andreas on a Snapmaker U1 3D printer using its Arm Mali-G52 GPU and FluidU1 firmware.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2027-01-02T14:00:00+00:00",
+      "sent_at": "2027-01-02T15:03:40.094650+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2357558/roku-tv-watch-over-1000-free-live-channels/",
+      "title": "You can watch over 1,000 free live channels on your Roku TV — here's how",
+      "summary": "Just by doing this, you can avoid keeping your cable or satellite subscription but still watch live TV while also streaming with a Roku device.",
+      "source": "Engadget",
+      "category": "Innovationen",
+      "published": "2027-01-02T13:45:00+00:00",
+      "sent_at": "2027-01-02T15:03:40.094650+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users",
+      "title": "LimeWire offshoot builds a BitTorrent client for AI agents",
+      "summary": "FrostWire’s BitTorrent client for AI agents searches The Pirate Bay and YTS by default and leaves rights checks to the user.",
+      "source": "Tom's Hardware",
+      "category": "AI",
+      "published": "2027-01-02T13:30:00+00:00",
+      "sent_at": "2027-01-02T15:03:40.094650+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2357228/best-smartphones-engadget-reviewed-2026/",
+      "title": "5 of the best smartphones we reviewed in 2026",
+      "summary": "Six phones defined 2026, and one of them outscored its own Pro sibling. See how our editors scored the year's best smartphones, drawbacks and all.",
+      "source": "Engadget",
+      "category": "Hardware",
+      "published": "2027-01-02T13:15:00+00:00",
+      "sent_at": "2027-01-02T15:03:40.094650+00:00"
+    },
+    {
+      "link": "https://www.engadget.com/2357370/unique-claude-ai-features-should-be-using/",
+      "title": "4 unique Claude AI features you should be using",
+      "summary": "Claude's latest update adds custom phone widgets, desktop apps built from Artifacts, a new voice mode and Quick Write dictation. Here's the rundown.",
+      "source": "Engadget",
+      "category": "AI",
+      "published": "2027-01-02T13:15:00+00:00",
+      "sent_at": "2027-01-02T15:03:40.094650+00:00"
+    },
+    {
+      "link": "https://www.tomshardware.com/laptops/intel-patents-new-way-to-reduce-coil-whine-in-laptops-and-it-works-like-anc-in-headphones-adds-up-to-30-minutes-of-battery-life-and-cuts-noise-by-4db",
+      "title": "Intel patents new way to reduce coil whine in laptops, and it works like ANC in headphones",
+      "summary": "Intel just patented a closed feedback loop to eliminate laptop coil whine, and the solution works exactly like ANC headphones. Mics pick up on the audible buzz and adjust the power supplied to drop the noise back below audible range without significantly denting power efficiency or performance.",
+      "source": "Tom's Hardware",
+      "category": "Hardware",
+      "published": "2027-01-02T12:00:00+00:00",
+      "sent_at": "2027-01-02T15:03:40.094650+00:00"
+    },
+    {
       "link": "https://www.nerfcheck.com",
       "title": "Gemini 4 Neon is in a sustained nerf",
       "summary": "",
@@ -3491,78 +3563,6 @@
       "category": "Hardware",
       "published": "2026-12-19T14:50:00+00:00",
       "sent_at": "2026-12-19T18:04:28.850095+00:00"
-    },
-    {
-      "link": "https://www.engadget.com/2345032/steam-deck-graphics-card-most-similar/",
-      "title": "The graphics card most similar to the Steam Deck might surprise you",
-      "summary": "Handhelds and desktops seem worlds apart, yet an old budget part from a past build can tell you what to expect when you load up a game on the Steam Deck.",
-      "source": "Engadget",
-      "category": "Hardware",
-      "published": "2026-12-19T13:15:00+00:00",
-      "sent_at": "2026-12-19T13:50:06.117370+00:00"
-    },
-    {
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "title": "Our favorite Installer things of 2026",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
-      "source": "The Verge",
-      "category": "AI",
-      "published": "2026-12-19T13:00:00+00:00",
-      "sent_at": "2026-12-19T13:50:06.117370+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
-      "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
-      "summary": "The largest self-storage operator in the U.S. partnered with Microsoft to convert 347 of its sites into tiny data centers.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-12-19T12:20:00+00:00",
-      "sent_at": "2026-12-19T13:50:06.117370+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
-      "title": "Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs",
-      "summary": "The new open-source tool, called UnhobbleX, unlocks multi-threaded CPU support for classic PhysX PC games. It gives gamers on AMD and Intel systems the opportunity to play titles like Batman: Arkham Asylum in their original glory, and it can boost the frame rates of PhysX titles even on Nvidia gaming PCs.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-19T11:55:00+00:00",
-      "sent_at": "2026-12-19T13:50:06.117370+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
-      "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
-      "summary": "A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.",
-      "source": "Tom's Hardware",
-      "category": "Hardware",
-      "published": "2026-12-19T11:05:00+00:00",
-      "sent_at": "2026-12-19T13:50:06.117370+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "source": "Wired",
-      "category": "AI",
-      "published": "2026-12-19T11:00:00+00:00",
-      "sent_at": "2026-12-19T13:50:06.117370+00:00"
-    },
-    {
-      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "source": "Wired",
-      "category": "AI",
-      "published": "2026-12-18T16:00:00+00:00",
-      "sent_at": "2026-12-19T13:50:06.117370+00:00"
-    },
-    {
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system",
-      "title": "Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model",
-      "summary": "Closed-loop chip cooling could reduce on-site data center water consumption to near-zero, but it doesn't address off-site water usage, which constitutes the bulk of critics' concerns. Power plants and the public grid can't be ignored when discussing how a data center impacts the environment and community.",
-      "source": "Tom's Hardware",
-      "category": "AI",
-      "published": "2026-12-18T16:00:00+00:00",
-      "sent_at": "2026-12-19T13:50:06.117370+00:00"
     }
   ]
 }
